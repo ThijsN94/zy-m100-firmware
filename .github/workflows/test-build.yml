@@ -1,0 +1,45 @@
+name: test-build
+
+# Builds test/** branches. Nothing is released: the images and a disassembly of the SDK's network
+# layer go to the branch test-output.
+on:
+  push:
+    branches: ["test/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: .deps
+          key: deps-${{ hashFiles('tools/setup.sh') }}
+      - run: tools/setup.sh
+      - name: build and test
+        run: |
+          mkdir -p /tmp/o
+          set -o pipefail
+          firmware/build.sh 2>&1 | tee /tmp/o/build.log
+          make -C firmware/tests 2>&1 | tee /tmp/o/tests.log
+      - name: collect
+        if: always()
+        run: |
+          T=$PWD/.deps/tc32/bin/tc32-elf
+          cp firmware/bin/* /tmp/o/ || true
+          $T-size -A firmware/out/zy_m100_zrd.elf > /tmp/o/size.txt || true
+          $T-nm -n firmware/out/zy_m100_zrd.elf > /tmp/o/nm.txt || true
+          mkdir -p /tmp/lib && cd /tmp/lib
+          $T-ar x $GITHUB_WORKSPACE/.deps/tl_zigbee_sdk/zigbee/lib/tc32/libzb_router.a
+          for f in nwk_neighbor nwk_routing nwk_route_disc nwk_brc nwk_data nwk; do
+            $T-objdump -dr $f.o > /tmp/o/$f.dis || true
+          done
+      - name: publish to test-output
+        if: always()
+        run: |
+          cd /tmp/o && git init -q -b test-output && git add -A
+          git -c user.name=github-actions -c user.email=actions@github.com commit -q -m "build of $GITHUB_SHA"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" test-output
