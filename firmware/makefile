@@ -80,6 +80,14 @@ GCC_FLAGS += \
 -DBUILD_DATE="{8,$(BUILD_DAY)}"
 
   
+# Neighbour table: the SDK default of 26 fills up in a network with ~40 routers. When it is full the
+# library evicts the weakest neighbour without a route, or refuses the new one. The library takes the
+# size from zb_config.c at run time and splits link status frames per 26 entries. Both must be set
+# together (nwk_neighbor.h).
+GCC_FLAGS += \
+-DTL_ZB_NEIGHBOR_TABLE_NUM=48 \
+-DTL_ZB_CHILD_TABLE_NUM=16
+
 GCC_FLAGS += \
 $(GCC_FLAGS_EXTRA) \
 $(DEVICE_TYPE) \
