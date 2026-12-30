@@ -47,7 +47,7 @@
 #endif
 
 #define STACK_RELEASE                       0x30        //stack release 3.0
-#define STACK_BUILD                         0x12        //stack build 12 (test build: APS ack only)
+#define STACK_BUILD                         0x13        //stack build 13 (test build: APS ack, renew the route)
 #define HW_VERSION                          0x01
 
 #ifndef ZCL_BASIC_MFG_NAME

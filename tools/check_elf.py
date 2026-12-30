@@ -44,7 +44,9 @@ for line in run(prefix + '-objdump', '-d', elf).splitlines():
 for callee, why in (('report_handler', 'the app calls report_handler'),
                     ('reportAttrTimerStart', 'report_handler arms the report timers'),
                     ('__wrap_zcl_reportAttrs', 'the reporting timer sends reports, with an APS ack'),
-                    ('zcl_reportAttrs', 'the ack wrapper calls the SDK')):
+                    ('zcl_reportAttrs', 'the ack wrapper calls the SDK'),
+                    ('nwkRoutingTabEntryDstDel', 'reports without ack renew the route'),
+                    ('route_watch_result', 'the send confirm reaches route_watch')):
     ok = bool(callers.get(callee))
     print(('ok    ' if ok else 'FAIL  ') + f'{why} ({callee} <- {sorted(callers.get(callee, []))})')
     if not ok:
