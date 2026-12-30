@@ -1,11 +1,11 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/ThijsN94/zy-m100-firmware/ota-test/6565-5244-zy_m100_zrd_V1.0.06-test12.zigbee",
-    "sha512": "52660fc7f727b6b350d00c4ac653a0512ecad982882054ffb6b5fada61cc7976ba57c1b3c0efea051829d6be192d585e59251d6e1c9fc51c503531f6babb8434",
-    "fileVersion": 268840978,
+    "url": "https://raw.githubusercontent.com/ThijsN94/zy-m100-firmware/ota-test/6565-5244-zy_m100_zrd_V1.0.06-test13.zigbee",
+    "sha512": "a4bb8928542bdc1ac002b06029b3697b5ab7c96a2ac3f51209e73177a26ec2f9dd1ee93b6072d85b96ab1755a88ee2840807ba336f1c33a8134bf210269f22e9",
+    "fileVersion": 268840979,
     "manufacturerCode": 25957,
     "imageType": 21060,
-    "fileSize": 184050,
+    "fileSize": 184610,
     "modelId": "ZY-M100-ZRD_1"
   }
 ]
