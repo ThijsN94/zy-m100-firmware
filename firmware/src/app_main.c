@@ -1,5 +1,6 @@
 #include "app_main.h"
 #include "factory_reset.h"
+#include "route_watch.h"
 
 static bool boot_announce_sent = false;
 
@@ -79,7 +80,8 @@ static void user_app_init(void) {
     af_powerDescPowerModeUpdate(POWER_MODE_RECEIVER_COMES_WHEN_STIMULATED);
 
     zcl_init(app_zclProcessIncomingMsg);
-    af_endpointRegister(APP_ENDPOINT1, (af_simple_descriptor_t *)&app_ep1Desc, zcl_rx_handler, NULL);
+    af_endpointRegister(APP_ENDPOINT1, (af_simple_descriptor_t *)&app_ep1Desc, zcl_rx_handler,
+                        route_watch_dataCnf);
     zcl_reportingTabInit();
     zcl_register(APP_ENDPOINT1, APP_EP1_CB_CLUSTER_NUM, (zcl_specClusterInfo_t *)g_appEp1ClusterList);
 

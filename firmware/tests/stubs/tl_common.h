@@ -23,8 +23,27 @@ typedef struct {
     struct { uint16_t shortAddr; } dstAddr;
     uint8_t  dstEp;
     uint16_t profileId;
+    uint8_t  txOptions;
 } epInfo_t;
+#define APS_DSTADDR_EP_NOTPRESETNT 0
 #define APS_SHORT_DSTADDR_WITHEP  2
+#define APS_LONG_DSTADDR_WITHEP   3
+#define APS_TX_OPT_ACK_TX         4
+#define APS_STATUS_SUCCESS        0
+#define APS_STATUS_NO_ACK         0xa7
+#define SUCCESS                   0
+typedef uint8_t addrExt_t[8];
+typedef struct {
+    union { uint16_t addr_short; addrExt_t addr_long; } dstAddr;
+    uint8_t  dstAddrMode, dstEndpoint, srcEndpoint, status;
+    uint32_t tx_time;
+    uint8_t  handle, apsCnt;
+    uint16_t clusterId;
+} apsdeDataConf_t;
+uint8_t tl_zbShortAddrByExtAddr(uint16_t *addr, uint8_t *ext, uint16_t *idx);
+typedef void ev_timer_event_t;
+void host_timer_cancel(void **evt);
+#define TL_ZB_TIMER_CANCEL(e) host_timer_cancel(e)
 #define HA_PROFILE_ID             0x0104
 
 typedef int32_t (*ev_timer_cb_t)(void *arg);

@@ -2,6 +2,7 @@
 #include "zcl_include.h"
 
 #include "app_main.h"
+#include "route_watch.h"
 
 #define R               ACCESS_CONTROL_READ
 #define RW              ACCESS_CONTROL_READ | ACCESS_CONTROL_WRITE
@@ -126,6 +127,8 @@ const zclAttrInfo_t radar_attrTbl[] = {
     { ATTRID_RADAR_TIMEOUT,                 ZCL_DATA_TYPE_UINT16,   RWR, (uint8_t*)&g_zcl_radarAttrs.timeout_s       },
     { ATTRID_RADAR_DIST_OFFSET,             ZCL_DATA_TYPE_INT16,    RW,  (uint8_t*)&g_zcl_radarAttrs.dist_offset_cm  },
     { ATTRID_RADAR_DIST_SCALE,              ZCL_DATA_TYPE_UINT16,   RW,  (uint8_t*)&g_zcl_radarAttrs.dist_scale_pct  },
+    { ATTRID_RADAR_NO_ACK_COUNT,            ZCL_DATA_TYPE_UINT16,   R,   (uint8_t*)&g_route_watch.no_ack             },
+    { ATTRID_RADAR_ROUTE_REPAIRS,           ZCL_DATA_TYPE_UINT16,   R,   (uint8_t*)&g_route_watch.repairs            },
     { ATTRID_RADAR_SAFE_MODE,               ZCL_DATA_TYPE_UINT8,    R,   (uint8_t*)&g_safe_mode                      },
     { ZCL_ATTRID_GLOBAL_CLUSTER_REVISION,   ZCL_DATA_TYPE_UINT16,   R,  (uint8_t*)&zcl_attr_global_clusterRevision  },
 };

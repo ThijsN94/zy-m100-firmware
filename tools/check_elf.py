@@ -43,7 +43,9 @@ for line in run(prefix + '-objdump', '-d', elf).splitlines():
 # SDK 3.7.2.0 chain: report_handler -> reportAttrTimerStart -> (timers) reportingTimerCb -> zcl_reportAttrs
 for callee, why in (('report_handler', 'the app calls report_handler'),
                     ('reportAttrTimerStart', 'report_handler arms the report timers'),
-                    ('zcl_reportAttrs', 'the reporting timer sends reports')):
+                    ('__wrap_zcl_reportAttrs', 'the reporting timer sends reports, with an APS ack'),
+                    ('zcl_reportAttrs', 'the ack wrapper calls the SDK'),
+                    ('nwkRoutingTabEntryDstDel', 'a missing ack renews the route')):
     ok = bool(callers.get(callee))
     print(('ok    ' if ok else 'FAIL  ') + f'{why} ({callee} <- {sorted(callers.get(callee, []))})')
     if not ok:

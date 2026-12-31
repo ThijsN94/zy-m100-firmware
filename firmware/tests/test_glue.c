@@ -15,6 +15,8 @@
 #include <string.h>
 #include "app_main.h"
 
+bool route_watch_suspect(void) { return false; }
+
 static int fails, checks;
 #define CHECK(c) do { checks++; if (!(c)) { fails++; printf("FAIL %s:%d: %s\n", __FILE__, __LINE__, #c); } } while (0)
 #define CHECK_EQ(a, b) do { long _a = (long)(a), _b = (long)(b); checks++; \
