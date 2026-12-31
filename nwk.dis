@@ -1,0 +1,2322 @@
+
+nwk.o:     file format elf32-littletc32
+
+
+Disassembly of section .text.tl_zbMacMlmeScanConfirmHandler:
+
+00000000 <tl_zbMacMlmeScanConfirmHandler>:
+   0:	6500      	tpush	{lr}
+   2:	a32f      	tmovs	r3, #47	; 0x2f
+   4:	0a0d      	tloadr	r2, [pc, #52]	; (3c <tl_zbMacMlmeScanConfirmHandler+0x3c>)
+   6:	1cd3      	tloadrb	r3, [r2, r3]
+   8:	f91b      	tshftrs	r3, r3, #4
+   a:	ab07      	tcmp	r3, #7
+   c:	c902      	tjls	14 <tl_zbMacMlmeScanConfirmHandler+0x14>
+   e:	97ff 9ffe 	tjl	0 <zb_buf_free>
+			e: R_TC32_CALL	zb_buf_free
+  12:	6d00      	tpop	{pc}
+  14:	f09b      	tshftls	r3, r3, #2
+  16:	0a0a      	tloadr	r2, [pc, #40]	; (40 <tl_zbMacMlmeScanConfirmHandler+0x40>)
+  18:	18d3      	tloadr	r3, [r2, r3]
+  1a:	069f      	tmov	pc, r3
+  1c:	97ff 9ffe 	tjl	0 <nwk_edScanCnfHandler>
+			1c: R_TC32_CALL	nwk_edScanCnfHandler
+  20:	87f7      	tj	fffffff2 <nwk_formationScanCnfHandler+0xfffffff2>
+  22:	97ff 9ffe 	tjl	0 <nwk_formationScanCnfHandler>
+			22: R_TC32_CALL	nwk_formationScanCnfHandler
+  26:	87f4      	tj	ffffffec <nwk_discoveryScanCnfHandler+0xffffffec>
+  28:	97ff 9ffe 	tjl	0 <nwk_discoveryScanCnfHandler>
+			28: R_TC32_CALL	nwk_discoveryScanCnfHandler
+  2c:	87f1      	tj	ffffffe6 <nwk_rejoinScanCnfHandler+0xffffffe6>
+  2e:	97ff 9ffe 	tjl	0 <nwk_rejoinScanCnfHandler>
+			2e: R_TC32_CALL	nwk_rejoinScanCnfHandler
+  32:	87ee      	tj	ffffffe0 <nwk_directJoinScanCnfHandler+0xffffffe0>
+  34:	97ff 9ffe 	tjl	0 <nwk_directJoinScanCnfHandler>
+			34: R_TC32_CALL	nwk_directJoinScanCnfHandler
+  38:	87eb      	tj	12 <tl_zbMacMlmeScanConfirmHandler+0x12>
+  3a:	46c0      	tstorerb	r0, [r0, #27]
+	...
+			3c: R_TC32_ABS32	g_zbNwkCtx
+			40: R_TC32_ABS32	.rodata.tl_zbMacMlmeScanConfirmHandler
+
+Disassembly of section .text.tl_zbMacMlmeStartConfirmHandler:
+
+00000000 <tl_zbMacMlmeStartConfirmHandler>:
+   0:	6500      	tpush	{lr}
+   2:	a32f      	tmovs	r3, #47	; 0x2f
+   4:	0a0a      	tloadr	r2, [pc, #40]	; (30 <tl_zbMacMlmeStartConfirmHandler+0x30>)
+   6:	1cd3      	tloadrb	r3, [r2, r3]
+   8:	f91b      	tshftrs	r3, r3, #4
+   a:	ab02      	tcmp	r3, #2
+   c:	c00c      	tjeq	28 <tl_zbMacMlmeStartConfirmHandler+0x28>
+   e:	ab06      	tcmp	r3, #6
+  10:	c007      	tjeq	22 <tl_zbMacMlmeStartConfirmHandler+0x22>
+  12:	ab01      	tcmp	r3, #1
+  14:	c002      	tjeq	1c <tl_zbMacMlmeStartConfirmHandler+0x1c>
+  16:	97ff 9ffe 	tjl	0 <zb_buf_free>
+			16: R_TC32_CALL	zb_buf_free
+  1a:	6d00      	tpop	{pc}
+  1c:	97ff 9ffe 	tjl	0 <nwk_formationStartCnfHandler>
+			1c: R_TC32_CALL	nwk_formationStartCnfHandler
+  20:	87fb      	tj	fffffffa <nwk_panIdConflictCnfHandler+0xfffffffa>
+  22:	97ff 9ffe 	tjl	0 <nwk_panIdConflictCnfHandler>
+			22: R_TC32_CALL	nwk_panIdConflictCnfHandler
+  26:	87f8      	tj	fffffff4 <nwk_startRouterCnfHandler+0xfffffff4>
+  28:	97ff 9ffe 	tjl	0 <nwk_startRouterCnfHandler>
+			28: R_TC32_CALL	nwk_startRouterCnfHandler
+  2c:	87f5      	tj	1a <tl_zbMacMlmeStartConfirmHandler+0x1a>
+  2e:	46c0      	tstorerb	r0, [r0, #27]
+  30:	00000000 	.word	0x00000000
+			30: R_TC32_ABS32	g_zbNwkCtx
+
+Disassembly of section .text.tl_zbNwkNibInit:
+
+00000000 <tl_zbNwkNibInit>:
+   0:	6530      	tpush	{r4, r5, lr}
+   2:	f600      	tshftls	r0, r0, #24
+   4:	a800      	tcmp	r0, #0
+   6:	c10e      	tjne	26 <tl_zbNwkNibInit+0x26>
+   8:	0d17      	tloadr	r5, [pc, #92]	; (68 <tl_zbNwkNibInit+0x68>)
+   a:	a42d      	tmovs	r4, #45	; 0x2d
+   c:	1d2b      	tloadrb	r3, [r5, r4]
+   e:	a201      	tmovs	r2, #1
+  10:	0393      	tbclrs	r3, r2
+  12:	152b      	tstorerb	r3, [r5, r4]
+  14:	97ff 9ffe 	tjl	0 <af_nodeDevTypeGet>
+			14: R_TC32_CALL	af_nodeDevTypeGet
+  18:	a800      	tcmp	r0, #0
+  1a:	c103      	tjne	24 <tl_zbNwkNibInit+0x24>
+  1c:	1d2a      	tloadrb	r2, [r5, r4]
+  1e:	a310      	tmovs	r3, #16
+  20:	0313      	tors	r3, r2
+  22:	152b      	tstorerb	r3, [r5, r4]
+  24:	6d30      	tpop	{r4, r5, pc}
+  26:	0c11      	tloadr	r4, [pc, #68]	; (6c <tl_zbNwkNibInit+0x6c>)
+  28:	ec20      	tadds	r0, r4, #0
+  2a:	b04c      	tadds	r0, #76	; 0x4c
+  2c:	0910      	tloadr	r1, [pc, #64]	; (70 <tl_zbNwkNibInit+0x70>)
+  2e:	a23c      	tmovs	r2, #60	; 0x3c
+  30:	97ff 9ffe 	tjl	0 <memcpy>
+			30: R_TC32_CALL	memcpy
+  34:	ec23      	tadds	r3, r4, #0
+  36:	b35c      	tadds	r3, #92	; 0x5c
+  38:	a200      	tmovs	r2, #0
+  3a:	401a      	tstorerb	r2, [r3, #0]
+  3c:	b301      	tadds	r3, #1
+  3e:	401a      	tstorerb	r2, [r3, #0]
+  40:	b301      	tadds	r3, #1
+  42:	401a      	tstorerb	r2, [r3, #0]
+  44:	b301      	tadds	r3, #1
+  46:	401a      	tstorerb	r2, [r3, #0]
+  48:	b301      	tadds	r3, #1
+  4a:	401a      	tstorerb	r2, [r3, #0]
+  4c:	b301      	tadds	r3, #1
+  4e:	401a      	tstorerb	r2, [r3, #0]
+  50:	b301      	tadds	r3, #1
+  52:	401a      	tstorerb	r2, [r3, #0]
+  54:	b301      	tadds	r3, #1
+  56:	401a      	tstorerb	r2, [r3, #0]
+  58:	0a03      	tloadr	r2, [pc, #12]	; (68 <tl_zbNwkNibInit+0x68>)
+  5a:	a32d      	tmovs	r3, #45	; 0x2d
+  5c:	1cd0      	tloadrb	r0, [r2, r3]
+  5e:	a101      	tmovs	r1, #1
+  60:	0301      	tors	r1, r0
+  62:	14d1      	tstorerb	r1, [r2, r3]
+  64:	87de      	tj	24 <tl_zbNwkNibInit+0x24>
+  66:	46c0      	tstorerb	r0, [r0, #27]
+	...
+			68: R_TC32_ABS32	g_zbNwkCtx
+			6c: R_TC32_ABS32	g_zbInfo
+			70: R_TC32_ABS32	nwkNibDefault
+
+Disassembly of section .text.getPassiveAckTimeout:
+
+00000000 <getPassiveAckTimeout>:
+   0:	0b0e      	tloadr	r3, [pc, #56]	; (3c <getPassiveAckTimeout+0x3c>)
+   2:	a244      	tmovs	r2, #68	; 0x44
+   4:	1c9a      	tloadrb	r2, [r3, r2]
+   6:	aa00      	tcmp	r2, #0
+   8:	c009      	tjeq	1e <getPassiveAckTimeout+0x1e>
+   a:	a1a0      	tmovs	r1, #160	; 0xa0
+   c:	f049      	tshftls	r1, r1, #1
+   e:	0091      	tshftls	r1, r2
+  10:	ec0a      	tadds	r2, r1, #0
+  12:	ba41      	tsubs	r2, #65	; 0x41
+  14:	baff      	tsubs	r2, #255	; 0xff
+  16:	a13e      	tmovs	r1, #62	; 0x3e
+  18:	1c58      	tloadrb	r0, [r3, r1]
+  1a:	0350      	tmuls	r0, r2
+  1c:	0770      	tjex	lr
+  1e:	a24c      	tmovs	r2, #76	; 0x4c
+  20:	1c9a      	tloadrb	r2, [r3, r2]
+  22:	a14d      	tmovs	r1, #77	; 0x4d
+  24:	1c58      	tloadrb	r0, [r3, r1]
+  26:	f200      	tshftls	r0, r0, #8
+  28:	0310      	tors	r0, r2
+  2a:	a24e      	tmovs	r2, #78	; 0x4e
+  2c:	1c9a      	tloadrb	r2, [r3, r2]
+  2e:	f412      	tshftls	r2, r2, #16
+  30:	0310      	tors	r0, r2
+  32:	a24f      	tmovs	r2, #79	; 0x4f
+  34:	1c9a      	tloadrb	r2, [r3, r2]
+  36:	f612      	tshftls	r2, r2, #24
+  38:	0310      	tors	r0, r2
+  3a:	87ef      	tj	1c <getPassiveAckTimeout+0x1c>
+  3c:	00000000 	.word	0x00000000
+			3c: R_TC32_ABS32	g_zbInfo
+
+Disassembly of section .text.tl_zbNwkInit:
+
+00000000 <tl_zbNwkInit>:
+   0:	6530      	tpush	{r4, r5, lr}
+   2:	f605      	tshftls	r5, r0, #24
+   4:	fe2d      	tshftrs	r5, r5, #24
+   6:	0c23      	tloadr	r4, [pc, #140]	; (94 <tl_zbNwkInit+0x94>)
+   8:	ec20      	tadds	r0, r4, #0
+   a:	a100      	tmovs	r1, #0
+   c:	a24f      	tmovs	r2, #79	; 0x4f
+   e:	97ff 9ffe 	tjl	0 <memset>
+			e: R_TC32_CALL	memset
+  12:	a32e      	tmovs	r3, #46	; 0x2e
+  14:	1ce1      	tloadrb	r1, [r4, r3]
+  16:	a210      	tmovs	r2, #16
+  18:	030a      	tors	r2, r1
+  1a:	14e2      	tstorerb	r2, [r4, r3]
+  1c:	97ff 9ffe 	tjl	0 <tl_zbNwkAddrMapInit>
+			1c: R_TC32_CALL	tl_zbNwkAddrMapInit
+  20:	ec28      	tadds	r0, r5, #0
+  22:	97ff 9ffe 	tjl	0 <tl_zbNwkInit>
+			22: R_TC32_CALL	tl_zbNwkNibInit
+  26:	97ff 9ffe 	tjl	0 <tl_zbNeighborTableInit>
+			26: R_TC32_CALL	tl_zbNeighborTableInit
+  2a:	97ff 9ffe 	tjl	0 <nwkTxDataPendTabInit>
+			2a: R_TC32_CALL	nwkTxDataPendTabInit
+  2e:	97ff 9ffe 	tjl	0 <nwkBrcTransTabInit>
+			2e: R_TC32_CALL	nwkBrcTransTabInit
+  32:	97ff 9ffe 	tjl	0 <nwkRouteDiscTabInit>
+			32: R_TC32_CALL	nwkRouteDiscTabInit
+  36:	97ff 9ffe 	tjl	0 <nwkRoutingTabInit>
+			36: R_TC32_CALL	nwkRoutingTabInit
+  3a:	97ff 9ffe 	tjl	0 <drv_u32Rand>
+			3a: R_TC32_CALL	drv_u32Rand
+  3e:	0b16      	tloadr	r3, [pc, #88]	; (98 <tl_zbNwkInit+0x98>)
+  40:	a270      	tmovs	r2, #112	; 0x70
+  42:	1498      	tstorerb	r0, [r3, r2]
+  44:	a244      	tmovs	r2, #68	; 0x44
+  46:	1c9a      	tloadrb	r2, [r3, r2]
+  48:	aa00      	tcmp	r2, #0
+  4a:	c014      	tjeq	76 <tl_zbNwkInit+0x76>
+  4c:	a1a0      	tmovs	r1, #160	; 0xa0
+  4e:	f049      	tshftls	r1, r1, #1
+  50:	0091      	tshftls	r1, r2
+  52:	ec0a      	tadds	r2, r1, #0
+  54:	ba41      	tsubs	r2, #65	; 0x41
+  56:	baff      	tsubs	r2, #255	; 0xff
+  58:	a13e      	tmovs	r1, #62	; 0x3e
+  5a:	1c59      	tloadrb	r1, [r3, r1]
+  5c:	034a      	tmuls	r2, r1
+  5e:	a14c      	tmovs	r1, #76	; 0x4c
+  60:	145a      	tstorerb	r2, [r3, r1]
+  62:	fa10      	tshftrs	r0, r2, #8
+  64:	a14d      	tmovs	r1, #77	; 0x4d
+  66:	1458      	tstorerb	r0, [r3, r1]
+  68:	fc10      	tshftrs	r0, r2, #16
+  6a:	a14e      	tmovs	r1, #78	; 0x4e
+  6c:	1458      	tstorerb	r0, [r3, r1]
+  6e:	fe12      	tshftrs	r2, r2, #24
+  70:	a14f      	tmovs	r1, #79	; 0x4f
+  72:	145a      	tstorerb	r2, [r3, r1]
+  74:	6d30      	tpop	{r4, r5, pc}
+  76:	a24c      	tmovs	r2, #76	; 0x4c
+  78:	1c99      	tloadrb	r1, [r3, r2]
+  7a:	a24d      	tmovs	r2, #77	; 0x4d
+  7c:	1c9a      	tloadrb	r2, [r3, r2]
+  7e:	f212      	tshftls	r2, r2, #8
+  80:	030a      	tors	r2, r1
+  82:	a14e      	tmovs	r1, #78	; 0x4e
+  84:	1c59      	tloadrb	r1, [r3, r1]
+  86:	f409      	tshftls	r1, r1, #16
+  88:	030a      	tors	r2, r1
+  8a:	a14f      	tmovs	r1, #79	; 0x4f
+  8c:	1c59      	tloadrb	r1, [r3, r1]
+  8e:	f609      	tshftls	r1, r1, #24
+  90:	030a      	tors	r2, r1
+  92:	87e4      	tj	5e <tl_zbNwkInit+0x5e>
+	...
+			94: R_TC32_ABS32	g_zbNwkCtx
+			98: R_TC32_ABS32	g_zbInfo
+
+Disassembly of section .text.nwkHdrParse:
+
+00000000 <nwkHdrParse>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	ec04      	tadds	r4, r0, #0
+   4:	ec0e      	tadds	r6, r1, #0
+   6:	b004      	tadds	r0, #4
+   8:	a202      	tmovs	r2, #2
+   a:	97ff 9ffe 	tjl	0 <memcpy>
+			a: R_TC32_CALL	memcpy
+   e:	4923      	tloadrb	r3, [r4, #4]
+  10:	a203      	tmovs	r2, #3
+  12:	0013      	tands	r3, r2
+  14:	a002      	tmovs	r0, #2
+  16:	ab03      	tcmp	r3, #3
+  18:	c034      	tjeq	84 <nwkHdrParse+0x84>
+  1a:	ecb7      	tadds	r7, r6, #2
+  1c:	487b      	tloadrb	r3, [r7, #1]
+  1e:	f21b      	tshftls	r3, r3, #8
+  20:	48b2      	tloadrb	r2, [r6, #2]
+  22:	e89b      	tadds	r3, r3, r2
+  24:	4023      	tstorerb	r3, [r4, #0]
+  26:	fa1b      	tshftrs	r3, r3, #8
+  28:	4063      	tstorerb	r3, [r4, #1]
+  2a:	ecbb      	tadds	r3, r7, #2
+  2c:	485a      	tloadrb	r2, [r3, #1]
+  2e:	f212      	tshftls	r2, r2, #8
+  30:	48b9      	tloadrb	r1, [r7, #2]
+  32:	e852      	tadds	r2, r2, r1
+  34:	40a2      	tstorerb	r2, [r4, #2]
+  36:	fa12      	tshftrs	r2, r2, #8
+  38:	40e2      	tstorerb	r2, [r4, #3]
+  3a:	489a      	tloadrb	r2, [r3, #2]
+  3c:	41a2      	tstorerb	r2, [r4, #6]
+  3e:	48db      	tloadrb	r3, [r3, #3]
+  40:	41e3      	tstorerb	r3, [r4, #7]
+  42:	ec35      	tadds	r5, r6, #0
+  44:	b508      	tadds	r5, #8
+  46:	4963      	tloadrb	r3, [r4, #5]
+  48:	f71a      	tshftls	r2, r3, #28
+  4a:	c427      	tjmi	9c <nwkHdrParse+0x9c>
+  4c:	f6da      	tshftls	r2, r3, #27
+  4e:	c41c      	tjmi	8a <nwkHdrParse+0x8a>
+  50:	f7da      	tshftls	r2, r3, #31
+  52:	c502      	tjpl	5a <nwkHdrParse+0x5a>
+  54:	482a      	tloadrb	r2, [r5, #0]
+  56:	4622      	tstorerb	r2, [r4, #24]
+  58:	b501      	tadds	r5, #1
+  5a:	f75a      	tshftls	r2, r3, #29
+  5c:	c50d      	tjpl	7a <nwkHdrParse+0x7a>
+  5e:	482a      	tloadrb	r2, [r5, #0]
+  60:	46a2      	tstorerb	r2, [r4, #26]
+  62:	4869      	tloadrb	r1, [r5, #1]
+  64:	46e1      	tstorerb	r1, [r4, #27]
+  66:	b502      	tadds	r5, #2
+  68:	4725      	tstorerb	r5, [r4, #28]
+  6a:	fa29      	tshftrs	r1, r5, #8
+  6c:	4761      	tstorerb	r1, [r4, #29]
+  6e:	fc29      	tshftrs	r1, r5, #16
+  70:	47a1      	tstorerb	r1, [r4, #30]
+  72:	fe29      	tshftrs	r1, r5, #24
+  74:	47e1      	tstorerb	r1, [r4, #31]
+  76:	f052      	tshftls	r2, r2, #1
+  78:	e8ad      	tadds	r5, r5, r2
+  7a:	f79a      	tshftls	r2, r3, #30
+  7c:	c403      	tjmi	86 <nwkHdrParse+0x86>
+  7e:	eba8      	tsubs	r0, r5, r6
+  80:	f600      	tshftls	r0, r0, #24
+  82:	fe00      	tshftrs	r0, r0, #24
+  84:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  86:	b50e      	tadds	r5, #14
+  88:	87f9      	tj	7e <nwkHdrParse+0x7e>
+  8a:	ec20      	tadds	r0, r4, #0
+  8c:	b010      	tadds	r0, #16
+  8e:	ec29      	tadds	r1, r5, #0
+  90:	a208      	tmovs	r2, #8
+  92:	97ff 9ffe 	tjl	0 <memcpy>
+			92: R_TC32_CALL	memcpy
+  96:	b508      	tadds	r5, #8
+  98:	4963      	tloadrb	r3, [r4, #5]
+  9a:	87d9      	tj	50 <nwkHdrParse+0x50>
+  9c:	ec20      	tadds	r0, r4, #0
+  9e:	b008      	tadds	r0, #8
+  a0:	ec29      	tadds	r1, r5, #0
+  a2:	a208      	tmovs	r2, #8
+  a4:	97ff 9ffe 	tjl	0 <memcpy>
+			a4: R_TC32_CALL	memcpy
+  a8:	b508      	tadds	r5, #8
+  aa:	4963      	tloadrb	r3, [r4, #5]
+  ac:	87ce      	tj	4c <memcpy+0x4c>
+  ae:	46c0      	tstorerb	r0, [r0, #27]
+
+Disassembly of section .text.getNwkHdrSize:
+
+00000000 <getNwkHdrSize>:
+   0:	ec02      	tadds	r2, r0, #0
+   2:	4943      	tloadrb	r3, [r0, #5]
+   4:	a008      	tmovs	r0, #8
+   6:	f719      	tshftls	r1, r3, #28
+   8:	c500      	tjpl	c <memcpy+0xc>
+   a:	a010      	tmovs	r0, #16
+   c:	f6d9      	tshftls	r1, r3, #27
+   e:	c502      	tjpl	16 <memcpy+0x16>
+  10:	b008      	tadds	r0, #8
+  12:	f600      	tshftls	r0, r0, #24
+  14:	fe00      	tshftrs	r0, r0, #24
+  16:	f7d9      	tshftls	r1, r3, #31
+  18:	c502      	tjpl	20 <memcpy+0x20>
+  1a:	b001      	tadds	r0, #1
+  1c:	f600      	tshftls	r0, r0, #24
+  1e:	fe00      	tshftrs	r0, r0, #24
+  20:	f759      	tshftls	r1, r3, #29
+  22:	c505      	tjpl	30 <memcpy+0x30>
+  24:	4e92      	tloadrb	r2, [r2, #26]
+  26:	f052      	tshftls	r2, r2, #1
+  28:	b202      	tadds	r2, #2
+  2a:	e880      	tadds	r0, r0, r2
+  2c:	f600      	tshftls	r0, r0, #24
+  2e:	fe00      	tshftrs	r0, r0, #24
+  30:	f79a      	tshftls	r2, r3, #30
+  32:	c502      	tjpl	3a <memcpy+0x3a>
+  34:	b00e      	tadds	r0, #14
+  36:	f600      	tshftls	r0, r0, #24
+  38:	fe00      	tshftrs	r0, r0, #24
+  3a:	0770      	tjex	lr
+
+Disassembly of section .text.nwkHdrBuilder:
+
+00000000 <nwkHdrBuilder>:
+   0:	6570      	tpush	{r4, r5, r6, lr}
+   2:	ec05      	tadds	r5, r0, #0
+   4:	ec0c      	tadds	r4, r1, #0
+   6:	b104      	tadds	r1, #4
+   8:	a202      	tmovs	r2, #2
+   a:	97ff 9ffe 	tjl	0 <memcpy>
+			a: R_TC32_CALL	memcpy
+   e:	ecae      	tadds	r6, r5, #2
+  10:	4823      	tloadrb	r3, [r4, #0]
+  12:	40ab      	tstorerb	r3, [r5, #2]
+  14:	4863      	tloadrb	r3, [r4, #1]
+  16:	4073      	tstorerb	r3, [r6, #1]
+  18:	ecb3      	tadds	r3, r6, #2
+  1a:	48a2      	tloadrb	r2, [r4, #2]
+  1c:	40b2      	tstorerb	r2, [r6, #2]
+  1e:	48e2      	tloadrb	r2, [r4, #3]
+  20:	405a      	tstorerb	r2, [r3, #1]
+  22:	49a2      	tloadrb	r2, [r4, #6]
+  24:	409a      	tstorerb	r2, [r3, #2]
+  26:	49e2      	tloadrb	r2, [r4, #7]
+  28:	40da      	tstorerb	r2, [r3, #3]
+  2a:	edb5      	tadds	r5, r6, #6
+  2c:	4963      	tloadrb	r3, [r4, #5]
+  2e:	f71a      	tshftls	r2, r3, #28
+  30:	c42c      	tjmi	8c <nwkHdrBuilder+0x8c>
+  32:	f6da      	tshftls	r2, r3, #27
+  34:	c421      	tjmi	7a <nwkHdrBuilder+0x7a>
+  36:	f7da      	tshftls	r2, r3, #31
+  38:	c41a      	tjmi	70 <nwkHdrBuilder+0x70>
+  3a:	f75a      	tshftls	r2, r3, #29
+  3c:	c516      	tjpl	6c <nwkHdrBuilder+0x6c>
+  3e:	4ea3      	tloadrb	r3, [r4, #26]
+  40:	402b      	tstorerb	r3, [r5, #0]
+  42:	4ee3      	tloadrb	r3, [r4, #27]
+  44:	406b      	tstorerb	r3, [r5, #1]
+  46:	b502      	tadds	r5, #2
+  48:	4ea2      	tloadrb	r2, [r4, #26]
+  4a:	f052      	tshftls	r2, r2, #1
+  4c:	4f23      	tloadrb	r3, [r4, #28]
+  4e:	4f61      	tloadrb	r1, [r4, #29]
+  50:	f209      	tshftls	r1, r1, #8
+  52:	0319      	tors	r1, r3
+  54:	4fa3      	tloadrb	r3, [r4, #30]
+  56:	f41b      	tshftls	r3, r3, #16
+  58:	0319      	tors	r1, r3
+  5a:	4fe3      	tloadrb	r3, [r4, #31]
+  5c:	f61b      	tshftls	r3, r3, #24
+  5e:	0319      	tors	r1, r3
+  60:	ec28      	tadds	r0, r5, #0
+  62:	97ff 9ffe 	tjl	0 <memcpy>
+			62: R_TC32_CALL	memcpy
+  66:	4ea3      	tloadrb	r3, [r4, #26]
+  68:	f05b      	tshftls	r3, r3, #1
+  6a:	e8ed      	tadds	r5, r5, r3
+  6c:	ec28      	tadds	r0, r5, #0
+  6e:	6d70      	tpop	{r4, r5, r6, pc}
+  70:	4e23      	tloadrb	r3, [r4, #24]
+  72:	402b      	tstorerb	r3, [r5, #0]
+  74:	b501      	tadds	r5, #1
+  76:	4963      	tloadrb	r3, [r4, #5]
+  78:	87df      	tj	3a <nwkHdrBuilder+0x3a>
+  7a:	ec21      	tadds	r1, r4, #0
+  7c:	b110      	tadds	r1, #16
+  7e:	ec28      	tadds	r0, r5, #0
+  80:	a208      	tmovs	r2, #8
+  82:	97ff 9ffe 	tjl	0 <memcpy>
+			82: R_TC32_CALL	memcpy
+  86:	b508      	tadds	r5, #8
+  88:	4963      	tloadrb	r3, [r4, #5]
+  8a:	87d4      	tj	36 <nwkHdrBuilder+0x36>
+  8c:	ec21      	tadds	r1, r4, #0
+  8e:	b108      	tadds	r1, #8
+  90:	ec28      	tadds	r0, r5, #0
+  92:	a208      	tmovs	r2, #8
+  94:	97ff 9ffe 	tjl	0 <memcpy>
+			94: R_TC32_CALL	memcpy
+  98:	b508      	tadds	r5, #8
+  9a:	4963      	tloadrb	r3, [r4, #5]
+  9c:	87c9      	tj	32 <memcpy+0x32>
+  9e:	46c0      	tstorerb	r0, [r0, #27]
+
+Disassembly of section .text.tl_zbNwkLinkStatusStop:
+
+00000000 <tl_zbNwkLinkStatusStop>:
+   0:	6500      	tpush	{lr}
+   2:	0b06      	tloadr	r3, [pc, #24]	; (1c <tl_zbNwkLinkStatusStop+0x1c>)
+   4:	481a      	tloadrb	r2, [r3, #0]
+   6:	aa00      	tcmp	r2, #0
+   8:	c001      	tjeq	e <tl_zbNwkLinkStatusStop+0xe>
+   a:	a200      	tmovs	r2, #0
+   c:	401a      	tstorerb	r2, [r3, #0]
+   e:	0804      	tloadr	r0, [pc, #16]	; (20 <tl_zbNwkLinkStatusStop+0x20>)
+  10:	5803      	tloadr	r3, [r0, #0]
+  12:	ab00      	tcmp	r3, #0
+  14:	c001      	tjeq	1a <tl_zbNwkLinkStatusStop+0x1a>
+  16:	97ff 9ffe 	tjl	0 <ev_timer_taskCancel>
+			16: R_TC32_CALL	ev_timer_taskCancel
+  1a:	6d00      	tpop	{pc}
+	...
+			1c: R_TC32_ABS32	.bss.linkStExpiry
+			20: R_TC32_ABS32	.bss.linkStTimer
+
+Disassembly of section .text.tl_zbNwkNeighborTabAging:
+
+00000000 <tl_zbNwkNeighborTabAging>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	065f      	tmov	r7, fp
+   4:	0656      	tmov	r6, sl
+   6:	064d      	tmov	r5, r9
+   8:	0644      	tmov	r4, r8
+   a:	64f0      	tpush	{r4, r5, r6, r7}
+   c:	6081      	tsub	sp, #4
+   e:	97ff 9ffe 	tjl	0 <tl_zbNeighborTableNumGet>
+			e: R_TC32_CALL	tl_zbNeighborTableNumGet
+  12:	ee05      	tsubs	r5, r0, #0
+  14:	c03f      	tjeq	96 <tl_zbNwkNeighborTabAging+0x96>
+  16:	a400      	tmovs	r4, #0
+  18:	a726      	tmovs	r7, #38	; 0x26
+  1a:	a10e      	tmovs	r1, #14
+  1c:	0688      	tmov	r8, r1
+  1e:	0e21      	tloadr	r6, [pc, #132]	; (a4 <tl_zbNwkNeighborTabAging+0xa4>)
+  20:	a273      	tmovs	r2, #115	; 0x73
+  22:	0691      	tmov	r9, r2
+  24:	a327      	tmovs	r3, #39	; 0x27
+  26:	069a      	tmov	sl, r3
+  28:	06a3      	tmov	fp, r4
+  2a:	ec20      	tadds	r0, r4, #0
+  2c:	97ff 9ffe 	tjl	0 <tl_zbNeighborEntryGetFromIdx>
+			2c: R_TC32_CALL	tl_zbNeighborEntryGetFromIdx
+  30:	a800      	tcmp	r0, #0
+  32:	c02b      	tjeq	8c <tl_zbNwkNeighborTabAging+0x8c>
+  34:	1dc3      	tloadrb	r3, [r0, r7]
+  36:	0641      	tmov	r1, r8
+  38:	000b      	tands	r3, r1
+  3a:	ab04      	tcmp	r3, #4
+  3c:	c026      	tjeq	8c <tl_zbNwkNeighborTabAging+0x8c>
+  3e:	064a      	tmov	r2, r9
+  40:	1cb3      	tloadrb	r3, [r6, r2]
+  42:	ab00      	tcmp	r3, #0
+  44:	c022      	tjeq	8c <tl_zbNwkNeighborTabAging+0x8c>
+  46:	0651      	tmov	r1, sl
+  48:	1c43      	tloadrb	r3, [r0, r1]
+  4a:	b301      	tadds	r3, #1
+  4c:	f61b      	tshftls	r3, r3, #24
+  4e:	fe1b      	tshftrs	r3, r3, #24
+  50:	1443      	tstorerb	r3, [r0, r1]
+  52:	a157      	tmovs	r1, #87	; 0x57
+  54:	1c72      	tloadrb	r2, [r6, r1]
+  56:	029a      	tcmp	r2, r3
+  58:	c818      	tjhi	8c <tl_zbNwkNeighborTabAging+0x8c>
+  5a:	065b      	tmov	r3, fp
+  5c:	a22b      	tmovs	r2, #43	; 0x2b
+  5e:	1483      	tstorerb	r3, [r0, r2]
+  60:	a32a      	tmovs	r3, #42	; 0x2a
+  62:	0659      	tmov	r1, fp
+  64:	14c1      	tstorerb	r1, [r0, r3]
+  66:	0652      	tmov	r2, sl
+  68:	1481      	tstorerb	r1, [r0, r2]
+  6a:	a329      	tmovs	r3, #41	; 0x29
+  6c:	14c1      	tstorerb	r1, [r0, r3]
+  6e:	0b0e      	tloadr	r3, [pc, #56]	; (a8 <tl_zbNwkNeighborTabAging+0xa8>)
+  70:	a036      	tmovs	r0, #54	; 0x36
+  72:	1c19      	tloadrb	r1, [r3, r0]
+  74:	a237      	tmovs	r2, #55	; 0x37
+  76:	1c9a      	tloadrb	r2, [r3, r2]
+  78:	f212      	tshftls	r2, r2, #8
+  7a:	0311      	tors	r1, r2
+  7c:	068c      	tmov	ip, r1
+  7e:	a201      	tmovs	r2, #1
+  80:	ec11      	tadds	r1, r2, #0
+  82:	0461      	tadd	r1, ip
+  84:	1419      	tstorerb	r1, [r3, r0]
+  86:	fa09      	tshftrs	r1, r1, #8
+  88:	a237      	tmovs	r2, #55	; 0x37
+  8a:	1499      	tstorerb	r1, [r3, r2]
+  8c:	b401      	tadds	r4, #1
+  8e:	f623      	tshftls	r3, r4, #24
+  90:	fe1b      	tshftrs	r3, r3, #24
+  92:	029d      	tcmp	r5, r3
+  94:	c8c9      	tjhi	2a <tl_zbNwkNeighborTabAging+0x2a>
+  96:	6001      	tadd	sp, #4
+  98:	6c3c      	tpop	{r2, r3, r4, r5}
+  9a:	0690      	tmov	r8, r2
+  9c:	0699      	tmov	r9, r3
+  9e:	06a2      	tmov	sl, r4
+  a0:	06ab      	tmov	fp, r5
+  a2:	6df0      	tpop	{r4, r5, r6, r7, pc}
+	...
+			a4: R_TC32_ABS32	g_zbInfo
+			a8: R_TC32_ABS32	g_sysDiags
+
+Disassembly of section .text.nwk_linkStEntryBuild:
+
+00000000 <nwk_linkStEntryBuild>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	065f      	tmov	r7, fp
+   4:	0656      	tmov	r6, sl
+   6:	064d      	tmov	r5, r9
+   8:	0644      	tmov	r4, r8
+   a:	64f0      	tpush	{r4, r5, r6, r7}
+   c:	6083      	tsub	sp, #12
+   e:	f609      	tshftls	r1, r1, #24
+  10:	fe09      	tshftrs	r1, r1, #24
+  12:	3101      	tstorer	r1, [sp, #4]
+  14:	0682      	tmov	sl, r0
+  16:	a700      	tmovs	r7, #0
+  18:	a400      	tmovs	r4, #0
+  1a:	a12a      	tmovs	r1, #42	; 0x2a
+  1c:	0688      	tmov	r8, r1
+  1e:	a226      	tmovs	r2, #38	; 0x26
+  20:	0691      	tmov	r9, r2
+  22:	a30e      	tmovs	r3, #14
+  24:	069b      	tmov	fp, r3
+  26:	ec06      	tadds	r6, r0, #0
+  28:	ec25      	tadds	r5, r4, #0
+  2a:	8004      	tj	36 <nwk_linkStEntryBuild+0x36>
+  2c:	ab02      	tcmp	r3, #2
+  2e:	c014      	tjeq	5a <nwk_linkStEntryBuild+0x5a>
+  30:	b701      	tadds	r7, #1
+  32:	f63f      	tshftls	r7, r7, #24
+  34:	fe3f      	tshftrs	r7, r7, #24
+  36:	97ff 9ffe 	tjl	0 <tl_zbNeighborTableNumGet>
+			36: R_TC32_CALL	tl_zbNeighborTableNumGet
+  3a:	0287      	tcmp	r7, r0
+  3c:	c233      	tjcs	a6 <nwk_linkStEntryBuild+0xa6>
+  3e:	ec38      	tadds	r0, r7, #0
+  40:	97ff 9ffe 	tjl	0 <tl_zbNeighborEntryGetFromIdx>
+			40: R_TC32_CALL	tl_zbNeighborEntryGetFromIdx
+  44:	ee04      	tsubs	r4, r0, #0
+  46:	c0f3      	tjeq	30 <nwk_linkStEntryBuild+0x30>
+  48:	0641      	tmov	r1, r8
+  4a:	1c63      	tloadrb	r3, [r4, r1]
+  4c:	ab00      	tcmp	r3, #0
+  4e:	c0ef      	tjeq	30 <nwk_linkStEntryBuild+0x30>
+  50:	064a      	tmov	r2, r9
+  52:	1ca3      	tloadrb	r3, [r4, r2]
+  54:	0659      	tmov	r1, fp
+  56:	000b      	tands	r3, r1
+  58:	c1e8      	tjne	2c <nwk_linkStEntryBuild+0x2c>
+  5a:	4da3      	tloadrb	r3, [r4, #22]
+  5c:	4de0      	tloadrb	r0, [r4, #23]
+  5e:	f200      	tshftls	r0, r0, #8
+  60:	0318      	tors	r0, r3
+  62:	97ff 9ffe 	tjl	0 <tl_zbshortAddrByIdx>
+			62: R_TC32_CALL	tl_zbshortAddrByIdx
+  66:	3000      	tstorer	r0, [sp, #0]
+  68:	0642      	tmov	r2, r8
+  6a:	1ca0      	tloadrb	r0, [r4, r2]
+  6c:	97ff 9ffe 	tjl	0 <rf_lqi2cost>
+			6c: R_TC32_CALL	rf_lqi2cost
+  70:	066b      	tmov	r3, sp
+  72:	481b      	tloadrb	r3, [r3, #0]
+  74:	4033      	tstorerb	r3, [r6, #0]
+  76:	ec73      	tadds	r3, r6, #1
+  78:	3900      	tloadr	r1, [sp, #0]
+  7a:	fa0a      	tshftrs	r2, r1, #8
+  7c:	4072      	tstorerb	r2, [r6, #1]
+  7e:	ec5e      	tadds	r6, r3, #1
+  80:	a200      	tmovs	r2, #0
+  82:	405a      	tstorerb	r2, [r3, #1]
+  84:	a107      	tmovs	r1, #7
+  86:	0008      	tands	r0, r1
+  88:	a12b      	tmovs	r1, #43	; 0x2b
+  8a:	1c62      	tloadrb	r2, [r4, r1]
+  8c:	a107      	tmovs	r1, #7
+  8e:	000a      	tands	r2, r1
+  90:	f112      	tshftls	r2, r2, #4
+  92:	e880      	tadds	r0, r0, r2
+  94:	4058      	tstorerb	r0, [r3, #1]
+  96:	b501      	tadds	r5, #1
+  98:	f62d      	tshftls	r5, r5, #24
+  9a:	fe2d      	tshftrs	r5, r5, #24
+  9c:	3a01      	tloadr	r2, [sp, #4]
+  9e:	0295      	tcmp	r5, r2
+  a0:	c201      	tjcs	a6 <nwk_linkStEntryBuild+0xa6>
+  a2:	b601      	tadds	r6, #1
+  a4:	87c4      	tj	30 <nwk_linkStEntryBuild+0x30>
+  a6:	ec2c      	tadds	r4, r5, #0
+  a8:	0655      	tmov	r5, sl
+  aa:	ac01      	tcmp	r4, #1
+  ac:	c93d      	tjls	12a <nwk_linkStEntryBuild+0x12a>
+  ae:	a300      	tmovs	r3, #0
+  b0:	0699      	tmov	r9, r3
+  b2:	0657      	tmov	r7, sl
+  b4:	a101      	tmovs	r1, #1
+  b6:	ec0b      	tadds	r3, r1, #0
+  b8:	044b      	tadd	r3, r9
+  ba:	f61b      	tshftls	r3, r3, #24
+  bc:	fe1b      	tshftrs	r3, r3, #24
+  be:	0698      	tmov	r8, r3
+  c0:	0544      	tcmp	r4, r8
+  c2:	c932      	tjls	12a <nwk_linkStEntryBuild+0x12a>
+  c4:	06bc      	tmov	ip, r7
+  c6:	a600      	tmovs	r6, #0
+  c8:	ec3a      	tadds	r2, r7, #0
+  ca:	064f      	tmov	r7, r9
+  cc:	ec29      	tadds	r1, r5, #0
+  ce:	ec25      	tadds	r5, r4, #0
+  d0:	0664      	tmov	r4, ip
+  d2:	06b4      	tmov	ip, r6
+  d4:	ec0e      	tadds	r6, r1, #0
+  d6:	0692      	tmov	sl, r2
+  d8:	8006      	tj	e8 <nwk_linkStEntryBuild+0xe8>
+  da:	0288      	tcmp	r0, r1
+  dc:	c02d      	tjeq	13a <nwk_linkStEntryBuild+0x13a>
+  de:	b301      	tadds	r3, #1
+  e0:	f61b      	tshftls	r3, r3, #24
+  e2:	fe1b      	tshftrs	r3, r3, #24
+  e4:	029d      	tcmp	r5, r3
+  e6:	c90e      	tjls	106 <nwk_linkStEntryBuild+0x106>
+  e8:	f05a      	tshftls	r2, r3, #1
+  ea:	e8d2      	tadds	r2, r2, r3
+  ec:	e8b2      	tadds	r2, r6, r2
+  ee:	4850      	tloadrb	r0, [r2, #1]
+  f0:	4861      	tloadrb	r1, [r4, #1]
+  f2:	0288      	tcmp	r0, r1
+  f4:	c2f1      	tjcs	da <nwk_linkStEntryBuild+0xda>
+  f6:	ec14      	tadds	r4, r2, #0
+  f8:	0694      	tmov	ip, r2
+  fa:	ec1f      	tadds	r7, r3, #0
+  fc:	b301      	tadds	r3, #1
+  fe:	f61b      	tshftls	r3, r3, #24
+ 100:	fe1b      	tshftrs	r3, r3, #24
+ 102:	029d      	tcmp	r5, r3
+ 104:	c8f0      	tjhi	e8 <nwk_linkStEntryBuild+0xe8>
+ 106:	ec2c      	tadds	r4, r5, #0
+ 108:	0653      	tmov	r3, sl
+ 10a:	06ba      	tmov	sl, r7
+ 10c:	ec35      	tadds	r5, r6, #0
+ 10e:	0666      	tmov	r6, ip
+ 110:	ec1f      	tadds	r7, r3, #0
+ 112:	ae00      	tcmp	r6, #0
+ 114:	c119      	tjne	14a <nwk_linkStEntryBuild+0x14a>
+ 116:	b703      	tadds	r7, #3
+ 118:	06c1      	tmov	r9, r8
+ 11a:	a101      	tmovs	r1, #1
+ 11c:	ec0b      	tadds	r3, r1, #0
+ 11e:	044b      	tadd	r3, r9
+ 120:	f61b      	tshftls	r3, r3, #24
+ 122:	fe1b      	tshftrs	r3, r3, #24
+ 124:	0698      	tmov	r8, r3
+ 126:	0544      	tcmp	r4, r8
+ 128:	c8cc      	tjhi	c4 <nwk_linkStEntryBuild+0xc4>
+ 12a:	ec20      	tadds	r0, r4, #0
+ 12c:	6003      	tadd	sp, #12
+ 12e:	6c3c      	tpop	{r2, r3, r4, r5}
+ 130:	0690      	tmov	r8, r2
+ 132:	0699      	tmov	r9, r3
+ 134:	06a2      	tmov	sl, r4
+ 136:	06ab      	tmov	fp, r5
+ 138:	6df0      	tpop	{r4, r5, r6, r7, pc}
+ 13a:	4810      	tloadrb	r0, [r2, #0]
+ 13c:	4821      	tloadrb	r1, [r4, #0]
+ 13e:	0288      	tcmp	r0, r1
+ 140:	c2cd      	tjcs	de <nwk_linkStEntryBuild+0xde>
+ 142:	ec14      	tadds	r4, r2, #0
+ 144:	0694      	tmov	ip, r2
+ 146:	ec1f      	tadds	r7, r3, #0
+ 148:	87d8      	tj	fc <nwk_linkStEntryBuild+0xfc>
+ 14a:	05ca      	tcmp	sl, r9
+ 14c:	c0e3      	tjeq	116 <nwk_linkStEntryBuild+0x116>
+ 14e:	481a      	tloadrb	r2, [r3, #0]
+ 150:	485b      	tloadrb	r3, [r3, #1]
+ 152:	f21b      	tshftls	r3, r3, #8
+ 154:	0313      	tors	r3, r2
+ 156:	f41b      	tshftls	r3, r3, #16
+ 158:	069a      	tmov	sl, r3
+ 15a:	fc1b      	tshftrs	r3, r3, #16
+ 15c:	0699      	tmov	r9, r3
+ 15e:	48bb      	tloadrb	r3, [r7, #2]
+ 160:	f75a      	tshftls	r2, r3, #29
+ 162:	ff52      	tshftrs	r2, r2, #29
+ 164:	0693      	tmov	fp, r2
+ 166:	f71a      	tshftls	r2, r3, #28
+ 168:	ffd2      	tshftrs	r2, r2, #31
+ 16a:	3200      	tstorer	r2, [sp, #0]
+ 16c:	f65a      	tshftls	r2, r3, #25
+ 16e:	ff52      	tshftrs	r2, r2, #29
+ 170:	3201      	tstorer	r2, [sp, #4]
+ 172:	f9db      	tshftrs	r3, r3, #7
+ 174:	3302      	tstorer	r3, [sp, #8]
+ 176:	ec38      	tadds	r0, r7, #0
+ 178:	0661      	tmov	r1, ip
+ 17a:	a203      	tmovs	r2, #3
+ 17c:	97ff 9ffe 	tjl	0 <memcpy>
+			17c: R_TC32_CALL	memcpy
+ 180:	064a      	tmov	r2, r9
+ 182:	4032      	tstorerb	r2, [r6, #0]
+ 184:	0651      	tmov	r1, sl
+ 186:	fe0b      	tshftrs	r3, r1, #24
+ 188:	4073      	tstorerb	r3, [r6, #1]
+ 18a:	48b3      	tloadrb	r3, [r6, #2]
+ 18c:	a207      	tmovs	r2, #7
+ 18e:	0393      	tbclrs	r3, r2
+ 190:	0659      	tmov	r1, fp
+ 192:	030b      	tors	r3, r1
+ 194:	40b3      	tstorerb	r3, [r6, #2]
+ 196:	3b00      	tloadr	r3, [sp, #0]
+ 198:	f0da      	tshftls	r2, r3, #3
+ 19a:	48b3      	tloadrb	r3, [r6, #2]
+ 19c:	a108      	tmovs	r1, #8
+ 19e:	038b      	tbclrs	r3, r1
+ 1a0:	0313      	tors	r3, r2
+ 1a2:	40b3      	tstorerb	r3, [r6, #2]
+ 1a4:	3b01      	tloadr	r3, [sp, #4]
+ 1a6:	f11a      	tshftls	r2, r3, #4
+ 1a8:	48b3      	tloadrb	r3, [r6, #2]
+ 1aa:	a170      	tmovs	r1, #112	; 0x70
+ 1ac:	038b      	tbclrs	r3, r1
+ 1ae:	0313      	tors	r3, r2
+ 1b0:	40b3      	tstorerb	r3, [r6, #2]
+ 1b2:	3b02      	tloadr	r3, [sp, #8]
+ 1b4:	f1da      	tshftls	r2, r3, #7
+ 1b6:	48b3      	tloadrb	r3, [r6, #2]
+ 1b8:	a17f      	tmovs	r1, #127	; 0x7f
+ 1ba:	000b      	tands	r3, r1
+ 1bc:	0313      	tors	r3, r2
+ 1be:	40b3      	tstorerb	r3, [r6, #2]
+ 1c0:	87a9      	tj	116 <memcpy+0x116>
+ 1c2:	46c0      	tstorerb	r0, [r0, #27]
+
+Disassembly of section .text.nwkLinkStatusCmdSend:
+
+00000000 <nwkLinkStatusCmdSend>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	0657      	tmov	r7, sl
+   4:	0646      	tmov	r6, r8
+   6:	64c0      	tpush	{r6, r7}
+   8:	ec06      	tadds	r6, r0, #0
+   a:	068a      	tmov	sl, r1
+   c:	ec14      	tadds	r4, r2, #0
+   e:	f61b      	tshftls	r3, r3, #24
+  10:	fe1b      	tshftrs	r3, r3, #24
+  12:	0698      	tmov	r8, r3
+  14:	4a13      	tloadrb	r3, [r2, #8]
+  16:	f6db      	tshftls	r3, r3, #27
+  18:	fedb      	tshftrs	r3, r3, #27
+  1a:	f05f      	tshftls	r7, r3, #1
+  1c:	e8ff      	tadds	r7, r7, r3
+  1e:	b702      	tadds	r7, #2
+  20:	f63f      	tshftls	r7, r7, #24
+  22:	fe3f      	tshftrs	r7, r7, #24
+  24:	ec39      	tadds	r1, r7, #0
+  26:	97ff 9ffe 	tjl	0 <tl_bufInitalloc>
+			26: R_TC32_CALL	tl_bufInitalloc
+  2a:	ec05      	tadds	r5, r0, #0
+  2c:	4823      	tloadrb	r3, [r4, #0]
+  2e:	4003      	tstorerb	r3, [r0, #0]
+  30:	b001      	tadds	r0, #1
+  32:	4a23      	tloadrb	r3, [r4, #8]
+  34:	406b      	tstorerb	r3, [r5, #1]
+  36:	4a22      	tloadrb	r2, [r4, #8]
+  38:	f6d3      	tshftls	r3, r2, #27
+  3a:	c010      	tjeq	5e <nwkLinkStatusCmdSend+0x5e>
+  3c:	b001      	tadds	r0, #1
+  3e:	f6d2      	tshftls	r2, r2, #27
+  40:	fed2      	tshftrs	r2, r2, #27
+  42:	f053      	tshftls	r3, r2, #1
+  44:	e89a      	tadds	r2, r3, r2
+  46:	4923      	tloadrb	r3, [r4, #4]
+  48:	4961      	tloadrb	r1, [r4, #5]
+  4a:	f209      	tshftls	r1, r1, #8
+  4c:	0319      	tors	r1, r3
+  4e:	49a3      	tloadrb	r3, [r4, #6]
+  50:	f41b      	tshftls	r3, r3, #16
+  52:	0319      	tors	r1, r3
+  54:	49e3      	tloadrb	r3, [r4, #7]
+  56:	f61b      	tshftls	r3, r3, #24
+  58:	0319      	tors	r1, r3
+  5a:	97ff 9ffe 	tjl	0 <memcpy>
+			5a: R_TC32_CALL	memcpy
+  5e:	a3c1      	tmovs	r3, #193	; 0xc1
+  60:	0642      	tmov	r2, r8
+  62:	14f2      	tstorerb	r2, [r6, r3]
+  64:	ec30      	tadds	r0, r6, #0
+  66:	0651      	tmov	r1, sl
+  68:	ec2a      	tadds	r2, r5, #0
+  6a:	ec3b      	tadds	r3, r7, #0
+  6c:	97ff 9ffe 	tjl	0 <nwk_fwdPacket>
+			6c: R_TC32_CALL	nwk_fwdPacket
+  70:	6c0c      	tpop	{r2, r3}
+  72:	0690      	tmov	r8, r2
+  74:	069a      	tmov	sl, r3
+  76:	6df0      	tpop	{r4, r5, r6, r7, pc}
+
+Disassembly of section .text.tl_zbNwkSendLinkStatus:
+
+00000000 <tl_zbNwkSendLinkStatus>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	065f      	tmov	r7, fp
+   4:	0656      	tmov	r6, sl
+   6:	064d      	tmov	r5, r9
+   8:	0644      	tmov	r4, r8
+   a:	64f0      	tpush	{r4, r5, r6, r7}
+   c:	6091      	tsub	sp, #68	; 0x44
+   e:	97ff 9ffe 	tjl	0 <tl_zbNeighborTableRouterValidNumGet>
+			e: R_TC32_CALL	tl_zbNeighborTableRouterValidNumGet
+  12:	ec04      	tadds	r4, r0, #0
+  14:	a100      	tmovs	r1, #0
+  16:	3101      	tstorer	r1, [sp, #4]
+  18:	a800      	tcmp	r0, #0
+  1a:	c000      	tjeq	1e <tl_zbNwkSendLinkStatus+0x1e>
+  1c:	80b5      	tj	18a <tl_zbNwkSendLinkStatus+0x18a>
+  1e:	a201      	tmovs	r2, #1
+  20:	3200      	tstorer	r2, [sp, #0]
+  22:	a300      	tmovs	r3, #0
+  24:	069a      	tmov	sl, r3
+  26:	3901      	tloadr	r1, [sp, #4]
+  28:	0689      	tmov	r9, r1
+  2a:	a600      	tmovs	r6, #0
+  2c:	7c02      	tadd	r4, sp, #8
+  2e:	a500      	tmovs	r5, #0
+  30:	0a72      	tloadr	r2, [pc, #456]	; (1fc <tl_zbNwkSendLinkStatus+0x1fc>)
+  32:	0690      	tmov	r8, r2
+  34:	807d      	tj	132 <tl_zbNwkSendLinkStatus+0x132>
+  36:	4923      	tloadrb	r3, [r4, #4]
+  38:	a203      	tmovs	r2, #3
+  3a:	0393      	tbclrs	r3, r2
+  3c:	a701      	tmovs	r7, #1
+  3e:	a201      	tmovs	r2, #1
+  40:	0313      	tors	r3, r2
+  42:	4123      	tstorerb	r3, [r4, #4]
+  44:	4923      	tloadrb	r3, [r4, #4]
+  46:	a23c      	tmovs	r2, #60	; 0x3c
+  48:	0393      	tbclrs	r3, r2
+  4a:	a208      	tmovs	r2, #8
+  4c:	0313      	tors	r3, r2
+  4e:	4123      	tstorerb	r3, [r4, #4]
+  50:	4962      	tloadrb	r2, [r4, #5]
+  52:	a310      	tmovs	r3, #16
+  54:	0313      	tors	r3, r2
+  56:	4163      	tstorerb	r3, [r4, #5]
+  58:	4963      	tloadrb	r3, [r4, #5]
+  5a:	a108      	tmovs	r1, #8
+  5c:	038b      	tbclrs	r3, r1
+  5e:	4163      	tstorerb	r3, [r4, #5]
+  60:	0038      	tands	r0, r7
+  62:	f043      	tshftls	r3, r0, #1
+  64:	4960      	tloadrb	r0, [r4, #5]
+  66:	a202      	tmovs	r2, #2
+  68:	0390      	tbclrs	r0, r2
+  6a:	0318      	tors	r0, r3
+  6c:	4160      	tstorerb	r0, [r4, #5]
+  6e:	7806      	tadd	r0, sp, #24
+  70:	0963      	tloadr	r1, [pc, #396]	; (200 <tl_zbNwkSendLinkStatus+0x200>)
+  72:	a208      	tmovs	r2, #8
+  74:	97ff 9ffe 	tjl	0 <memcpy>
+			74: R_TC32_CALL	memcpy
+  78:	a304      	tmovs	r3, #4
+  7a:	025b      	tnegs	r3, r3
+  7c:	2023      	tstorerh	r3, [r4, #0]
+  7e:	a366      	tmovs	r3, #102	; 0x66
+  80:	0641      	tmov	r1, r8
+  82:	1cca      	tloadrb	r2, [r1, r3]
+  84:	a367      	tmovs	r3, #103	; 0x67
+  86:	1ccb      	tloadrb	r3, [r1, r3]
+  88:	f21b      	tshftls	r3, r3, #8
+  8a:	0313      	tors	r3, r2
+  8c:	2063      	tstorerh	r3, [r4, #2]
+  8e:	41a7      	tstorerb	r7, [r4, #6]
+  90:	a370      	tmovs	r3, #112	; 0x70
+  92:	1cca      	tloadrb	r2, [r1, r3]
+  94:	41e2      	tstorerb	r2, [r4, #7]
+  96:	b201      	tadds	r2, #1
+  98:	14ca      	tstorerb	r2, [r1, r3]
+  9a:	ec20      	tadds	r0, r4, #0
+  9c:	97ff 9ffe 	tjl	0 <tl_zbNwkSendLinkStatus>
+			9c: R_TC32_CALL	getNwkHdrSize
+  a0:	4660      	tstorerb	r0, [r4, #25]
+  a2:	0657      	tmov	r7, sl
+  a4:	0652      	tmov	r2, sl
+  a6:	f613      	tshftls	r3, r2, #24
+  a8:	fe1b      	tshftrs	r3, r3, #24
+  aa:	ab1a      	tcmp	r3, #26
+  ac:	c900      	tjls	b0 <tl_zbNwkSendLinkStatus+0xb0>
+  ae:	a71a      	tmovs	r7, #26
+  b0:	f63f      	tshftls	r7, r7, #24
+  b2:	fe3f      	tshftrs	r7, r7, #24
+  b4:	7a0a      	tadd	r2, sp, #40	; 0x28
+  b6:	350a      	tstorer	r5, [sp, #40]	; 0x28
+  b8:	350c      	tstorer	r5, [sp, #48]	; 0x30
+  ba:	350d      	tstorer	r5, [sp, #52]	; 0x34
+  bc:	350e      	tstorer	r5, [sp, #56]	; 0x38
+  be:	350f      	tstorer	r5, [sp, #60]	; 0x3c
+  c0:	7b10      	tadd	r3, sp, #64	; 0x40
+  c2:	201d      	tstorerh	r5, [r3, #0]
+  c4:	b302      	tadds	r3, #2
+  c6:	a100      	tmovs	r1, #0
+  c8:	4019      	tstorerb	r1, [r3, #0]
+  ca:	a108      	tmovs	r1, #8
+  cc:	4011      	tstorerb	r1, [r2, #0]
+  ce:	a31f      	tmovs	r3, #31
+  d0:	ec19      	tadds	r1, r3, #0
+  d2:	0039      	tands	r1, r7
+  d4:	4a10      	tloadrb	r0, [r2, #8]
+  d6:	0398      	tbclrs	r0, r3
+  d8:	0301      	tors	r1, r0
+  da:	4211      	tstorerb	r1, [r2, #8]
+  dc:	0273      	tnegs	r3, r6
+  de:	0173      	taddcs	r3, r6
+  e0:	f15b      	tshftls	r3, r3, #5
+  e2:	4a11      	tloadrb	r1, [r2, #8]
+  e4:	a020      	tmovs	r0, #32
+  e6:	0381      	tbclrs	r1, r0
+  e8:	030b      	tors	r3, r1
+  ea:	4213      	tstorerb	r3, [r2, #8]
+  ec:	3b00      	tloadr	r3, [sp, #0]
+  ee:	bb01      	tsubs	r3, #1
+  f0:	eaf3      	tsubs	r3, r6, r3
+  f2:	0259      	tnegs	r1, r3
+  f4:	014b      	taddcs	r3, r1
+  f6:	f19b      	tshftls	r3, r3, #6
+  f8:	4a11      	tloadrb	r1, [r2, #8]
+  fa:	a040      	tmovs	r0, #64	; 0x40
+  fc:	0381      	tbclrs	r1, r0
+  fe:	030b      	tors	r3, r1
+ 100:	4213      	tstorerb	r3, [r2, #8]
+ 102:	064b      	tmov	r3, r9
+ 104:	5053      	tstorer	r3, [r2, #4]
+ 106:	a100      	tmovs	r1, #0
+ 108:	0589      	tcmp	r9, r1
+ 10a:	c002      	tjeq	112 <tl_zbNwkSendLinkStatus+0x112>
+ 10c:	f07b      	tshftls	r3, r7, #1
+ 10e:	e9db      	tadds	r3, r3, r7
+ 110:	0499      	tadd	r9, r3
+ 112:	0658      	tmov	r0, fp
+ 114:	ec21      	tadds	r1, r4, #0
+ 116:	a3c2      	tmovs	r3, #194	; 0xc2
+ 118:	97ff 9ffe 	tjl	0 <tl_zbNwkSendLinkStatus>
+			118: R_TC32_CALL	nwkLinkStatusCmdSend
+ 11c:	b601      	tadds	r6, #1
+ 11e:	f636      	tshftls	r6, r6, #24
+ 120:	fe36      	tshftrs	r6, r6, #24
+ 122:	3a00      	tloadr	r2, [sp, #0]
+ 124:	0296      	tcmp	r6, r2
+ 126:	c223      	tjcs	170 <tl_zbNwkSendLinkStatus+0x170>
+ 128:	0653      	tmov	r3, sl
+ 12a:	ebdf      	tsubs	r7, r3, r7
+ 12c:	f63f      	tshftls	r7, r7, #24
+ 12e:	fe3f      	tshftrs	r7, r7, #24
+ 130:	06ba      	tmov	sl, r7
+ 132:	97ff 9ffe 	tjl	0 <zb_buf_allocate>
+			132: R_TC32_CALL	zb_buf_allocate
+ 136:	0683      	tmov	fp, r0
+ 138:	a300      	tmovs	r3, #0
+ 13a:	059b      	tcmp	fp, r3
+ 13c:	c018      	tjeq	170 <tl_zbNwkSendLinkStatus+0x170>
+ 13e:	5025      	tstorer	r5, [r4, #0]
+ 140:	3503      	tstorer	r5, [sp, #12]
+ 142:	3504      	tstorer	r5, [sp, #16]
+ 144:	3505      	tstorer	r5, [sp, #20]
+ 146:	3506      	tstorer	r5, [sp, #24]
+ 148:	3507      	tstorer	r5, [sp, #28]
+ 14a:	3508      	tstorer	r5, [sp, #32]
+ 14c:	3509      	tstorer	r5, [sp, #36]	; 0x24
+ 14e:	092d      	tloadr	r1, [pc, #180]	; (204 <tl_zbNwkSendLinkStatus+0x204>)
+ 150:	a23e      	tmovs	r2, #62	; 0x3e
+ 152:	1c8b      	tloadrb	r3, [r1, r2]
+ 154:	a000      	tmovs	r0, #0
+ 156:	a108      	tmovs	r1, #8
+ 158:	0219      	tnand	r1, r3
+ 15a:	c100      	tjne	15e <tl_zbNwkSendLinkStatus+0x15e>
+ 15c:	876b      	tj	36 <tl_zbNwkSendLinkStatus+0x36>
+ 15e:	ec28      	tadds	r0, r5, #0
+ 160:	f75a      	tshftls	r2, r3, #29
+ 162:	c100      	tjne	166 <tl_zbNwkSendLinkStatus+0x166>
+ 164:	8767      	tj	36 <tl_zbNwkSendLinkStatus+0x36>
+ 166:	97ff 9ffe 	tjl	0 <ss_keyPreconfigured>
+			166: R_TC32_CALL	ss_keyPreconfigured
+ 16a:	ee43      	tsubs	r3, r0, #1
+ 16c:	0198      	tsubcs	r0, r3
+ 16e:	8762      	tj	36 <tl_zbNwkSendLinkStatus+0x36>
+ 170:	3901      	tloadr	r1, [sp, #4]
+ 172:	a900      	tcmp	r1, #0
+ 174:	c002      	tjeq	17c <tl_zbNwkSendLinkStatus+0x17c>
+ 176:	3801      	tloadr	r0, [sp, #4]
+ 178:	97ff 9ffe 	tjl	0 <ev_buf_free>
+			178: R_TC32_CALL	ev_buf_free
+ 17c:	6011      	tadd	sp, #68	; 0x44
+ 17e:	6c3c      	tpop	{r2, r3, r4, r5}
+ 180:	0690      	tmov	r8, r2
+ 182:	0699      	tmov	r9, r3
+ 184:	06a2      	tmov	sl, r4
+ 186:	06ab      	tmov	fp, r5
+ 188:	6df0      	tpop	{r4, r5, r6, r7, pc}
+ 18a:	97ff 9ffe 	tjl	0 <ev_buf_getFreeMaxSize>
+			18a: R_TC32_CALL	ev_buf_getFreeMaxSize
+ 18e:	f063      	tshftls	r3, r4, #1
+ 190:	e91b      	tadds	r3, r3, r4
+ 192:	0283      	tcmp	r3, r0
+ 194:	c825      	tjhi	1e2 <tl_zbNwkSendLinkStatus+0x1e2>
+ 196:	f060      	tshftls	r0, r4, #1
+ 198:	e900      	tadds	r0, r0, r4
+ 19a:	f400      	tshftls	r0, r0, #16
+ 19c:	fc00      	tshftrs	r0, r0, #16
+ 19e:	97ff 9ffe 	tjl	0 <ev_buf_allocate>
+			19e: R_TC32_CALL	ev_buf_allocate
+ 1a2:	3001      	tstorer	r0, [sp, #4]
+ 1a4:	a800      	tcmp	r0, #0
+ 1a6:	c022      	tjeq	1ee <tl_zbNwkSendLinkStatus+0x1ee>
+ 1a8:	3801      	tloadr	r0, [sp, #4]
+ 1aa:	ec21      	tadds	r1, r4, #0
+ 1ac:	97ff 9ffe 	tjl	0 <tl_zbNwkSendLinkStatus>
+			1ac: R_TC32_CALL	nwk_linkStEntryBuild
+ 1b0:	0682      	tmov	sl, r0
+ 1b2:	a200      	tmovs	r2, #0
+ 1b4:	0592      	tcmp	sl, r2
+ 1b6:	c100      	tjne	1ba <tl_zbNwkSendLinkStatus+0x1ba>
+ 1b8:	8731      	tj	1e <tl_zbNwkSendLinkStatus+0x1e>
+ 1ba:	a11a      	tmovs	r1, #26
+ 1bc:	97ff 9ffe 	tjl	0 <__udivsi3>
+			1bc: R_TC32_CALL	__udivsi3
+ 1c0:	f604      	tshftls	r4, r0, #24
+ 1c2:	fe24      	tshftrs	r4, r4, #24
+ 1c4:	0650      	tmov	r0, sl
+ 1c6:	a11a      	tmovs	r1, #26
+ 1c8:	97ff 9ffe 	tjl	0 <__umodsi3>
+			1c8: R_TC32_CALL	__umodsi3
+ 1cc:	f600      	tshftls	r0, r0, #24
+ 1ce:	ee43      	tsubs	r3, r0, #1
+ 1d0:	0198      	tsubcs	r0, r3
+ 1d2:	e824      	tadds	r4, r4, r0
+ 1d4:	f624      	tshftls	r4, r4, #24
+ 1d6:	fe24      	tshftrs	r4, r4, #24
+ 1d8:	3400      	tstorer	r4, [sp, #0]
+ 1da:	ac00      	tcmp	r4, #0
+ 1dc:	c000      	tjeq	1e0 <tl_zbNwkSendLinkStatus+0x1e0>
+ 1de:	8722      	tj	26 <tl_zbNwkSendLinkStatus+0x26>
+ 1e0:	87c9      	tj	176 <tl_zbNwkSendLinkStatus+0x176>
+ 1e2:	a103      	tmovs	r1, #3
+ 1e4:	97ff 9ffe 	tjl	0 <__udivsi3>
+			1e4: R_TC32_CALL	__udivsi3
+ 1e8:	f604      	tshftls	r4, r0, #24
+ 1ea:	fe24      	tshftrs	r4, r4, #24
+ 1ec:	87d3      	tj	196 <tl_zbNwkSendLinkStatus+0x196>
+ 1ee:	a0ac      	tmovs	r0, #172	; 0xac
+ 1f0:	f040      	tshftls	r0, r0, #1
+ 1f2:	a135      	tmovs	r1, #53	; 0x35
+ 1f4:	97ff 9ffe 	tjl	0 <sys_exceptionPost>
+			1f4: R_TC32_CALL	sys_exceptionPost
+ 1f8:	87c0      	tj	17c <tl_zbNwkSendLinkStatus+0x17c>
+ 1fa:	46c0      	tstorerb	r0, [r0, #27]
+ 1fc:	00000000 	.word	0x00000000
+			1fc: R_TC32_ABS32	g_zbInfo
+ 200:	0000000c 	.word	0x0000000c
+			200: R_TC32_ABS32	g_zbInfo
+ 204:	00000000 	.word	0x00000000
+			204: R_TC32_ABS32	ss_ib
+
+Disassembly of section .text.tl_zbNwkLinkStatusStart:
+
+00000000 <tl_zbNwkLinkStatusStart>:
+   0:	6500      	tpush	{lr}
+   2:	97ff 9ffe 	tjl	0 <tl_zbNwkLinkStatusStart>
+			2: R_TC32_CALL	tl_zbNwkSendLinkStatus
+   6:	a350      	tmovs	r3, #80	; 0x50
+   8:	0a03      	tloadr	r2, [pc, #12]	; (18 <tl_zbNwkLinkStatusStart+0x18>)
+   a:	1cd3      	tloadrb	r3, [r2, r3]
+   c:	ab00      	tcmp	r3, #0
+   e:	c001      	tjeq	14 <tl_zbNwkLinkStatusStart+0x14>
+  10:	0a02      	tloadr	r2, [pc, #8]	; (1c <tl_zbNwkLinkStatusStart+0x1c>)
+  12:	4013      	tstorerb	r3, [r2, #0]
+  14:	6d00      	tpop	{pc}
+  16:	46c0      	tstorerb	r0, [r0, #27]
+	...
+			18: R_TC32_ABS32	g_zbInfo
+			1c: R_TC32_ABS32	.bss.linkStExpiry
+
+Disassembly of section .text.tl_zbNwkLinkStatusTimerEvtCb:
+
+00000000 <tl_zbNwkLinkStatusTimerEvtCb>:
+   0:	6500      	tpush	{lr}
+   2:	a32d      	tmovs	r3, #45	; 0x2d
+   4:	0a09      	tloadr	r2, [pc, #36]	; (2c <tl_zbNwkLinkStatusTimerEvtCb+0x2c>)
+   6:	1cd3      	tloadrb	r3, [r2, r3]
+   8:	f75a      	tshftls	r2, r3, #29
+   a:	c509      	tjpl	20 <tl_zbNwkLinkStatusTimerEvtCb+0x20>
+   c:	0b08      	tloadr	r3, [pc, #32]	; (30 <tl_zbNwkLinkStatusTimerEvtCb+0x30>)
+   e:	481a      	tloadrb	r2, [r3, #0]
+  10:	b201      	tadds	r2, #1
+  12:	f612      	tshftls	r2, r2, #24
+  14:	fe12      	tshftrs	r2, r2, #24
+  16:	401a      	tstorerb	r2, [r3, #0]
+  18:	97ff 9ffe 	tjl	0 <tl_zbNwkLinkStatusTimerEvtCb>
+			18: R_TC32_CALL	tl_zbNwkNeighborTabAging
+  1c:	97ff 9ffe 	tjl	0 <tl_zbNwkLinkStatusTimerEvtCb>
+			1c: R_TC32_CALL	tl_zbNwkLinkStatusStart
+  20:	a200      	tmovs	r2, #0
+  22:	0b04      	tloadr	r3, [pc, #16]	; (34 <tl_zbNwkLinkStatusTimerEvtCb+0x34>)
+  24:	501a      	tstorer	r2, [r3, #0]
+  26:	a001      	tmovs	r0, #1
+  28:	0240      	tnegs	r0, r0
+  2a:	6d00      	tpop	{pc}
+	...
+			2c: R_TC32_ABS32	g_zbNwkCtx
+			30: R_TC32_ABS32	.bss.T_DBG_linkStatus
+			34: R_TC32_ABS32	.bss.linkStTimer
+
+Disassembly of section .text.nwk_linkStPeriodic:
+
+00000000 <nwk_linkStPeriodic>:
+   0:	6500      	tpush	{lr}
+   2:	0b0c      	tloadr	r3, [pc, #48]	; (34 <nwk_linkStPeriodic+0x34>)
+   4:	481a      	tloadrb	r2, [r3, #0]
+   6:	aa00      	tcmp	r2, #0
+   8:	c005      	tjeq	16 <nwk_linkStPeriodic+0x16>
+   a:	ba01      	tsubs	r2, #1
+   c:	f612      	tshftls	r2, r2, #24
+   e:	fe12      	tshftrs	r2, r2, #24
+  10:	401a      	tstorerb	r2, [r3, #0]
+  12:	aa00      	tcmp	r2, #0
+  14:	c000      	tjeq	18 <nwk_linkStPeriodic+0x18>
+  16:	6d00      	tpop	{pc}
+  18:	97ff 9ffe 	tjl	0 <drv_u32Rand>
+			18: R_TC32_CALL	drv_u32Rand
+  1c:	a37f      	tmovs	r3, #127	; 0x7f
+  1e:	ec02      	tadds	r2, r0, #0
+  20:	001a      	tands	r2, r3
+  22:	b205      	tadds	r2, #5
+  24:	0804      	tloadr	r0, [pc, #16]	; (38 <nwk_linkStPeriodic+0x38>)
+  26:	a100      	tmovs	r1, #0
+  28:	97ff 9ffe 	tjl	0 <ev_timer_taskPost>
+			28: R_TC32_CALL	ev_timer_taskPost
+  2c:	0b03      	tloadr	r3, [pc, #12]	; (3c <nwk_linkStPeriodic+0x3c>)
+  2e:	5018      	tstorer	r0, [r3, #0]
+  30:	87f1      	tj	16 <nwk_linkStPeriodic+0x16>
+  32:	46c0      	tstorerb	r0, [r0, #27]
+	...
+			34: R_TC32_ABS32	.bss.linkStExpiry
+			38: R_TC32_ABS32	tl_zbNwkLinkStatusTimerEvtCb
+			3c: R_TC32_ABS32	.bss.linkStTimer
+
+Disassembly of section .text.tl_nwkGetAverageLqi:
+
+00000000 <tl_nwkGetAverageLqi>:
+   0:	f600      	tshftls	r0, r0, #24
+   2:	fe00      	tshftrs	r0, r0, #24
+   4:	f609      	tshftls	r1, r1, #24
+   6:	fe09      	tshftrs	r1, r1, #24
+   8:	a800      	tcmp	r0, #0
+   a:	c007      	tjeq	1c <tl_nwkGetAverageLqi+0x1c>
+   c:	f103      	tshftls	r3, r0, #4
+   e:	ea18      	tsubs	r0, r3, r0
+  10:	e809      	tadds	r1, r1, r0
+  12:	e7c8      	tasrs	r0, r1, #31
+  14:	ff00      	tshftrs	r0, r0, #28
+  16:	e841      	tadds	r1, r0, r1
+  18:	f309      	tshftls	r1, r1, #12
+  1a:	fc09      	tshftrs	r1, r1, #16
+  1c:	f609      	tshftls	r1, r1, #24
+  1e:	fe08      	tshftrs	r0, r1, #24
+  20:	0770      	tjex	lr
+  22:	46c0      	tstorerb	r0, [r0, #27]
+
+Disassembly of section .text.tl_zbNwkLinkStatusCmdHandler:
+
+00000000 <tl_zbNwkLinkStatusCmdHandler>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	065f      	tmov	r7, fp
+   4:	0656      	tmov	r6, sl
+   6:	064d      	tmov	r5, r9
+   8:	0644      	tmov	r4, r8
+   a:	64f0      	tpush	{r4, r5, r6, r7}
+   c:	608c      	tsub	sp, #48	; 0x30
+   e:	ec06      	tadds	r6, r0, #0
+  10:	ec0d      	tadds	r5, r1, #0
+  12:	0693      	tmov	fp, r2
+  14:	4f82      	tloadrb	r2, [r0, #30]
+  16:	4e4b      	tloadrb	r3, [r1, #25]
+  18:	ead2      	tsubs	r2, r2, r3
+  1a:	f612      	tshftls	r2, r2, #24
+  1c:	fe12      	tshftrs	r2, r2, #24
+  1e:	0658      	tmov	r0, fp
+  20:	4a03      	tloadrb	r3, [r0, #8]
+  22:	f6db      	tshftls	r3, r3, #27
+  24:	fedb      	tshftrs	r3, r3, #27
+  26:	f059      	tshftls	r1, r3, #1
+  28:	e8cb      	tadds	r3, r1, r3
+  2a:	b302      	tadds	r3, #2
+  2c:	029a      	tcmp	r2, r3
+  2e:	c009      	tjeq	44 <tl_zbNwkLinkStatusCmdHandler+0x44>
+  30:	ec30      	tadds	r0, r6, #0
+  32:	97ff 9ffe 	tjl	0 <zb_buf_free>
+			32: R_TC32_CALL	zb_buf_free
+  36:	600c      	tadd	sp, #48	; 0x30
+  38:	6c3c      	tpop	{r2, r3, r4, r5}
+  3a:	0690      	tmov	r8, r2
+  3c:	0699      	tmov	r9, r3
+  3e:	06a2      	tmov	sl, r4
+  40:	06ab      	tmov	fp, r5
+  42:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  44:	4ff7      	tloadrb	r7, [r6, #31]
+  46:	48ab      	tloadrb	r3, [r5, #2]
+  48:	48e8      	tloadrb	r0, [r5, #3]
+  4a:	f200      	tshftls	r0, r0, #8
+  4c:	0318      	tors	r0, r3
+  4e:	97ff 9ffe 	tjl	0 <nwk_neTblGetByShortAddr>
+			4e: R_TC32_CALL	nwk_neTblGetByShortAddr
+  52:	0684      	tmov	ip, r0
+  54:	a100      	tmovs	r1, #0
+  56:	058c      	tcmp	ip, r1
+  58:	c060      	tjeq	11c <tl_zbNwkLinkStatusCmdHandler+0x11c>
+  5a:	a200      	tmovs	r2, #0
+  5c:	a327      	tmovs	r3, #39	; 0x27
+  5e:	14c2      	tstorerb	r2, [r0, r3]
+  60:	48ab      	tloadrb	r3, [r5, #2]
+  62:	48e9      	tloadrb	r1, [r5, #3]
+  64:	f209      	tshftls	r1, r1, #8
+  66:	0319      	tors	r1, r3
+  68:	ee4b      	tsubs	r3, r1, #1
+  6a:	0199      	tsubcs	r1, r3
+  6c:	a326      	tmovs	r3, #38	; 0x26
+  6e:	f049      	tshftls	r1, r1, #1
+  70:	1cc2      	tloadrb	r2, [r0, r3]
+  72:	a00e      	tmovs	r0, #14
+  74:	0382      	tbclrs	r2, r0
+  76:	030a      	tors	r2, r1
+  78:	0664      	tmov	r4, ip
+  7a:	14e2      	tstorerb	r2, [r4, r3]
+  7c:	a501      	tmovs	r5, #1
+  7e:	06aa      	tmov	sl, r5
+  80:	065b      	tmov	r3, fp
+  82:	4a1b      	tloadrb	r3, [r3, #8]
+  84:	0698      	tmov	r8, r3
+  86:	f6dd      	tshftls	r5, r3, #27
+  88:	feed      	tshftrs	r5, r5, #27
+  8a:	a300      	tmovs	r3, #0
+  8c:	ad00      	tcmp	r5, #0
+  8e:	c026      	tjeq	de <tl_zbNwkLinkStatusCmdHandler+0xde>
+  90:	065c      	tmov	r4, fp
+  92:	4922      	tloadrb	r2, [r4, #4]
+  94:	4967      	tloadrb	r7, [r4, #5]
+  96:	f23f      	tshftls	r7, r7, #8
+  98:	0317      	tors	r7, r2
+  9a:	49a2      	tloadrb	r2, [r4, #6]
+  9c:	f412      	tshftls	r2, r2, #16
+  9e:	0317      	tors	r7, r2
+  a0:	49e2      	tloadrb	r2, [r4, #7]
+  a2:	f612      	tshftls	r2, r2, #24
+  a4:	0317      	tors	r7, r2
+  a6:	0a6c      	tloadr	r2, [pc, #432]	; (258 <tl_zbNwkLinkStatusCmdHandler+0x258>)
+  a8:	a166      	tmovs	r1, #102	; 0x66
+  aa:	1c51      	tloadrb	r1, [r2, r1]
+  ac:	a067      	tmovs	r0, #103	; 0x67
+  ae:	1c10      	tloadrb	r0, [r2, r0]
+  b0:	f200      	tshftls	r0, r0, #8
+  b2:	0308      	tors	r0, r1
+  b4:	4839      	tloadrb	r1, [r7, #0]
+  b6:	487a      	tloadrb	r2, [r7, #1]
+  b8:	f212      	tshftls	r2, r2, #8
+  ba:	030a      	tors	r2, r1
+  bc:	0282      	tcmp	r2, r0
+  be:	c109      	tjne	d4 <tl_zbNwkLinkStatusCmdHandler+0xd4>
+  c0:	801c      	tj	fc <tl_zbNwkLinkStatusCmdHandler+0xfc>
+  c2:	f05a      	tshftls	r2, r3, #1
+  c4:	e8d2      	tadds	r2, r2, r3
+  c6:	e8ba      	tadds	r2, r7, r2
+  c8:	4811      	tloadrb	r1, [r2, #0]
+  ca:	4854      	tloadrb	r4, [r2, #1]
+  cc:	f224      	tshftls	r4, r4, #8
+  ce:	0321      	tors	r1, r4
+  d0:	0281      	tcmp	r1, r0
+  d2:	c014      	tjeq	fe <tl_zbNwkLinkStatusCmdHandler+0xfe>
+  d4:	b301      	tadds	r3, #1
+  d6:	f61b      	tshftls	r3, r3, #24
+  d8:	fe1b      	tshftrs	r3, r3, #24
+  da:	02ab      	tcmp	r3, r5
+  dc:	cbf1      	tjlt	c2 <tl_zbNwkLinkStatusCmdHandler+0xc2>
+  de:	029d      	tcmp	r5, r3
+  e0:	c1a6      	tjne	30 <tl_zbNwkLinkStatusCmdHandler+0x30>
+  e2:	a360      	tmovs	r3, #96	; 0x60
+  e4:	0641      	tmov	r1, r8
+  e6:	000b      	tands	r3, r1
+  e8:	ab60      	tcmp	r3, #96	; 0x60
+  ea:	c1a1      	tjne	30 <tl_zbNwkLinkStatusCmdHandler+0x30>
+  ec:	a200      	tmovs	r2, #0
+  ee:	0592      	tcmp	sl, r2
+  f0:	c19e      	tjne	30 <tl_zbNwkLinkStatusCmdHandler+0x30>
+  f2:	a32b      	tmovs	r3, #43	; 0x2b
+  f4:	0655      	tmov	r5, sl
+  f6:	0664      	tmov	r4, ip
+  f8:	14e5      	tstorerb	r5, [r4, r3]
+  fa:	8799      	tj	30 <tl_zbNwkLinkStatusCmdHandler+0x30>
+  fc:	ec3a      	tadds	r2, r7, #0
+  fe:	4891      	tloadrb	r1, [r2, #2]
+ 100:	f749      	tshftls	r1, r1, #29
+ 102:	ff49      	tshftrs	r1, r1, #29
+ 104:	a22b      	tmovs	r2, #43	; 0x2b
+ 106:	0665      	tmov	r5, ip
+ 108:	14a9      	tstorerb	r1, [r5, r2]
+ 10a:	0658      	tmov	r0, fp
+ 10c:	4a00      	tloadrb	r0, [r0, #8]
+ 10e:	0680      	tmov	r8, r0
+ 110:	f6c5      	tshftls	r5, r0, #27
+ 112:	feed      	tshftrs	r5, r5, #27
+ 114:	029d      	tcmp	r5, r3
+ 116:	c000      	tjeq	11a <tl_zbNwkLinkStatusCmdHandler+0x11a>
+ 118:	878a      	tj	30 <tl_zbNwkLinkStatusCmdHandler+0x30>
+ 11a:	87e2      	tj	e2 <tl_zbNwkLinkStatusCmdHandler+0xe2>
+ 11c:	496b      	tloadrb	r3, [r5, #5]
+ 11e:	f6d8      	tshftls	r0, r3, #27
+ 120:	c473      	tjmi	20a <tl_zbNwkLinkStatusCmdHandler+0x20a>
+ 122:	48ab      	tloadrb	r3, [r5, #2]
+ 124:	48e9      	tloadrb	r1, [r5, #3]
+ 126:	f209      	tshftls	r1, r1, #8
+ 128:	0319      	tors	r1, r3
+ 12a:	a22e      	tmovs	r2, #46	; 0x2e
+ 12c:	046a      	tadd	r2, sp
+ 12e:	0690      	tmov	r8, r2
+ 130:	0640      	tmov	r0, r8
+ 132:	97ff 9ffe 	tjl	0 <tl_idxByShortAddr>
+			132: R_TC32_CALL	tl_idxByShortAddr
+ 136:	a800      	tcmp	r0, #0
+ 138:	c000      	tjeq	13c <tl_zbNwkLinkStatusCmdHandler+0x13c>
+ 13a:	8779      	tj	30 <tl_zbNwkLinkStatusCmdHandler+0x30>
+ 13c:	3000      	tstorer	r0, [sp, #0]
+ 13e:	3001      	tstorer	r0, [sp, #4]
+ 140:	3002      	tstorer	r0, [sp, #8]
+ 142:	3003      	tstorer	r0, [sp, #12]
+ 144:	3004      	tstorer	r0, [sp, #16]
+ 146:	3005      	tstorer	r0, [sp, #20]
+ 148:	3006      	tstorer	r0, [sp, #24]
+ 14a:	3007      	tstorer	r0, [sp, #28]
+ 14c:	3008      	tstorer	r0, [sp, #32]
+ 14e:	3009      	tstorer	r0, [sp, #36]	; 0x24
+ 150:	300a      	tstorer	r0, [sp, #40]	; 0x28
+ 152:	0642      	tmov	r2, r8
+ 154:	2813      	tloadrh	r3, [r2, #0]
+ 156:	066c      	tmov	r4, sp
+ 158:	22e3      	tstorerh	r3, [r4, #22]
+ 15a:	48ab      	tloadrb	r3, [r5, #2]
+ 15c:	48ea      	tloadrb	r2, [r5, #3]
+ 15e:	f212      	tshftls	r2, r2, #8
+ 160:	031a      	tors	r2, r3
+ 162:	ec10      	tadds	r0, r2, #0
+ 164:	ee43      	tsubs	r3, r0, #1
+ 166:	0198      	tsubcs	r0, r3
+ 168:	a326      	tmovs	r3, #38	; 0x26
+ 16a:	f040      	tshftls	r0, r0, #1
+ 16c:	1ce1      	tloadrb	r1, [r4, r3]
+ 16e:	a50e      	tmovs	r5, #14
+ 170:	03a9      	tbclrs	r1, r5
+ 172:	0301      	tors	r1, r0
+ 174:	14e1      	tstorerb	r1, [r4, r3]
+ 176:	1ce0      	tloadrb	r0, [r4, r3]
+ 178:	a101      	tmovs	r1, #1
+ 17a:	0301      	tors	r1, r0
+ 17c:	14e1      	tstorerb	r1, [r4, r3]
+ 17e:	1ce1      	tloadrb	r1, [r4, r3]
+ 180:	a070      	tmovs	r0, #112	; 0x70
+ 182:	0381      	tbclrs	r1, r0
+ 184:	a020      	tmovs	r0, #32
+ 186:	0301      	tors	r1, r0
+ 188:	14e1      	tstorerb	r1, [r4, r3]
+ 18a:	a32a      	tmovs	r3, #42	; 0x2a
+ 18c:	14e7      	tstorerb	r7, [r4, r3]
+ 18e:	a100      	tmovs	r1, #0
+ 190:	aa00      	tcmp	r2, #0
+ 192:	c130      	tjne	1f6 <tl_zbNwkLinkStatusCmdHandler+0x1f6>
+ 194:	065d      	tmov	r5, fp
+ 196:	4a28      	tloadrb	r0, [r5, #8]
+ 198:	f6c0      	tshftls	r0, r0, #27
+ 19a:	fec0      	tshftrs	r0, r0, #27
+ 19c:	ec11      	tadds	r1, r2, #0
+ 19e:	a800      	tcmp	r0, #0
+ 1a0:	c029      	tjeq	1f6 <tl_zbNwkLinkStatusCmdHandler+0x1f6>
+ 1a2:	492b      	tloadrb	r3, [r5, #4]
+ 1a4:	496d      	tloadrb	r5, [r5, #5]
+ 1a6:	f22d      	tshftls	r5, r5, #8
+ 1a8:	031d      	tors	r5, r3
+ 1aa:	0659      	tmov	r1, fp
+ 1ac:	498b      	tloadrb	r3, [r1, #6]
+ 1ae:	f41b      	tshftls	r3, r3, #16
+ 1b0:	031d      	tors	r5, r3
+ 1b2:	49cb      	tloadrb	r3, [r1, #7]
+ 1b4:	f61b      	tshftls	r3, r3, #24
+ 1b6:	031d      	tors	r5, r3
+ 1b8:	0b27      	tloadr	r3, [pc, #156]	; (258 <tl_zbNwkLinkStatusCmdHandler+0x258>)
+ 1ba:	a266      	tmovs	r2, #102	; 0x66
+ 1bc:	1c9a      	tloadrb	r2, [r3, r2]
+ 1be:	a167      	tmovs	r1, #103	; 0x67
+ 1c0:	1c5f      	tloadrb	r7, [r3, r1]
+ 1c2:	f23f      	tshftls	r7, r7, #8
+ 1c4:	0317      	tors	r7, r2
+ 1c6:	482a      	tloadrb	r2, [r5, #0]
+ 1c8:	486b      	tloadrb	r3, [r5, #1]
+ 1ca:	f21b      	tshftls	r3, r3, #8
+ 1cc:	0313      	tors	r3, r2
+ 1ce:	a101      	tmovs	r1, #1
+ 1d0:	02bb      	tcmp	r3, r7
+ 1d2:	c010      	tjeq	1f6 <tl_zbNwkLinkStatusCmdHandler+0x1f6>
+ 1d4:	a300      	tmovs	r3, #0
+ 1d6:	8008      	tj	1ea <tl_zbNwkLinkStatusCmdHandler+0x1ea>
+ 1d8:	f05a      	tshftls	r2, r3, #1
+ 1da:	e8d2      	tadds	r2, r2, r3
+ 1dc:	1d51      	tloadrb	r1, [r2, r5]
+ 1de:	e8aa      	tadds	r2, r5, r2
+ 1e0:	4852      	tloadrb	r2, [r2, #1]
+ 1e2:	f212      	tshftls	r2, r2, #8
+ 1e4:	030a      	tors	r2, r1
+ 1e6:	02ba      	tcmp	r2, r7
+ 1e8:	c034      	tjeq	254 <tl_zbNwkLinkStatusCmdHandler+0x254>
+ 1ea:	b301      	tadds	r3, #1
+ 1ec:	f61b      	tshftls	r3, r3, #24
+ 1ee:	fe1b      	tshftrs	r3, r3, #24
+ 1f0:	0283      	tcmp	r3, r0
+ 1f2:	cbf1      	tjlt	1d8 <tl_zbNwkLinkStatusCmdHandler+0x1d8>
+ 1f4:	a100      	tmovs	r1, #0
+ 1f6:	0668      	tmov	r0, sp
+ 1f8:	97ff 9ffe 	tjl	0 <tl_zbNeighborTableUpdate>
+			1f8: R_TC32_CALL	tl_zbNeighborTableUpdate
+ 1fc:	0684      	tmov	ip, r0
+ 1fe:	a200      	tmovs	r2, #0
+ 200:	0692      	tmov	sl, r2
+ 202:	0594      	tcmp	ip, r2
+ 204:	c000      	tjeq	208 <tl_zbNwkLinkStatusCmdHandler+0x208>
+ 206:	873b      	tj	80 <tl_zbNwkLinkStatusCmdHandler+0x80>
+ 208:	8712      	tj	30 <tl_zbNwkLinkStatusCmdHandler+0x30>
+ 20a:	4d33      	tloadrb	r3, [r6, #20]
+ 20c:	ab02      	tcmp	r3, #2
+ 20e:	c007      	tjeq	220 <tl_zbNwkLinkStatusCmdHandler+0x220>
+ 210:	48ab      	tloadrb	r3, [r5, #2]
+ 212:	48e9      	tloadrb	r1, [r5, #3]
+ 214:	f209      	tshftls	r1, r1, #8
+ 216:	0319      	tors	r1, r3
+ 218:	a32e      	tmovs	r3, #46	; 0x2e
+ 21a:	046b      	tadd	r3, sp
+ 21c:	0698      	tmov	r8, r3
+ 21e:	8787      	tj	130 <tl_zbNwkLinkStatusCmdHandler+0x130>
+ 220:	4b32      	tloadrb	r2, [r6, #12]
+ 222:	4b73      	tloadrb	r3, [r6, #13]
+ 224:	f21b      	tshftls	r3, r3, #8
+ 226:	0313      	tors	r3, r2
+ 228:	48aa      	tloadrb	r2, [r5, #2]
+ 22a:	48e9      	tloadrb	r1, [r5, #3]
+ 22c:	f209      	tshftls	r1, r1, #8
+ 22e:	0311      	tors	r1, r2
+ 230:	a42e      	tmovs	r4, #46	; 0x2e
+ 232:	046c      	tadd	r4, sp
+ 234:	06a0      	tmov	r8, r4
+ 236:	028b      	tcmp	r3, r1
+ 238:	c000      	tjeq	23c <tl_zbNwkLinkStatusCmdHandler+0x23c>
+ 23a:	8779      	tj	130 <tl_zbNwkLinkStatusCmdHandler+0x130>
+ 23c:	ec2b      	tadds	r3, r5, #0
+ 23e:	b310      	tadds	r3, #16
+ 240:	ec08      	tadds	r0, r1, #0
+ 242:	ec19      	tadds	r1, r3, #0
+ 244:	ec22      	tadds	r2, r4, #0
+ 246:	97ff 9ffe 	tjl	0 <tl_zbNwkAddrMapAdd>
+			246: R_TC32_CALL	tl_zbNwkAddrMapAdd
+ 24a:	48ab      	tloadrb	r3, [r5, #2]
+ 24c:	48e9      	tloadrb	r1, [r5, #3]
+ 24e:	f209      	tshftls	r1, r1, #8
+ 250:	0319      	tors	r1, r3
+ 252:	876d      	tj	130 <tl_zbNwkLinkStatusCmdHandler+0x130>
+ 254:	a101      	tmovs	r1, #1
+ 256:	87ce      	tj	1f6 <tl_zbNwkLinkStatusCmdHandler+0x1f6>
+ 258:	00000000 	.word	0x00000000
+			258: R_TC32_ABS32	g_zbInfo
+
+Disassembly of section .text.tl_zbNwkReportCmdHandler:
+
+00000000 <tl_zbNwkReportCmdHandler>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	480e      	tloadrb	r6, [r1, #0]
+   4:	484c      	tloadrb	r4, [r1, #1]
+   6:	f224      	tshftls	r4, r4, #8
+   8:	0b0b      	tloadr	r3, [pc, #44]	; (38 <tl_zbNwkReportCmdHandler+0x38>)
+   a:	a566      	tmovs	r5, #102	; 0x66
+   c:	1d5d      	tloadrb	r5, [r3, r5]
+   e:	a767      	tmovs	r7, #103	; 0x67
+  10:	1ddb      	tloadrb	r3, [r3, r7]
+  12:	f21b      	tshftls	r3, r3, #8
+  14:	0334      	tors	r4, r6
+  16:	032b      	tors	r3, r5
+  18:	029c      	tcmp	r4, r3
+  1a:	c009      	tjeq	30 <tl_zbNwkReportCmdHandler+0x30>
+  1c:	498b      	tloadrb	r3, [r1, #6]
+  1e:	ab00      	tcmp	r3, #0
+  20:	c102      	tjne	28 <tl_zbNwkReportCmdHandler+0x28>
+  22:	97ff 9ffe 	tjl	0 <zb_buf_free>
+			22: R_TC32_CALL	zb_buf_free
+  26:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  28:	a3c8      	tmovs	r3, #200	; 0xc8
+  2a:	97ff 9ffe 	tjl	0 <nwkReportCmdSend>
+			2a: R_TC32_CALL	nwkReportCmdSend
+  2e:	87fa      	tj	26 <tl_zbNwkReportCmdHandler+0x26>
+  30:	ec11      	tadds	r1, r2, #0
+  32:	97ff 9ffe 	tjl	0 <nwkReportCmdHandler>
+			32: R_TC32_CALL	nwkReportCmdHandler
+  36:	87f6      	tj	fffffff0 <g_zbInfo+0xfffffff0>
+  38:	00000000 	.word	0x00000000
+			38: R_TC32_ABS32	g_zbInfo
+
+Disassembly of section .text.tl_zbNwkSendNwkStatusCmd:
+
+00000000 <tl_zbNwkSendNwkStatusCmd>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	065f      	tmov	r7, fp
+   4:	0656      	tmov	r6, sl
+   6:	064d      	tmov	r5, r9
+   8:	0644      	tmov	r4, r8
+   a:	64f0      	tpush	{r4, r5, r6, r7}
+   c:	6082      	tsub	sp, #8
+   e:	ec07      	tadds	r7, r0, #0
+  10:	ec0e      	tadds	r6, r1, #0
+  12:	ec14      	tadds	r4, r2, #0
+  14:	f61b      	tshftls	r3, r3, #24
+  16:	fe1b      	tshftrs	r3, r3, #24
+  18:	0698      	tmov	r8, r3
+  1a:	4993      	tloadrb	r3, [r2, #6]
+  1c:	ab0c      	tcmp	r3, #12
+  1e:	c01d      	tjeq	5c <tl_zbNwkSendNwkStatusCmd+0x5c>
+  20:	ec38      	tadds	r0, r7, #0
+  22:	a104      	tmovs	r1, #4
+  24:	97ff 9ffe 	tjl	0 <tl_bufInitalloc>
+			24: R_TC32_CALL	tl_bufInitalloc
+  28:	ec05      	tadds	r5, r0, #0
+  2a:	4823      	tloadrb	r3, [r4, #0]
+  2c:	4003      	tstorerb	r3, [r0, #0]
+  2e:	49a3      	tloadrb	r3, [r4, #6]
+  30:	4043      	tstorerb	r3, [r0, #1]
+  32:	b002      	tadds	r0, #2
+  34:	ed21      	tadds	r1, r4, #4
+  36:	a202      	tmovs	r2, #2
+  38:	97ff 9ffe 	tjl	0 <memcpy>
+			38: R_TC32_CALL	memcpy
+  3c:	a3c1      	tmovs	r3, #193	; 0xc1
+  3e:	0642      	tmov	r2, r8
+  40:	14fa      	tstorerb	r2, [r7, r3]
+  42:	ec38      	tadds	r0, r7, #0
+  44:	ec31      	tadds	r1, r6, #0
+  46:	ec2a      	tadds	r2, r5, #0
+  48:	a304      	tmovs	r3, #4
+  4a:	97ff 9ffe 	tjl	0 <nwk_fwdPacket>
+			4a: R_TC32_CALL	nwk_fwdPacket
+  4e:	6002      	tadd	sp, #8
+  50:	6c3c      	tpop	{r2, r3, r4, r5}
+  52:	0690      	tmov	r8, r2
+  54:	0699      	tmov	r9, r3
+  56:	06a2      	tmov	sl, r4
+  58:	06ab      	tmov	fp, r5
+  5a:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  5c:	4888      	tloadrb	r0, [r1, #2]
+  5e:	48ca      	tloadrb	r2, [r1, #3]
+  60:	f212      	tshftls	r2, r2, #8
+  62:	0940      	tloadr	r1, [pc, #256]	; (164 <tl_zbNwkSendNwkStatusCmd+0x164>)
+  64:	068a      	tmov	sl, r1
+  66:	a366      	tmovs	r3, #102	; 0x66
+  68:	1cc9      	tloadrb	r1, [r1, r3]
+  6a:	a367      	tmovs	r3, #103	; 0x67
+  6c:	0655      	tmov	r5, sl
+  6e:	1ceb      	tloadrb	r3, [r5, r3]
+  70:	f21b      	tshftls	r3, r3, #8
+  72:	0302      	tors	r2, r0
+  74:	030b      	tors	r3, r1
+  76:	029a      	tcmp	r2, r3
+  78:	c01c      	tjeq	b4 <tl_zbNwkSendNwkStatusCmd+0xb4>
+  7a:	4833      	tloadrb	r3, [r6, #0]
+  7c:	4870      	tloadrb	r0, [r6, #1]
+  7e:	f200      	tshftls	r0, r0, #8
+  80:	0318      	tors	r0, r3
+  82:	97ff 9ffe 	tjl	0 <nwkRoutingTabEntryDstFind>
+			82: R_TC32_CALL	nwkRoutingTabEntryDstFind
+  86:	a800      	tcmp	r0, #0
+  88:	c014      	tjeq	b4 <tl_zbNwkSendNwkStatusCmd+0xb4>
+  8a:	4883      	tloadrb	r3, [r0, #2]
+  8c:	48c2      	tloadrb	r2, [r0, #3]
+  8e:	f212      	tshftls	r2, r2, #8
+  90:	031a      	tors	r2, r3
+  92:	0b35      	tloadr	r3, [pc, #212]	; (168 <tl_zbNwkSendNwkStatusCmd+0x168>)
+  94:	a147      	tmovs	r1, #71	; 0x47
+  96:	1c59      	tloadrb	r1, [r3, r1]
+  98:	a548      	tmovs	r5, #72	; 0x48
+  9a:	1d5b      	tloadrb	r3, [r3, r5]
+  9c:	f21b      	tshftls	r3, r3, #8
+  9e:	030b      	tors	r3, r1
+  a0:	029a      	tcmp	r2, r3
+  a2:	c005      	tjeq	b0 <tl_zbNwkSendNwkStatusCmd+0xb0>
+  a4:	48b1      	tloadrb	r1, [r6, #2]
+  a6:	48f3      	tloadrb	r3, [r6, #3]
+  a8:	f21b      	tshftls	r3, r3, #8
+  aa:	030b      	tors	r3, r1
+  ac:	029a      	tcmp	r2, r3
+  ae:	c1b7      	tjne	20 <tl_zbNwkSendNwkStatusCmd+0x20>
+  b0:	97ff 9ffe 	tjl	0 <nwkRoutingTabEntryClear>
+			b0: R_TC32_CALL	nwkRoutingTabEntryClear
+  b4:	4833      	tloadrb	r3, [r6, #0]
+  b6:	4870      	tloadrb	r0, [r6, #1]
+  b8:	f200      	tshftls	r0, r0, #8
+  ba:	0318      	tors	r0, r3
+  bc:	97ff 9ffe 	tjl	0 <nwkValidNeighborToFwd>
+			bc: R_TC32_CALL	nwkValidNeighborToFwd
+  c0:	ee05      	tsubs	r5, r0, #0
+  c2:	c02f      	tjeq	124 <tl_zbNwkSendNwkStatusCmd+0x124>
+  c4:	48b0      	tloadrb	r0, [r6, #2]
+  c6:	48f2      	tloadrb	r2, [r6, #3]
+  c8:	f212      	tshftls	r2, r2, #8
+  ca:	a166      	tmovs	r1, #102	; 0x66
+  cc:	0653      	tmov	r3, sl
+  ce:	1c59      	tloadrb	r1, [r3, r1]
+  d0:	a367      	tmovs	r3, #103	; 0x67
+  d2:	069c      	tmov	ip, r3
+  d4:	0653      	tmov	r3, sl
+  d6:	0463      	tadd	r3, ip
+  d8:	481b      	tloadrb	r3, [r3, #0]
+  da:	f21b      	tshftls	r3, r3, #8
+  dc:	0302      	tors	r2, r0
+  de:	030b      	tors	r3, r1
+  e0:	029a      	tcmp	r2, r3
+  e2:	c01f      	tjeq	124 <tl_zbNwkSendNwkStatusCmd+0x124>
+  e4:	4833      	tloadrb	r3, [r6, #0]
+  e6:	4872      	tloadrb	r2, [r6, #1]
+  e8:	f212      	tshftls	r2, r2, #8
+  ea:	031a      	tors	r2, r3
+  ec:	0691      	tmov	r9, r2
+  ee:	ec38      	tadds	r0, r7, #0
+  f0:	a104      	tmovs	r1, #4
+  f2:	97ff 9ffe 	tjl	0 <tl_bufInitalloc>
+			f2: R_TC32_CALL	tl_bufInitalloc
+  f6:	ec05      	tadds	r5, r0, #0
+  f8:	4823      	tloadrb	r3, [r4, #0]
+  fa:	4003      	tstorerb	r3, [r0, #0]
+  fc:	49a3      	tloadrb	r3, [r4, #6]
+  fe:	4043      	tstorerb	r3, [r0, #1]
+ 100:	b002      	tadds	r0, #2
+ 102:	ed21      	tadds	r1, r4, #4
+ 104:	a202      	tmovs	r2, #2
+ 106:	97ff 9ffe 	tjl	0 <memcpy>
+			106: R_TC32_CALL	memcpy
+ 10a:	a3c1      	tmovs	r3, #193	; 0xc1
+ 10c:	0640      	tmov	r0, r8
+ 10e:	14f8      	tstorerb	r0, [r7, r3]
+ 110:	3500      	tstorer	r5, [sp, #0]
+ 112:	a304      	tmovs	r3, #4
+ 114:	3301      	tstorer	r3, [sp, #4]
+ 116:	ec38      	tadds	r0, r7, #0
+ 118:	ec31      	tadds	r1, r6, #0
+ 11a:	064a      	tmov	r2, r9
+ 11c:	a300      	tmovs	r3, #0
+ 11e:	97ff 9ffe 	tjl	0 <nwk_tx>
+			11e: R_TC32_CALL	nwk_tx
+ 122:	8794      	tj	4e <tl_zbNwkSendNwkStatusCmd+0x4e>
+ 124:	0810      	tloadr	r0, [pc, #64]	; (168 <tl_zbNwkSendNwkStatusCmd+0x168>)
+ 126:	0682      	tmov	sl, r0
+ 128:	a147      	tmovs	r1, #71	; 0x47
+ 12a:	068b      	tmov	fp, r1
+ 12c:	ec28      	tadds	r0, r5, #0
+ 12e:	97ff 9ffe 	tjl	0 <tl_zbNeighborTabSearchForRouter>
+			12e: R_TC32_CALL	tl_zbNeighborTabSearchForRouter
+ 132:	ee05      	tsubs	r5, r0, #0
+ 134:	c0d6      	tjeq	e4 <tl_zbNwkSendNwkStatusCmd+0xe4>
+ 136:	4dab      	tloadrb	r3, [r5, #22]
+ 138:	4de8      	tloadrb	r0, [r5, #23]
+ 13a:	f200      	tshftls	r0, r0, #8
+ 13c:	0318      	tors	r0, r3
+ 13e:	97ff 9ffe 	tjl	0 <tl_zbshortAddrByIdx>
+			13e: R_TC32_CALL	tl_zbshortAddrByIdx
+ 142:	0681      	tmov	r9, r0
+ 144:	0653      	tmov	r3, sl
+ 146:	045b      	tadd	r3, fp
+ 148:	481a      	tloadrb	r2, [r3, #0]
+ 14a:	0650      	tmov	r0, sl
+ 14c:	a148      	tmovs	r1, #72	; 0x48
+ 14e:	1c43      	tloadrb	r3, [r0, r1]
+ 150:	f21b      	tshftls	r3, r3, #8
+ 152:	0313      	tors	r3, r2
+ 154:	054b      	tcmp	r3, r9
+ 156:	c0e9      	tjeq	12c <tl_zbNwkSendNwkStatusCmd+0x12c>
+ 158:	5c83      	tloadr	r3, [r0, #72]	; 0x48
+ 15a:	f21b      	tshftls	r3, r3, #8
+ 15c:	fc1b      	tshftrs	r3, r3, #16
+ 15e:	054b      	tcmp	r3, r9
+ 160:	c0e4      	tjeq	12c <tl_zbNwkSendNwkStatusCmd+0x12c>
+ 162:	87c4      	tj	ee <tl_zbNwkSendNwkStatusCmd+0xee>
+	...
+			164: R_TC32_ABS32	g_zbInfo
+			168: R_TC32_ABS32	g_zbNwkCtx
+
+Disassembly of section .text.my_tl_zbNwkSendNwkStatusCmd:
+
+00000000 <my_tl_zbNwkSendNwkStatusCmd>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	0657      	tmov	r7, sl
+   4:	0646      	tmov	r6, r8
+   6:	64c0      	tpush	{r6, r7}
+   8:	6088      	tsub	sp, #32
+   a:	ec05      	tadds	r5, r0, #0
+   c:	4bc3      	tloadrb	r3, [r0, #15]
+   e:	b302      	tadds	r3, #2
+  10:	f61b      	tshftls	r3, r3, #24
+  12:	fe1b      	tshftrs	r3, r3, #24
+  14:	069a      	tmov	sl, r3
+  16:	ec19      	tadds	r1, r3, #0
+  18:	97ff 9ffe 	tjl	0 <tl_bufInitalloc>
+			18: R_TC32_CALL	tl_bufInitalloc
+  1c:	ec07      	tadds	r7, r0, #0
+  1e:	482b      	tloadrb	r3, [r5, #0]
+  20:	4003      	tstorerb	r3, [r0, #0]
+  22:	486b      	tloadrb	r3, [r5, #1]
+  24:	4043      	tstorerb	r3, [r0, #1]
+  26:	b002      	tadds	r0, #2
+  28:	4bea      	tloadrb	r2, [r5, #15]
+  2a:	ec29      	tadds	r1, r5, #0
+  2c:	b110      	tadds	r1, #16
+  2e:	97ff 9ffe 	tjl	0 <memcpy>
+			2e: R_TC32_CALL	memcpy
+  32:	a300      	tmovs	r3, #0
+  34:	3300      	tstorer	r3, [sp, #0]
+  36:	3301      	tstorer	r3, [sp, #4]
+  38:	3302      	tstorer	r3, [sp, #8]
+  3a:	3303      	tstorer	r3, [sp, #12]
+  3c:	3304      	tstorer	r3, [sp, #16]
+  3e:	3305      	tstorer	r3, [sp, #20]
+  40:	3306      	tstorer	r3, [sp, #24]
+  42:	3307      	tstorer	r3, [sp, #28]
+  44:	a33e      	tmovs	r3, #62	; 0x3e
+  46:	0a35      	tloadr	r2, [pc, #212]	; (11c <my_tl_zbNwkSendNwkStatusCmd+0x11c>)
+  48:	1cd3      	tloadrb	r3, [r2, r3]
+  4a:	a000      	tmovs	r0, #0
+  4c:	f71a      	tshftls	r2, r3, #28
+  4e:	c501      	tjpl	54 <my_tl_zbNwkSendNwkStatusCmd+0x54>
+  50:	f75a      	tshftls	r2, r3, #29
+  52:	c15d      	tjne	110 <my_tl_zbNwkSendNwkStatusCmd+0x110>
+  54:	066c      	tmov	r4, sp
+  56:	a201      	tmovs	r2, #1
+  58:	f043      	tshftls	r3, r0, #1
+  5a:	4960      	tloadrb	r0, [r4, #5]
+  5c:	a102      	tmovs	r1, #2
+  5e:	0388      	tbclrs	r0, r1
+  60:	0318      	tors	r0, r3
+  62:	4160      	tstorerb	r0, [r4, #5]
+  64:	4923      	tloadrb	r3, [r4, #4]
+  66:	a103      	tmovs	r1, #3
+  68:	038b      	tbclrs	r3, r1
+  6a:	a101      	tmovs	r1, #1
+  6c:	030b      	tors	r3, r1
+  6e:	4123      	tstorerb	r3, [r4, #4]
+  70:	4923      	tloadrb	r3, [r4, #4]
+  72:	a13c      	tmovs	r1, #60	; 0x3c
+  74:	038b      	tbclrs	r3, r1
+  76:	a108      	tmovs	r1, #8
+  78:	030b      	tors	r3, r1
+  7a:	4123      	tstorerb	r3, [r4, #4]
+  7c:	48a8      	tloadrb	r0, [r5, #2]
+  7e:	0010      	tands	r0, r2
+  80:	f100      	tshftls	r0, r0, #4
+  82:	4961      	tloadrb	r1, [r4, #5]
+  84:	a310      	tmovs	r3, #16
+  86:	0399      	tbclrs	r1, r3
+  88:	0301      	tors	r1, r0
+  8a:	4161      	tstorerb	r1, [r4, #5]
+  8c:	48e9      	tloadrb	r1, [r5, #3]
+  8e:	000a      	tands	r2, r1
+  90:	f0d1      	tshftls	r1, r2, #3
+  92:	4962      	tloadrb	r2, [r4, #5]
+  94:	a008      	tmovs	r0, #8
+  96:	0382      	tbclrs	r2, r0
+  98:	030a      	tors	r2, r1
+  9a:	4162      	tstorerb	r2, [r4, #5]
+  9c:	4962      	tloadrb	r2, [r4, #5]
+  9e:	0690      	tmov	r8, r2
+  a0:	0213      	tnand	r3, r2
+  a2:	c12d      	tjne	100 <my_tl_zbNwkSendNwkStatusCmd+0x100>
+  a4:	0e1e      	tloadr	r6, [pc, #120]	; (120 <my_tl_zbNwkSendNwkStatusCmd+0x120>)
+  a6:	0643      	tmov	r3, r8
+  a8:	f71b      	tshftls	r3, r3, #28
+  aa:	c504      	tjpl	b6 <my_tl_zbNwkSendNwkStatusCmd+0xb6>
+  ac:	ed29      	tadds	r1, r5, #4
+  ae:	7802      	tadd	r0, sp, #8
+  b0:	a208      	tmovs	r2, #8
+  b2:	97ff 9ffe 	tjl	0 <memcpy>
+			b2: R_TC32_CALL	memcpy
+  b6:	4b2a      	tloadrb	r2, [r5, #12]
+  b8:	4b6b      	tloadrb	r3, [r5, #13]
+  ba:	f21b      	tshftls	r3, r3, #8
+  bc:	0313      	tors	r3, r2
+  be:	2023      	tstorerh	r3, [r4, #0]
+  c0:	4eb2      	tloadrb	r2, [r6, #26]
+  c2:	4ef3      	tloadrb	r3, [r6, #27]
+  c4:	f21b      	tshftls	r3, r3, #8
+  c6:	0313      	tors	r3, r2
+  c8:	2063      	tstorerh	r3, [r4, #2]
+  ca:	a378      	tmovs	r3, #120	; 0x78
+  cc:	1cf3      	tloadrb	r3, [r6, r3]
+  ce:	f05b      	tshftls	r3, r3, #1
+  d0:	41a3      	tstorerb	r3, [r4, #6]
+  d2:	a370      	tmovs	r3, #112	; 0x70
+  d4:	1cf2      	tloadrb	r2, [r6, r3]
+  d6:	41e2      	tstorerb	r2, [r4, #7]
+  d8:	b201      	tadds	r2, #1
+  da:	14f2      	tstorerb	r2, [r6, r3]
+  dc:	0668      	tmov	r0, sp
+  de:	97ff 9ffe 	tjl	0 <my_tl_zbNwkSendNwkStatusCmd>
+			de: R_TC32_CALL	getNwkHdrSize
+  e2:	4660      	tstorerb	r0, [r4, #25]
+  e4:	4baa      	tloadrb	r2, [r5, #14]
+  e6:	a3c1      	tmovs	r3, #193	; 0xc1
+  e8:	14ea      	tstorerb	r2, [r5, r3]
+  ea:	ec28      	tadds	r0, r5, #0
+  ec:	0669      	tmov	r1, sp
+  ee:	ec3a      	tadds	r2, r7, #0
+  f0:	0653      	tmov	r3, sl
+  f2:	97ff 9ffe 	tjl	0 <nwk_fwdPacket>
+			f2: R_TC32_CALL	nwk_fwdPacket
+  f6:	6008      	tadd	sp, #32
+  f8:	6c0c      	tpop	{r2, r3}
+  fa:	0690      	tmov	r8, r2
+  fc:	069a      	tmov	sl, r3
+  fe:	6df0      	tpop	{r4, r5, r6, r7, pc}
+ 100:	0e07      	tloadr	r6, [pc, #28]	; (120 <my_tl_zbNwkSendNwkStatusCmd+0x120>)
+ 102:	ec31      	tadds	r1, r6, #0
+ 104:	b10c      	tadds	r1, #12
+ 106:	7804      	tadd	r0, sp, #16
+ 108:	a208      	tmovs	r2, #8
+ 10a:	97ff 9ffe 	tjl	0 <memcpy>
+			10a: R_TC32_CALL	memcpy
+ 10e:	87ca      	tj	ffffff98 <ss_keyPreconfigured+0xffffff98>
+ 110:	97ff 9ffe 	tjl	0 <ss_keyPreconfigured>
+			110: R_TC32_CALL	ss_keyPreconfigured
+ 114:	ee43      	tsubs	r3, r0, #1
+ 116:	0198      	tsubcs	r0, r3
+ 118:	879c      	tj	54 <my_tl_zbNwkSendNwkStatusCmd+0x54>
+ 11a:	46c0      	tstorerb	r0, [r0, #27]
+	...
+			11c: R_TC32_ABS32	ss_ib
+			120: R_TC32_ABS32	g_zbInfo
+
+Disassembly of section .text.tl_zbNwkStatusCmdHandler:
+
+00000000 <tl_zbNwkStatusCmdHandler>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	ec04      	tadds	r4, r0, #0
+   4:	ec0d      	tadds	r5, r1, #0
+   6:	ec16      	tadds	r6, r2, #0
+   8:	4993      	tloadrb	r3, [r2, #6]
+   a:	ab00      	tcmp	r3, #0
+   c:	c049      	tjeq	a2 <tl_zbNwkStatusCmdHandler+0xa2>
+   e:	ab02      	tcmp	r3, #2
+  10:	c845      	tjhi	9e <tl_zbNwkStatusCmdHandler+0x9e>
+  12:	4913      	tloadrb	r3, [r2, #4]
+  14:	4950      	tloadrb	r0, [r2, #5]
+  16:	f200      	tshftls	r0, r0, #8
+  18:	0318      	tors	r0, r3
+  1a:	97ff 9ffe 	tjl	0 <nwk_neTblGetByShortAddr>
+			1a: R_TC32_CALL	nwk_neTblGetByShortAddr
+  1e:	4932      	tloadrb	r2, [r6, #4]
+  20:	4973      	tloadrb	r3, [r6, #5]
+  22:	f21b      	tshftls	r3, r3, #8
+  24:	0313      	tors	r3, r2
+  26:	0f5d      	tloadr	r7, [pc, #372]	; (19c <tl_zbNwkStatusCmdHandler+0x19c>)
+  28:	a266      	tmovs	r2, #102	; 0x66
+  2a:	1cb9      	tloadrb	r1, [r7, r2]
+  2c:	a267      	tmovs	r2, #103	; 0x67
+  2e:	1cba      	tloadrb	r2, [r7, r2]
+  30:	f212      	tshftls	r2, r2, #8
+  32:	030a      	tors	r2, r1
+  34:	0293      	tcmp	r3, r2
+  36:	c100      	tjne	3a <tl_zbNwkStatusCmdHandler+0x3a>
+  38:	809b      	tj	172 <tl_zbNwkStatusCmdHandler+0x172>
+  3a:	a800      	tcmp	r0, #0
+  3c:	c006      	tjeq	4c <tl_zbNwkStatusCmdHandler+0x4c>
+  3e:	a226      	tmovs	r2, #38	; 0x26
+  40:	1c82      	tloadrb	r2, [r0, r2]
+  42:	a17e      	tmovs	r1, #126	; 0x7e
+  44:	000a      	tands	r2, r1
+  46:	aa14      	tcmp	r2, #20
+  48:	c100      	tjne	4c <tl_zbNwkStatusCmdHandler+0x4c>
+  4a:	8092      	tj	172 <tl_zbNwkStatusCmdHandler+0x172>
+  4c:	482b      	tloadrb	r3, [r5, #0]
+  4e:	4868      	tloadrb	r0, [r5, #1]
+  50:	f200      	tshftls	r0, r0, #8
+  52:	0318      	tors	r0, r3
+  54:	97ff 9ffe 	tjl	0 <nwk_neTblGetByShortAddr>
+			54: R_TC32_CALL	nwk_neTblGetByShortAddr
+  58:	482b      	tloadrb	r3, [r5, #0]
+  5a:	4869      	tloadrb	r1, [r5, #1]
+  5c:	f209      	tshftls	r1, r1, #8
+  5e:	0319      	tors	r1, r3
+  60:	a366      	tmovs	r3, #102	; 0x66
+  62:	1cfa      	tloadrb	r2, [r7, r3]
+  64:	a367      	tmovs	r3, #103	; 0x67
+  66:	1cfb      	tloadrb	r3, [r7, r3]
+  68:	f21b      	tshftls	r3, r3, #8
+  6a:	0313      	tors	r3, r2
+  6c:	0299      	tcmp	r1, r3
+  6e:	c007      	tjeq	80 <tl_zbNwkStatusCmdHandler+0x80>
+  70:	a800      	tcmp	r0, #0
+  72:	c01a      	tjeq	aa <tl_zbNwkStatusCmdHandler+0xaa>
+  74:	a326      	tmovs	r3, #38	; 0x26
+  76:	1cc3      	tloadrb	r3, [r0, r3]
+  78:	a27e      	tmovs	r2, #126	; 0x7e
+  7a:	0013      	tands	r3, r2
+  7c:	ab14      	tcmp	r3, #20
+  7e:	c114      	tjne	aa <tl_zbNwkStatusCmdHandler+0xaa>
+  80:	4933      	tloadrb	r3, [r6, #4]
+  82:	4970      	tloadrb	r0, [r6, #5]
+  84:	f200      	tshftls	r0, r0, #8
+  86:	0318      	tors	r0, r3
+  88:	97ff 9ffe 	tjl	0 <nwkRoutingTabEntryDstActiveGet>
+			88: R_TC32_CALL	nwkRoutingTabEntryDstActiveGet
+  8c:	a800      	tcmp	r0, #0
+  8e:	c008      	tjeq	a2 <tl_zbNwkStatusCmdHandler+0xa2>
+  90:	a303      	tmovs	r3, #3
+  92:	4103      	tstorerb	r3, [r0, #4]
+  94:	482b      	tloadrb	r3, [r5, #0]
+  96:	4869      	tloadrb	r1, [r5, #1]
+  98:	f209      	tshftls	r1, r1, #8
+  9a:	0319      	tors	r1, r3
+  9c:	8005      	tj	aa <tl_zbNwkStatusCmdHandler+0xaa>
+  9e:	ab0c      	tcmp	r3, #12
+  a0:	c025      	tjeq	ee <tl_zbNwkStatusCmdHandler+0xee>
+  a2:	482b      	tloadrb	r3, [r5, #0]
+  a4:	4869      	tloadrb	r1, [r5, #1]
+  a6:	f209      	tshftls	r1, r1, #8
+  a8:	0319      	tors	r1, r3
+  aa:	4923      	tloadrb	r3, [r4, #4]
+  ac:	4962      	tloadrb	r2, [r4, #5]
+  ae:	f212      	tshftls	r2, r2, #8
+  b0:	031a      	tors	r2, r3
+  b2:	49a3      	tloadrb	r3, [r4, #6]
+  b4:	f41b      	tshftls	r3, r3, #16
+  b6:	031a      	tors	r2, r3
+  b8:	49e3      	tloadrb	r3, [r4, #7]
+  ba:	f61b      	tshftls	r3, r3, #24
+  bc:	031a      	tors	r2, r3
+  be:	4e6b      	tloadrb	r3, [r5, #25]
+  c0:	4fa0      	tloadrb	r0, [r4, #30]
+  c2:	0684      	tmov	ip, r0
+  c4:	0836      	tloadr	r0, [pc, #216]	; (1a0 <tl_zbNwkStatusCmdHandler+0x1a0>)
+  c6:	ec0f      	tadds	r7, r1, #0
+  c8:	0007      	tands	r7, r0
+  ca:	0287      	tcmp	r7, r0
+  cc:	c02a      	tjeq	124 <tl_zbNwkStatusCmdHandler+0x124>
+  ce:	0b33      	tloadr	r3, [pc, #204]	; (19c <tl_zbNwkStatusCmdHandler+0x19c>)
+  d0:	a266      	tmovs	r2, #102	; 0x66
+  d2:	1c9a      	tloadrb	r2, [r3, r2]
+  d4:	a067      	tmovs	r0, #103	; 0x67
+  d6:	1c1b      	tloadrb	r3, [r3, r0]
+  d8:	f21b      	tshftls	r3, r3, #8
+  da:	0313      	tors	r3, r2
+  dc:	0299      	tcmp	r1, r3
+  de:	c024      	tjeq	12a <tl_zbNwkStatusCmdHandler+0x12a>
+  e0:	49ab      	tloadrb	r3, [r5, #6]
+  e2:	ab00      	tcmp	r3, #0
+  e4:	c12a      	tjne	13c <tl_zbNwkStatusCmdHandler+0x13c>
+  e6:	ec20      	tadds	r0, r4, #0
+  e8:	97ff 9ffe 	tjl	0 <zb_buf_free>
+			e8: R_TC32_CALL	zb_buf_free
+  ec:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  ee:	480b      	tloadrb	r3, [r1, #0]
+  f0:	4849      	tloadrb	r1, [r1, #1]
+  f2:	f209      	tshftls	r1, r1, #8
+  f4:	0319      	tors	r1, r3
+  f6:	0b29      	tloadr	r3, [pc, #164]	; (19c <tl_zbNwkStatusCmdHandler+0x19c>)
+  f8:	a266      	tmovs	r2, #102	; 0x66
+  fa:	1c9a      	tloadrb	r2, [r3, r2]
+  fc:	a067      	tmovs	r0, #103	; 0x67
+  fe:	1c1b      	tloadrb	r3, [r3, r0]
+ 100:	f21b      	tshftls	r3, r3, #8
+ 102:	0313      	tors	r3, r2
+ 104:	0299      	tcmp	r1, r3
+ 106:	c0d0      	tjeq	aa <tl_zbNwkStatusCmdHandler+0xaa>
+ 108:	49ab      	tloadrb	r3, [r5, #6]
+ 10a:	ab00      	tcmp	r3, #0
+ 10c:	c0cd      	tjeq	aa <tl_zbNwkStatusCmdHandler+0xaa>
+ 10e:	0b25      	tloadr	r3, [pc, #148]	; (1a4 <tl_zbNwkStatusCmdHandler+0x1a4>)
+ 110:	4b21      	tloadrb	r1, [r4, #12]
+ 112:	4b62      	tloadrb	r2, [r4, #13]
+ 114:	f212      	tshftls	r2, r2, #8
+ 116:	030a      	tors	r2, r1
+ 118:	a147      	tmovs	r1, #71	; 0x47
+ 11a:	145a      	tstorerb	r2, [r3, r1]
+ 11c:	fa12      	tshftrs	r2, r2, #8
+ 11e:	a148      	tmovs	r1, #72	; 0x48
+ 120:	145a      	tstorerb	r2, [r3, r1]
+ 122:	87be      	tj	a2 <tl_zbNwkStatusCmdHandler+0xa2>
+ 124:	49a9      	tloadrb	r1, [r5, #6]
+ 126:	a900      	tcmp	r1, #0
+ 128:	c10f      	tjne	14a <tl_zbNwkStatusCmdHandler+0x14a>
+ 12a:	4933      	tloadrb	r3, [r6, #4]
+ 12c:	4971      	tloadrb	r1, [r6, #5]
+ 12e:	f209      	tshftls	r1, r1, #8
+ 130:	0319      	tors	r1, r3
+ 132:	49b2      	tloadrb	r2, [r6, #6]
+ 134:	ec20      	tadds	r0, r4, #0
+ 136:	97ff 9ffe 	tjl	0 <tl_zbNwkNlmeNwkStatusInd>
+			136: R_TC32_CALL	tl_zbNwkNlmeNwkStatusInd
+ 13a:	87d7      	tj	ec <tl_zbNwkStatusCmdHandler+0xec>
+ 13c:	ec20      	tadds	r0, r4, #0
+ 13e:	ec29      	tadds	r1, r5, #0
+ 140:	ec32      	tadds	r2, r6, #0
+ 142:	a3c9      	tmovs	r3, #201	; 0xc9
+ 144:	97ff 9ffe 	tjl	0 <tl_zbNwkStatusCmdHandler>
+			144: R_TC32_CALL	tl_zbNwkSendNwkStatusCmd
+ 148:	87d0      	tj	ec <tl_zbNwkStatusCmdHandler+0xec>
+ 14a:	e8d2      	tadds	r2, r2, r3
+ 14c:	0661      	tmov	r1, ip
+ 14e:	eacb      	tsubs	r3, r1, r3
+ 150:	f61b      	tshftls	r3, r3, #24
+ 152:	fe1b      	tshftrs	r3, r3, #24
+ 154:	ec20      	tadds	r0, r4, #0
+ 156:	ec29      	tadds	r1, r5, #0
+ 158:	97ff 9ffe 	tjl	0 <nwkBrcTimerStart>
+			158: R_TC32_CALL	nwkBrcTimerStart
+ 15c:	a800      	tcmp	r0, #0
+ 15e:	c111      	tjne	184 <tl_zbNwkStatusCmdHandler+0x184>
+ 160:	482b      	tloadrb	r3, [r5, #0]
+ 162:	4869      	tloadrb	r1, [r5, #1]
+ 164:	f209      	tshftls	r1, r1, #8
+ 166:	0319      	tors	r1, r3
+ 168:	ec0b      	tadds	r3, r1, #0
+ 16a:	003b      	tands	r3, r7
+ 16c:	02bb      	tcmp	r3, r7
+ 16e:	c1ae      	tjne	ce <tl_zbNwkStatusCmdHandler+0xce>
+ 170:	87db      	tj	12a <tl_zbNwkStatusCmdHandler+0x12a>
+ 172:	ec18      	tadds	r0, r3, #0
+ 174:	97ff 9ffe 	tjl	0 <nwkRoutingTabEntryDstActiveGet>
+			174: R_TC32_CALL	nwkRoutingTabEntryDstActiveGet
+ 178:	a800      	tcmp	r0, #0
+ 17a:	c100      	tjne	17e <tl_zbNwkStatusCmdHandler+0x17e>
+ 17c:	8766      	tj	4c <tl_zbNwkStatusCmdHandler+0x4c>
+ 17e:	a303      	tmovs	r3, #3
+ 180:	4103      	tstorerb	r3, [r0, #4]
+ 182:	8763      	tj	4c <tl_zbNwkStatusCmdHandler+0x4c>
+ 184:	48ab      	tloadrb	r3, [r5, #2]
+ 186:	48e8      	tloadrb	r0, [r5, #3]
+ 188:	f200      	tshftls	r0, r0, #8
+ 18a:	0318      	tors	r0, r3
+ 18c:	49e9      	tloadrb	r1, [r5, #7]
+ 18e:	97ff 9ffe 	tjl	0 <nwkBrcTransEntryFind>
+			18e: R_TC32_CALL	nwkBrcTransEntryFind
+ 192:	a800      	tcmp	r0, #0
+ 194:	c0a7      	tjeq	e6 <tl_zbNwkStatusCmdHandler+0xe6>
+ 196:	97ff 9ffe 	tjl	0 <nwkBrcTransTabEntryClear>
+			196: R_TC32_CALL	nwkBrcTransTabEntryClear
+ 19a:	87a4      	tj	ffffff4c <g_zbInfo+0xffffff4c>
+ 19c:	00000000 	.word	0x00000000
+			19c: R_TC32_ABS32	g_zbInfo
+ 1a0:	0000fff8 	.word	0x0000fff8
+ 1a4:	00000000 	.word	0x00000000
+			1a4: R_TC32_ABS32	g_zbNwkCtx
+
+Disassembly of section .text.tl_zbNwkTaskProc:
+
+00000000 <tl_zbNwkTaskProc>:
+   0:	6570      	tpush	{r4, r5, r6, lr}
+   2:	6082      	tsub	sp, #8
+   4:	066c      	tmov	r4, sp
+   6:	a003      	tmovs	r0, #3
+   8:	0669      	tmov	r1, sp
+   a:	97ff 9ffe 	tjl	0 <tl_zbTaskQPop>
+			a: R_TC32_CALL	tl_zbTaskQPop
+   e:	a800      	tcmp	r0, #0
+  10:	c014      	tjeq	3c <tl_zbNwkTaskProc+0x3c>
+  12:	3801      	tloadr	r0, [sp, #4]
+  14:	a800      	tcmp	r0, #0
+  16:	c011      	tjeq	3c <tl_zbNwkTaskProc+0x3c>
+  18:	a3c0      	tmovs	r3, #192	; 0xc0
+  1a:	1cc6      	tloadrb	r6, [r0, r3]
+  1c:	a200      	tmovs	r2, #0
+  1e:	0d16      	tloadr	r5, [pc, #88]	; (78 <tl_zbNwkTaskProc+0x78>)
+  20:	8002      	tj	28 <tl_zbNwkTaskProc+0x28>
+  22:	b201      	tadds	r2, #1
+  24:	aa0b      	tcmp	r2, #11
+  26:	c009      	tjeq	3c <tl_zbNwkTaskProc+0x3c>
+  28:	f0d3      	tshftls	r3, r2, #3
+  2a:	18e9      	tloadr	r1, [r5, r3]
+  2c:	02b1      	tcmp	r1, r6
+  2e:	c1f8      	tjne	22 <tl_zbNwkTaskProc+0x22>
+  30:	e8eb      	tadds	r3, r5, r3
+  32:	585b      	tloadr	r3, [r3, #4]
+  34:	ab00      	tcmp	r3, #0
+  36:	c0f4      	tjeq	22 <tl_zbNwkTaskProc+0x22>
+  38:	9000 9822 	tjl	80 <tl_zbNwkTaskProc+0x80>
+  3c:	a001      	tmovs	r0, #1
+  3e:	0669      	tmov	r1, sp
+  40:	97ff 9ffe 	tjl	0 <tl_zbTaskQPop>
+			40: R_TC32_CALL	tl_zbTaskQPop
+  44:	a800      	tcmp	r0, #0
+  46:	c014      	tjeq	72 <tl_zbNwkTaskProc+0x72>
+  48:	5860      	tloadr	r0, [r4, #4]
+  4a:	a800      	tcmp	r0, #0
+  4c:	c011      	tjeq	72 <tl_zbNwkTaskProc+0x72>
+  4e:	a3c0      	tmovs	r3, #192	; 0xc0
+  50:	1cc5      	tloadrb	r5, [r0, r3]
+  52:	a200      	tmovs	r2, #0
+  54:	0c09      	tloadr	r4, [pc, #36]	; (7c <tl_zbNwkTaskProc+0x7c>)
+  56:	8002      	tj	5e <tl_zbNwkTaskProc+0x5e>
+  58:	b201      	tadds	r2, #1
+  5a:	aa0c      	tcmp	r2, #12
+  5c:	c009      	tjeq	72 <tl_zbNwkTaskProc+0x72>
+  5e:	f0d3      	tshftls	r3, r2, #3
+  60:	18e1      	tloadr	r1, [r4, r3]
+  62:	028d      	tcmp	r5, r1
+  64:	c1f8      	tjne	58 <tl_zbNwkTaskProc+0x58>
+  66:	e8e3      	tadds	r3, r4, r3
+  68:	585b      	tloadr	r3, [r3, #4]
+  6a:	ab00      	tcmp	r3, #0
+  6c:	c0f4      	tjeq	58 <tl_zbNwkTaskProc+0x58>
+  6e:	9000 9807 	tjl	80 <tl_zbNwkTaskProc+0x80>
+  72:	6002      	tadd	sp, #8
+  74:	6d70      	tpop	{r4, r5, r6, pc}
+  76:	46c0      	tstorerb	r0, [r0, #27]
+	...
+			78: R_TC32_ABS32	.rodata.g_zbNwkEventFromHighTbl
+			7c: R_TC32_ABS32	.rodata.g_zbNwkEventFromMacTbl
+  80:	0718      	tjex	r3
+  82:	46c0      	tstorerb	r0, [r0, #27]
+
+Disassembly of section .text.tl_zbNwkNibSet:
+
+00000000 <tl_zbNwkNibSet>:
+   0:	6510      	tpush	{r4, lr}
+   2:	f600      	tshftls	r0, r0, #24
+   4:	fe00      	tshftrs	r0, r0, #24
+   6:	a89a      	tcmp	r0, #154	; 0x9a
+   8:	c01f      	tjeq	4a <tl_zbNwkNibSet+0x4a>
+   a:	a89d      	tcmp	r0, #157	; 0x9d
+   c:	c024      	tjeq	58 <tl_zbNwkNibSet+0x58>
+   e:	a88e      	tcmp	r0, #142	; 0x8e
+  10:	c02e      	tjeq	70 <tl_zbNwkNibSet+0x70>
+  12:	a89b      	tcmp	r0, #155	; 0x9b
+  14:	c00d      	tjeq	32 <tl_zbNwkNibSet+0x32>
+  16:	a8aa      	tcmp	r0, #170	; 0xaa
+  18:	c036      	tjeq	88 <tl_zbNwkNibSet+0x88>
+  1a:	a880      	tcmp	r0, #128	; 0x80
+  1c:	c03e      	tjeq	9c <tl_zbNwkNibSet+0x9c>
+  1e:	a896      	tcmp	r0, #150	; 0x96
+  20:	c04d      	tjeq	be <tl_zbNwkNibSet+0xbe>
+  22:	a8ac      	tcmp	r0, #172	; 0xac
+  24:	c000      	tjeq	28 <tl_zbNwkNibSet+0x28>
+  26:	6d10      	tpop	{r4, pc}
+  28:	4811      	tloadrb	r1, [r2, #0]
+  2a:	a37b      	tmovs	r3, #123	; 0x7b
+  2c:	0a2c      	tloadr	r2, [pc, #176]	; (e0 <tl_zbNwkNibSet+0xe0>)
+  2e:	14d1      	tstorerb	r1, [r2, r3]
+  30:	87f9      	tj	26 <tl_zbNwkNibSet+0x26>
+  32:	092b      	tloadr	r1, [pc, #172]	; (e0 <tl_zbNwkNibSet+0xe0>)
+  34:	a379      	tmovs	r3, #121	; 0x79
+  36:	4812      	tloadrb	r2, [r2, #0]
+  38:	a001      	tmovs	r0, #1
+  3a:	0010      	tands	r0, r2
+  3c:	f0c0      	tshftls	r0, r0, #3
+  3e:	1cca      	tloadrb	r2, [r1, r3]
+  40:	a408      	tmovs	r4, #8
+  42:	03a2      	tbclrs	r2, r4
+  44:	0302      	tors	r2, r0
+  46:	14ca      	tstorerb	r2, [r1, r3]
+  48:	87ed      	tj	26 <tl_zbNwkNibSet+0x26>
+  4a:	0825      	tloadr	r0, [pc, #148]	; (e0 <tl_zbNwkNibSet+0xe0>)
+  4c:	b05c      	tadds	r0, #92	; 0x5c
+  4e:	ec11      	tadds	r1, r2, #0
+  50:	a208      	tmovs	r2, #8
+  52:	97ff 9ffe 	tjl	0 <memcpy>
+			52: R_TC32_CALL	memcpy
+  56:	87e6      	tj	26 <tl_zbNwkNibSet+0x26>
+  58:	0921      	tloadr	r1, [pc, #132]	; (e0 <tl_zbNwkNibSet+0xe0>)
+  5a:	a379      	tmovs	r3, #121	; 0x79
+  5c:	4812      	tloadrb	r2, [r2, #0]
+  5e:	a001      	tmovs	r0, #1
+  60:	0010      	tands	r0, r2
+  62:	f100      	tshftls	r0, r0, #4
+  64:	1cca      	tloadrb	r2, [r1, r3]
+  66:	a410      	tmovs	r4, #16
+  68:	03a2      	tbclrs	r2, r4
+  6a:	0302      	tors	r2, r0
+  6c:	14ca      	tstorerb	r2, [r1, r3]
+  6e:	87da      	tj	26 <tl_zbNwkNibSet+0x26>
+  70:	091b      	tloadr	r1, [pc, #108]	; (e0 <tl_zbNwkNibSet+0xe0>)
+  72:	a379      	tmovs	r3, #121	; 0x79
+  74:	4812      	tloadrb	r2, [r2, #0]
+  76:	a001      	tmovs	r0, #1
+  78:	0010      	tands	r0, r2
+  7a:	f040      	tshftls	r0, r0, #1
+  7c:	1cca      	tloadrb	r2, [r1, r3]
+  7e:	a402      	tmovs	r4, #2
+  80:	03a2      	tbclrs	r2, r4
+  82:	0302      	tors	r2, r0
+  84:	14ca      	tstorerb	r2, [r1, r3]
+  86:	87ce      	tj	26 <tl_zbNwkNibSet+0x26>
+  88:	0915      	tloadr	r1, [pc, #84]	; (e0 <tl_zbNwkNibSet+0xe0>)
+  8a:	a379      	tmovs	r3, #121	; 0x79
+  8c:	4810      	tloadrb	r0, [r2, #0]
+  8e:	f1c0      	tshftls	r0, r0, #7
+  90:	1cca      	tloadrb	r2, [r1, r3]
+  92:	a47f      	tmovs	r4, #127	; 0x7f
+  94:	0022      	tands	r2, r4
+  96:	0302      	tors	r2, r0
+  98:	14ca      	tstorerb	r2, [r1, r3]
+  9a:	87c4      	tj	26 <tl_zbNwkNibSet+0x26>
+  9c:	0c11      	tloadr	r4, [pc, #68]	; (e4 <tl_zbNwkNibSet+0xe4>)
+  9e:	ec20      	tadds	r0, r4, #0
+  a0:	ec11      	tadds	r1, r2, #0
+  a2:	a202      	tmovs	r2, #2
+  a4:	97ff 9ffe 	tjl	0 <memcpy>
+			a4: R_TC32_CALL	memcpy
+  a8:	bc18      	tsubs	r4, #24
+  aa:	4e22      	tloadrb	r2, [r4, #24]
+  ac:	4e63      	tloadrb	r3, [r4, #25]
+  ae:	f21b      	tshftls	r3, r3, #8
+  b0:	0313      	tors	r3, r2
+  b2:	a264      	tmovs	r2, #100	; 0x64
+  b4:	14a3      	tstorerb	r3, [r4, r2]
+  b6:	fa1b      	tshftrs	r3, r3, #8
+  b8:	a265      	tmovs	r2, #101	; 0x65
+  ba:	14a3      	tstorerb	r3, [r4, r2]
+  bc:	87b3      	tj	26 <tl_zbNwkNibSet+0x26>
+  be:	0c0a      	tloadr	r4, [pc, #40]	; (e8 <tl_zbNwkNibSet+0xe8>)
+  c0:	ec20      	tadds	r0, r4, #0
+  c2:	ec11      	tadds	r1, r2, #0
+  c4:	a202      	tmovs	r2, #2
+  c6:	97ff 9ffe 	tjl	0 <memcpy>
+			c6: R_TC32_CALL	memcpy
+  ca:	bc1a      	tsubs	r4, #26
+  cc:	4ea2      	tloadrb	r2, [r4, #26]
+  ce:	4ee3      	tloadrb	r3, [r4, #27]
+  d0:	f21b      	tshftls	r3, r3, #8
+  d2:	0313      	tors	r3, r2
+  d4:	a266      	tmovs	r2, #102	; 0x66
+  d6:	14a3      	tstorerb	r3, [r4, r2]
+  d8:	fa1b      	tshftrs	r3, r3, #8
+  da:	a267      	tmovs	r2, #103	; 0x67
+  dc:	14a3      	tstorerb	r3, [r4, r2]
+  de:	87a2      	tj	26 <tl_zbNwkNibSet+0x26>
+  e0:	00000000 	.word	0x00000000
+			e0: R_TC32_ABS32	g_zbInfo
+  e4:	00000018 	.word	0x00000018
+			e4: R_TC32_ABS32	g_zbInfo
+  e8:	0000001a 	.word	0x0000001a
+			e8: R_TC32_ABS32	g_zbInfo
+
+Disassembly of section .text.is_device_factory_new:
+
+00000000 <is_device_factory_new>:
+   0:	a32d      	tmovs	r3, #45	; 0x2d
+   2:	0a03      	tloadr	r2, [pc, #12]	; (10 <is_device_factory_new+0x10>)
+   4:	1cd0      	tloadrb	r0, [r2, r3]
+   6:	f7c0      	tshftls	r0, r0, #31
+   8:	ffc0      	tshftrs	r0, r0, #31
+   a:	f600      	tshftls	r0, r0, #24
+   c:	fe00      	tshftrs	r0, r0, #24
+   e:	0770      	tjex	lr
+  10:	00000000 	.word	0x00000000
+			10: R_TC32_ABS32	g_zbNwkCtx

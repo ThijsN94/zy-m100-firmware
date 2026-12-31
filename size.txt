@@ -1,0 +1,14 @@
+firmware/out/zy_m100_zrd.elf  :
+section              size      addr
+.vectors              592         0
+.ram_code            5912       592
+.text              172976      6512
+.rodata              4560    179488
+.data                 532   8659712
+.bss                26332   8660256
+.sdk_version           24   8686588
+.comment               82         0
+.TC32.attributes       16         0
+Total              211026
+
+

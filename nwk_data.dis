@@ -1,0 +1,2185 @@
+
+nwk_data.o:     file format elf32-littletc32
+
+
+Disassembly of section .text.tl_nwkDataIndRegister:
+
+00000000 <tl_nwkDataIndRegister>:
+   0:	0b01      	tloadr	r3, [pc, #4]	; (8 <tl_nwkDataIndRegister+0x8>)
+   2:	5018      	tstorer	r0, [r3, #0]
+   4:	0770      	tjex	lr
+   6:	46c0      	tstorerb	r0, [r0, #27]
+   8:	00000000 	.word	0x00000000
+			8: R_TC32_ABS32	.bss.g_nwkDataIndCb
+
+Disassembly of section .text.tl_edBrcDataSkipParentSet:
+
+00000000 <tl_edBrcDataSkipParentSet>:
+   0:	0b01      	tloadr	r3, [pc, #4]	; (8 <tl_edBrcDataSkipParentSet+0x8>)
+   2:	4018      	tstorerb	r0, [r3, #0]
+   4:	0770      	tjex	lr
+   6:	46c0      	tstorerb	r0, [r0, #27]
+   8:	00000000 	.word	0x00000000
+			8: R_TC32_ABS32	.bss.g_edBrcSkipParent
+
+Disassembly of section .text.nwkNldeDataCnf:
+
+00000000 <nwkNldeDataCnf>:
+   0:	6500      	tpush	{lr}
+   2:	ec03      	tadds	r3, r0, #0
+   4:	4142      	tstorerb	r2, [r0, #5]
+   6:	4101      	tstorerb	r1, [r0, #4]
+   8:	0802      	tloadr	r0, [pc, #8]	; (14 <nwkNldeDataCnf+0x14>)
+   a:	ec19      	tadds	r1, r3, #0
+   c:	97ff 9ffe 	tjl	0 <tl_zbTaskPost>
+			c: R_TC32_CALL	tl_zbTaskPost
+  10:	6d00      	tpop	{pc}
+  12:	46c0      	tstorerb	r0, [r0, #27]
+  14:	00000000 	.word	0x00000000
+			14: R_TC32_ABS32	aps_nwk_data_confirm_cb
+
+Disassembly of section .text.nwkNldeDataInd:
+
+00000000 <nwkNldeDataInd>:
+   0:	6530      	tpush	{r4, r5, lr}
+   2:	6085      	tsub	sp, #20
+   4:	ec04      	tadds	r4, r0, #0
+   6:	a300      	tmovs	r3, #0
+   8:	3303      	tstorer	r3, [sp, #12]
+   a:	494a      	tloadrb	r2, [r1, #5]
+   c:	a001      	tmovs	r0, #1
+   e:	0010      	tands	r0, r2
+  10:	0243      	tnegs	r3, r0
+  12:	0158      	taddcs	r0, r3
+  14:	b001      	tadds	r0, #1
+  16:	066b      	tmov	r3, sp
+  18:	4158      	tstorerb	r0, [r3, #5]
+  1a:	480d      	tloadrb	r5, [r1, #0]
+  1c:	4848      	tloadrb	r0, [r1, #1]
+  1e:	f200      	tshftls	r0, r0, #8
+  20:	0328      	tors	r0, r5
+  22:	2118      	tstorerh	r0, [r3, #8]
+  24:	488d      	tloadrb	r5, [r1, #2]
+  26:	48c8      	tloadrb	r0, [r1, #3]
+  28:	f200      	tshftls	r0, r0, #8
+  2a:	0328      	tors	r0, r5
+  2c:	2158      	tstorerh	r0, [r3, #10]
+  2e:	4e49      	tloadrb	r1, [r1, #25]
+  30:	4fa0      	tloadrb	r0, [r4, #30]
+  32:	ea40      	tsubs	r0, r0, r1
+  34:	4118      	tstorerb	r0, [r3, #4]
+  36:	4925      	tloadrb	r5, [r4, #4]
+  38:	4960      	tloadrb	r0, [r4, #5]
+  3a:	f200      	tshftls	r0, r0, #8
+  3c:	0328      	tors	r0, r5
+  3e:	49a5      	tloadrb	r5, [r4, #6]
+  40:	f42d      	tshftls	r5, r5, #16
+  42:	0328      	tors	r0, r5
+  44:	49e5      	tloadrb	r5, [r4, #7]
+  46:	f62d      	tshftls	r5, r5, #24
+  48:	0328      	tors	r0, r5
+  4a:	e841      	tadds	r1, r0, r1
+  4c:	3100      	tstorer	r1, [sp, #0]
+  4e:	4fe1      	tloadrb	r1, [r4, #31]
+  50:	41d9      	tstorerb	r1, [r3, #7]
+  52:	4b20      	tloadrb	r0, [r4, #12]
+  54:	4b61      	tloadrb	r1, [r4, #13]
+  56:	f209      	tshftls	r1, r1, #8
+  58:	0301      	tors	r1, r0
+  5a:	2219      	tstorerh	r1, [r3, #16]
+  5c:	a179      	tmovs	r1, #121	; 0x79
+  5e:	0812      	tloadr	r0, [pc, #72]	; (a8 <nwkNldeDataInd+0xa8>)
+  60:	1c41      	tloadrb	r1, [r0, r1]
+  62:	f648      	tshftls	r0, r1, #25
+  64:	c50a      	tjpl	7c <nwkNldeDataInd+0x7c>
+  66:	4820      	tloadrb	r0, [r4, #0]
+  68:	4861      	tloadrb	r1, [r4, #1]
+  6a:	f209      	tshftls	r1, r1, #8
+  6c:	0301      	tors	r1, r0
+  6e:	48a0      	tloadrb	r0, [r4, #2]
+  70:	f400      	tshftls	r0, r0, #16
+  72:	0301      	tors	r1, r0
+  74:	48e0      	tloadrb	r0, [r4, #3]
+  76:	f600      	tshftls	r0, r0, #24
+  78:	0301      	tors	r1, r0
+  7a:	3103      	tstorer	r1, [sp, #12]
+  7c:	f792      	tshftls	r2, r2, #30
+  7e:	ffd2      	tshftrs	r2, r2, #31
+  80:	419a      	tstorerb	r2, [r3, #6]
+  82:	ec20      	tadds	r0, r4, #0
+  84:	0669      	tmov	r1, sp
+  86:	a212      	tmovs	r2, #18
+  88:	97ff 9ffe 	tjl	0 <memcpy>
+			88: R_TC32_CALL	memcpy
+  8c:	0b07      	tloadr	r3, [pc, #28]	; (ac <nwkNldeDataInd+0xac>)
+  8e:	581b      	tloadr	r3, [r3, #0]
+  90:	ab00      	tcmp	r3, #0
+  92:	c002      	tjeq	9a <nwkNldeDataInd+0x9a>
+  94:	ec20      	tadds	r0, r4, #0
+  96:	9000 980d 	tjl	b4 <nwkNldeDataInd+0xb4>
+  9a:	0805      	tloadr	r0, [pc, #20]	; (b0 <nwkNldeDataInd+0xb0>)
+  9c:	ec21      	tadds	r1, r4, #0
+  9e:	97ff 9ffe 	tjl	0 <tl_zbTaskPost>
+			9e: R_TC32_CALL	tl_zbTaskPost
+  a2:	6005      	tadd	sp, #20
+  a4:	6d30      	tpop	{r4, r5, pc}
+  a6:	46c0      	tstorerb	r0, [r0, #27]
+	...
+			a8: R_TC32_ABS32	g_zbInfo
+			ac: R_TC32_ABS32	.bss.g_nwkDataIndCb
+			b0: R_TC32_ABS32	aps_nwk_data_indication_cb
+  b4:	0718      	tjex	r3
+  b6:	46c0      	tstorerb	r0, [r0, #27]
+
+Disassembly of section .text.tl_zbNwkInterPanDataReq:
+
+00000000 <tl_zbNwkInterPanDataReq>:
+   0:	6570      	tpush	{r4, r5, r6, lr}
+   2:	6088      	tsub	sp, #32
+   4:	ec05      	tadds	r5, r0, #0
+   6:	066c      	tmov	r4, sp
+   8:	a300      	tmovs	r3, #0
+   a:	3300      	tstorer	r3, [sp, #0]
+   c:	3301      	tstorer	r3, [sp, #4]
+   e:	3302      	tstorer	r3, [sp, #8]
+  10:	3303      	tstorer	r3, [sp, #12]
+  12:	3304      	tstorer	r3, [sp, #16]
+  14:	3305      	tstorer	r3, [sp, #20]
+  16:	a600      	tmovs	r6, #0
+  18:	066a      	tmov	r2, sp
+  1a:	b21a      	tadds	r2, #26
+  1c:	4016      	tstorerb	r6, [r2, #0]
+  1e:	7907      	tadd	r1, sp, #28
+  20:	200b      	tstorerh	r3, [r1, #0]
+  22:	480a      	tloadrb	r2, [r1, #0]
+  24:	a303      	tmovs	r3, #3
+  26:	0313      	tors	r3, r2
+  28:	400b      	tstorerb	r3, [r1, #0]
+  2a:	480b      	tloadrb	r3, [r1, #0]
+  2c:	a23c      	tmovs	r2, #60	; 0x3c
+  2e:	0393      	tbclrs	r3, r2
+  30:	a208      	tmovs	r2, #8
+  32:	0313      	tors	r3, r2
+  34:	400b      	tstorerb	r3, [r1, #0]
+  36:	4c03      	tloadrb	r3, [r0, #16]
+  38:	4c40      	tloadrb	r0, [r0, #17]
+  3a:	f200      	tshftls	r0, r0, #8
+  3c:	0318      	tors	r0, r3
+  3e:	4cab      	tloadrb	r3, [r5, #18]
+  40:	f41b      	tshftls	r3, r3, #16
+  42:	0318      	tors	r0, r3
+  44:	4ceb      	tloadrb	r3, [r5, #19]
+  46:	f61b      	tshftls	r3, r3, #24
+  48:	0318      	tors	r0, r3
+  4a:	b802      	tsubs	r0, #2
+  4c:	22e0      	tstorerh	r0, [r4, #22]
+  4e:	fc03      	tshftrs	r3, r0, #16
+  50:	2323      	tstorerh	r3, [r4, #24]
+  52:	4d2b      	tloadrb	r3, [r5, #20]
+  54:	b302      	tadds	r3, #2
+  56:	4523      	tstorerb	r3, [r4, #20]
+  58:	a202      	tmovs	r2, #2
+  5a:	97ff 9ffe 	tjl	0 <memcpy>
+			5a: R_TC32_CALL	memcpy
+  5e:	a303      	tmovs	r3, #3
+  60:	42a3      	tstorerb	r3, [r4, #10]
+  62:	4aeb      	tloadrb	r3, [r5, #11]
+  64:	44e3      	tstorerb	r3, [r4, #19]
+  66:	0a16      	tloadr	r2, [pc, #88]	; (c0 <tl_zbNwkInterPanDataReq+0xc0>)
+  68:	2812      	tloadrh	r2, [r2, #0]
+  6a:	aa00      	tcmp	r2, #0
+  6c:	c003      	tjeq	76 <tl_zbNwkInterPanDataReq+0x76>
+  6e:	0915      	tloadr	r1, [pc, #84]	; (c4 <tl_zbNwkInterPanDataReq+0xc4>)
+  70:	4808      	tloadrb	r0, [r1, #0]
+  72:	a800      	tcmp	r0, #0
+  74:	c114      	tjne	a0 <tl_zbNwkInterPanDataReq+0xa0>
+  76:	a201      	tmovs	r2, #1
+  78:	0252      	tnegs	r2, r2
+  7a:	2022      	tstorerh	r2, [r4, #0]
+  7c:	4bea      	tloadrb	r2, [r5, #15]
+  7e:	4562      	tstorerb	r2, [r4, #21]
+  80:	ab03      	tcmp	r3, #3
+  82:	c013      	tjeq	ac <tl_zbNwkInterPanDataReq+0xac>
+  84:	a301      	tmovs	r3, #1
+  86:	025b      	tnegs	r3, r3
+  88:	42e3      	tstorerb	r3, [r4, #11]
+  8a:	4323      	tstorerb	r3, [r4, #12]
+  8c:	ec28      	tadds	r0, r5, #0
+  8e:	0669      	tmov	r1, sp
+  90:	a21b      	tmovs	r2, #27
+  92:	97ff 9ffe 	tjl	0 <memcpy>
+			92: R_TC32_CALL	memcpy
+  96:	ec28      	tadds	r0, r5, #0
+  98:	97ff 9ffe 	tjl	0 <tl_zbMacMcpsDataRequestProc>
+			98: R_TC32_CALL	tl_zbMacMcpsDataRequestProc
+  9c:	6008      	tadd	sp, #32
+  9e:	6d70      	tpop	{r4, r5, r6, pc}
+  a0:	400e      	tstorerb	r6, [r1, #0]
+  a2:	2022      	tstorerh	r2, [r4, #0]
+  a4:	4bea      	tloadrb	r2, [r5, #15]
+  a6:	4562      	tstorerb	r2, [r4, #21]
+  a8:	ab03      	tcmp	r3, #3
+  aa:	c1eb      	tjne	84 <tl_zbNwkInterPanDataReq+0x84>
+  ac:	a301      	tmovs	r3, #1
+  ae:	46a3      	tstorerb	r3, [r4, #26]
+  b0:	0668      	tmov	r0, sp
+  b2:	b00b      	tadds	r0, #11
+  b4:	ec29      	tadds	r1, r5, #0
+  b6:	a208      	tmovs	r2, #8
+  b8:	97ff 9ffe 	tjl	0 <memcpy>
+			b8: R_TC32_CALL	memcpy
+  bc:	87e6      	tj	8c <tl_zbNwkInterPanDataReq+0x8c>
+  be:	46c0      	tstorerb	r0, [r0, #27]
+	...
+			c0: R_TC32_ABS32	dstPanID
+			c4: R_TC32_ABS32	deviceInfoRsp
+
+Disassembly of section .text.tl_zbMacInterPanDataHandle:
+
+00000000 <tl_zbMacInterPanDataHandle>:
+   0:	6500      	tpush	{lr}
+   2:	ec01      	tadds	r1, r0, #0
+   4:	0801      	tloadr	r0, [pc, #4]	; (c <tl_zbMacInterPanDataHandle+0xc>)
+   6:	97ff 9ffe 	tjl	0 <tl_zbTaskPost>
+			6: R_TC32_CALL	tl_zbTaskPost
+   a:	6d00      	tpop	{pc}
+   c:	00000000 	.word	0x00000000
+			c: R_TC32_ABS32	aps_interPanDataIndCb
+
+Disassembly of section .text.tl_zbMacMcpsDataConfirmHandler:
+
+00000000 <tl_zbMacMcpsDataConfirmHandler>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	065f      	tmov	r7, fp
+   4:	0656      	tmov	r6, sl
+   6:	064d      	tmov	r5, r9
+   8:	0644      	tmov	r4, r8
+   a:	64f0      	tpush	{r4, r5, r6, r7}
+   c:	608c      	tsub	sp, #48	; 0x30
+   e:	ec07      	tadds	r7, r0, #0
+  10:	7d08      	tadd	r5, sp, #32
+  12:	a300      	tmovs	r3, #0
+  14:	3308      	tstorer	r3, [sp, #32]
+  16:	3309      	tstorer	r3, [sp, #36]	; 0x24
+  18:	330a      	tstorer	r3, [sp, #40]	; 0x28
+  1a:	7a0b      	tadd	r2, sp, #44	; 0x2c
+  1c:	2013      	tstorerh	r3, [r2, #0]
+  1e:	ec28      	tadds	r0, r5, #0
+  20:	ec39      	tadds	r1, r7, #0
+  22:	a20e      	tmovs	r2, #14
+  24:	97ff 9ffe 	tjl	0 <memcpy>
+			24: R_TC32_CALL	memcpy
+  28:	066e      	tmov	r6, sp
+  2a:	5869      	tloadr	r1, [r5, #4]
+  2c:	0668      	tmov	r0, sp
+  2e:	97ff 9ffe 	tjl	0 <nwkHdrParse>
+			2e: R_TC32_CALL	nwkHdrParse
+  32:	2831      	tloadrh	r1, [r6, #0]
+  34:	0b5f      	tloadr	r3, [pc, #380]	; (1b4 <tl_zbMacMcpsDataConfirmHandler+0x1b4>)
+  36:	ec0a      	tadds	r2, r1, #0
+  38:	001a      	tands	r2, r3
+  3a:	029a      	tcmp	r2, r3
+  3c:	c037      	tjeq	ae <tl_zbMacMcpsDataConfirmHandler+0xae>
+  3e:	296a      	tloadrh	r2, [r5, #10]
+  40:	0691      	tmov	r9, r2
+  42:	4a6b      	tloadrb	r3, [r5, #9]
+  44:	0698      	tmov	r8, r3
+  46:	4a2c      	tloadrb	r4, [r5, #8]
+  48:	2870      	tloadrh	r0, [r6, #2]
+  4a:	49f3      	tloadrb	r3, [r6, #7]
+  4c:	ec22      	tadds	r2, r4, #0
+  4e:	97ff 9ffe 	tjl	0 <nwkTxDataPendTabEntryFind>
+			4e: R_TC32_CALL	nwkTxDataPendTabEntryFind
+  52:	a800      	tcmp	r0, #0
+  54:	c001      	tjeq	5a <tl_zbMacMcpsDataConfirmHandler+0x5a>
+  56:	97ff 9ffe 	tjl	0 <nwkTxDataPendTabEntryClear>
+			56: R_TC32_CALL	nwkTxDataPendTabEntryClear
+  5a:	0648      	tmov	r0, r9
+  5c:	97ff 9ffe 	tjl	0 <nwk_neTblGetByShortAddr>
+			5c: R_TC32_CALL	nwk_neTblGetByShortAddr
+  60:	0682      	tmov	sl, r0
+  62:	a100      	tmovs	r1, #0
+  64:	058a      	tcmp	sl, r1
+  66:	c100      	tjne	6a <tl_zbMacMcpsDataConfirmHandler+0x6a>
+  68:	809b      	tj	1a2 <tl_zbMacMcpsDataConfirmHandler+0x1a2>
+  6a:	a326      	tmovs	r3, #38	; 0x26
+  6c:	1cc3      	tloadrb	r3, [r0, r3]
+  6e:	a20e      	tmovs	r2, #14
+  70:	0013      	tands	r3, r2
+  72:	ab04      	tcmp	r3, #4
+  74:	c01c      	tjeq	b0 <tl_zbMacMcpsDataConfirmHandler+0xb0>
+  76:	0588      	tcmp	r8, r1
+  78:	c040      	tjeq	fc <tl_zbMacMcpsDataConfirmHandler+0xfc>
+  7a:	a400      	tmovs	r4, #0
+  7c:	a3e9      	tmovs	r3, #233	; 0xe9
+  7e:	0598      	tcmp	r8, r3
+  80:	c100      	tjne	84 <tl_zbMacMcpsDataConfirmHandler+0x84>
+  82:	8078      	tj	176 <tl_zbMacMcpsDataConfirmHandler+0x176>
+  84:	2830      	tloadrh	r0, [r6, #0]
+  86:	97ff 9ffe 	tjl	0 <nwkRoutingTabEntryDstActiveGet>
+			86: R_TC32_CALL	nwkRoutingTabEntryDstActiveGet
+  8a:	a800      	tcmp	r0, #0
+  8c:	c05a      	tjeq	144 <tl_zbMacMcpsDataConfirmHandler+0x144>
+  8e:	a300      	tmovs	r3, #0
+  90:	0598      	tcmp	r8, r3
+  92:	c13e      	tjne	112 <tl_zbMacMcpsDataConfirmHandler+0x112>
+  94:	4943      	tloadrb	r3, [r0, #5]
+  96:	a20f      	tmovs	r2, #15
+  98:	0013      	tands	r3, r2
+  9a:	4143      	tstorerb	r3, [r0, #5]
+  9c:	ac00      	tcmp	r4, #0
+  9e:	c006      	tjeq	ae <tl_zbMacMcpsDataConfirmHandler+0xae>
+  a0:	a2e9      	tmovs	r2, #233	; 0xe9
+  a2:	0590      	tcmp	r8, r2
+  a4:	c103      	tjne	ae <tl_zbMacMcpsDataConfirmHandler+0xae>
+  a6:	0668      	tmov	r0, sp
+  a8:	0649      	tmov	r1, r9
+  aa:	97ff 9ffe 	tjl	0 <nwkRouteMaintenance>
+			aa: R_TC32_CALL	nwkRouteMaintenance
+  ae:	4a2c      	tloadrb	r4, [r5, #8]
+  b0:	acbf      	tcmp	r4, #191	; 0xbf
+  b2:	c91d      	tjls	f0 <tl_zbMacMcpsDataConfirmHandler+0xf0>
+  b4:	acc0      	tcmp	r4, #192	; 0xc0
+  b6:	c011      	tjeq	dc <tl_zbMacMcpsDataConfirmHandler+0xdc>
+  b8:	acc1      	tcmp	r4, #193	; 0xc1
+  ba:	c00f      	tjeq	dc <tl_zbMacMcpsDataConfirmHandler+0xdc>
+  bc:	acc3      	tcmp	r4, #195	; 0xc3
+  be:	c051      	tjeq	164 <tl_zbMacMcpsDataConfirmHandler+0x164>
+  c0:	acc6      	tcmp	r4, #198	; 0xc6
+  c2:	c053      	tjeq	16c <tl_zbMacMcpsDataConfirmHandler+0x16c>
+  c4:	acc7      	tcmp	r4, #199	; 0xc7
+  c6:	c009      	tjeq	dc <tl_zbMacMcpsDataConfirmHandler+0xdc>
+  c8:	acc8      	tcmp	r4, #200	; 0xc8
+  ca:	c007      	tjeq	dc <tl_zbMacMcpsDataConfirmHandler+0xdc>
+  cc:	acc5      	tcmp	r4, #197	; 0xc5
+  ce:	c040      	tjeq	152 <tl_zbMacMcpsDataConfirmHandler+0x152>
+  d0:	acc4      	tcmp	r4, #196	; 0xc4
+  d2:	c068      	tjeq	1a6 <tl_zbMacMcpsDataConfirmHandler+0x1a6>
+  d4:	accb      	tcmp	r4, #203	; 0xcb
+  d6:	c001      	tjeq	dc <tl_zbMacMcpsDataConfirmHandler+0xdc>
+  d8:	acce      	tcmp	r4, #206	; 0xce
+  da:	c016      	tjeq	10a <tl_zbMacMcpsDataConfirmHandler+0x10a>
+  dc:	ec38      	tadds	r0, r7, #0
+  de:	97ff 9ffe 	tjl	0 <zb_buf_free>
+			de: R_TC32_CALL	zb_buf_free
+  e2:	600c      	tadd	sp, #48	; 0x30
+  e4:	6c3c      	tpop	{r2, r3, r4, r5}
+  e6:	0690      	tmov	r8, r2
+  e8:	0699      	tmov	r9, r3
+  ea:	06a2      	tmov	sl, r4
+  ec:	06ab      	tmov	fp, r5
+  ee:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  f0:	4a69      	tloadrb	r1, [r5, #9]
+  f2:	ec38      	tadds	r0, r7, #0
+  f4:	ec22      	tadds	r2, r4, #0
+  f6:	97ff 9ffe 	tjl	0 <tl_zbMacMcpsDataConfirmHandler>
+			f6: R_TC32_CALL	nwkNldeDataCnf
+  fa:	87f2      	tj	e2 <tl_zbMacMcpsDataConfirmHandler+0xe2>
+  fc:	a329      	tmovs	r3, #41	; 0x29
+  fe:	0642      	tmov	r2, r8
+ 100:	14c2      	tstorerb	r2, [r0, r3]
+ 102:	a327      	tmovs	r3, #39	; 0x27
+ 104:	14c2      	tstorerb	r2, [r0, r3]
+ 106:	a400      	tmovs	r4, #0
+ 108:	87bc      	tj	84 <tl_zbMacMcpsDataConfirmHandler+0x84>
+ 10a:	ec38      	tadds	r0, r7, #0
+ 10c:	97ff 9ffe 	tjl	0 <nwkEndDevTimeoutRspCnfHandler>
+			10c: R_TC32_CALL	nwkEndDevTimeoutRspCnfHandler
+ 110:	87e7      	tj	e2 <tl_zbMacMcpsDataConfirmHandler+0xe2>
+ 112:	a1e9      	tmovs	r1, #233	; 0xe9
+ 114:	0588      	tcmp	r8, r1
+ 116:	c1c1      	tjne	9c <tl_zbMacMcpsDataConfirmHandler+0x9c>
+ 118:	4941      	tloadrb	r1, [r0, #5]
+ 11a:	f90a      	tshftrs	r2, r1, #4
+ 11c:	0693      	tmov	fp, r2
+ 11e:	0b26      	tloadr	r3, [pc, #152]	; (1b8 <tl_zbMacMcpsDataConfirmHandler+0x1b8>)
+ 120:	481b      	tloadrb	r3, [r3, #0]
+ 122:	069c      	tmov	ip, r3
+ 124:	a301      	tmovs	r3, #1
+ 126:	069a      	tmov	sl, r3
+ 128:	04da      	tadd	sl, fp
+ 12a:	a30f      	tmovs	r3, #15
+ 12c:	0652      	tmov	r2, sl
+ 12e:	001a      	tands	r2, r3
+ 130:	f112      	tshftls	r2, r2, #4
+ 132:	0019      	tands	r1, r3
+ 134:	0311      	tors	r1, r2
+ 136:	4141      	tstorerb	r1, [r0, #5]
+ 138:	05e3      	tcmp	fp, ip
+ 13a:	cbaf      	tjlt	9c <tl_zbMacMcpsDataConfirmHandler+0x9c>
+ 13c:	4942      	tloadrb	r2, [r0, #5]
+ 13e:	0013      	tands	r3, r2
+ 140:	4143      	tstorerb	r3, [r0, #5]
+ 142:	87ad      	tj	a0 <tl_zbMacMcpsDataConfirmHandler+0xa0>
+ 144:	a300      	tmovs	r3, #0
+ 146:	059a      	tcmp	sl, r3
+ 148:	c1a8      	tjne	9c <tl_zbMacMcpsDataConfirmHandler+0x9c>
+ 14a:	4973      	tloadrb	r3, [r6, #5]
+ 14c:	f759      	tshftls	r1, r3, #29
+ 14e:	c4a7      	tjmi	a0 <tl_zbMacMcpsDataConfirmHandler+0xa0>
+ 150:	87a4      	tj	9c <tl_zbMacMcpsDataConfirmHandler+0x9c>
+ 152:	ec38      	tadds	r0, r7, #0
+ 154:	97ff 9ffe 	tjl	0 <zb_buf_free>
+			154: R_TC32_CALL	zb_buf_free
+ 158:	4a6b      	tloadrb	r3, [r5, #9]
+ 15a:	ab00      	tcmp	r3, #0
+ 15c:	c1c1      	tjne	e2 <tl_zbMacMcpsDataConfirmHandler+0xe2>
+ 15e:	97ff 9ffe 	tjl	0 <tl_zbNwkPanidConflictSetPanidStart>
+			15e: R_TC32_CALL	tl_zbNwkPanidConflictSetPanidStart
+ 162:	87be      	tj	e2 <tl_zbMacMcpsDataConfirmHandler+0xe2>
+ 164:	ec38      	tadds	r0, r7, #0
+ 166:	97ff 9ffe 	tjl	0 <nwk_rejoinCmdSendCnf>
+			166: R_TC32_CALL	nwk_rejoinCmdSendCnf
+ 16a:	87ba      	tj	e2 <tl_zbMacMcpsDataConfirmHandler+0xe2>
+ 16c:	2831      	tloadrh	r1, [r6, #0]
+ 16e:	ec38      	tadds	r0, r7, #0
+ 170:	97ff 9ffe 	tjl	0 <nwk_leaveCmdSendCnf>
+			170: R_TC32_CALL	nwk_leaveCmdSendCnf
+ 174:	87b5      	tj	e2 <tl_zbMacMcpsDataConfirmHandler+0xe2>
+ 176:	a329      	tmovs	r3, #41	; 0x29
+ 178:	0651      	tmov	r1, sl
+ 17a:	1cca      	tloadrb	r2, [r1, r3]
+ 17c:	090e      	tloadr	r1, [pc, #56]	; (1b8 <tl_zbMacMcpsDataConfirmHandler+0x1b8>)
+ 17e:	4809      	tloadrb	r1, [r1, #0]
+ 180:	068c      	tmov	ip, r1
+ 182:	ec50      	tadds	r0, r2, #1
+ 184:	0651      	tmov	r1, sl
+ 186:	14c8      	tstorerb	r0, [r1, r3]
+ 188:	0562      	tcmp	r2, ip
+ 18a:	c200      	tjcs	18e <tl_zbMacMcpsDataConfirmHandler+0x18e>
+ 18c:	877a      	tj	84 <tl_zbMacMcpsDataConfirmHandler+0x84>
+ 18e:	a22b      	tmovs	r2, #43	; 0x2b
+ 190:	148c      	tstorerb	r4, [r1, r2]
+ 192:	4972      	tloadrb	r2, [r6, #5]
+ 194:	f751      	tshftls	r1, r2, #29
+ 196:	c400      	tjmi	19a <tl_zbMacMcpsDataConfirmHandler+0x19a>
+ 198:	8774      	tj	84 <tl_zbMacMcpsDataConfirmHandler+0x84>
+ 19a:	0652      	tmov	r2, sl
+ 19c:	14d4      	tstorerb	r4, [r2, r3]
+ 19e:	a401      	tmovs	r4, #1
+ 1a0:	8770      	tj	84 <tl_zbMacMcpsDataConfirmHandler+0x84>
+ 1a2:	a400      	tmovs	r4, #0
+ 1a4:	876e      	tj	84 <tl_zbMacMcpsDataConfirmHandler+0x84>
+ 1a6:	4a69      	tloadrb	r1, [r5, #9]
+ 1a8:	2832      	tloadrh	r2, [r6, #0]
+ 1aa:	ec38      	tadds	r0, r7, #0
+ 1ac:	97ff 9ffe 	tjl	0 <tl_zbMcpsRejoinRespCnfHandler>
+			1ac: R_TC32_CALL	tl_zbMcpsRejoinRespCnfHandler
+ 1b0:	8797      	tj	e2 <tl_zbMacMcpsDataConfirmHandler+0xe2>
+ 1b2:	46c0      	tstorerb	r0, [r0, #27]
+ 1b4:	0000fff8 	.word	0x0000fff8
+ 1b8:	00000000 	.word	0x00000000
+			1b8: R_TC32_ABS32	NWKC_TRANSFAILURE_CNT_THRESHOLD
+
+Disassembly of section .text.nwk_tx:
+
+00000000 <nwk_tx>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	065f      	tmov	r7, fp
+   4:	0656      	tmov	r6, sl
+   6:	064d      	tmov	r5, r9
+   8:	0644      	tmov	r4, r8
+   a:	64f0      	tpush	{r4, r5, r6, r7}
+   c:	ec04      	tadds	r4, r0, #0
+   e:	ec0d      	tadds	r5, r1, #0
+  10:	f417      	tshftls	r7, r2, #16
+  12:	fc3a      	tshftrs	r2, r7, #16
+  14:	0690      	tmov	r8, r2
+  16:	f61b      	tshftls	r3, r3, #24
+  18:	fe1b      	tshftrs	r3, r3, #24
+  1a:	069b      	tmov	fp, r3
+  1c:	3b0a      	tloadr	r3, [sp, #40]	; 0x28
+  1e:	f61b      	tshftls	r3, r3, #24
+  20:	fe1b      	tshftrs	r3, r3, #24
+  22:	0699      	tmov	r9, r3
+  24:	a3c1      	tmovs	r3, #193	; 0xc1
+  26:	1cc3      	tloadrb	r3, [r0, r3]
+  28:	069a      	tmov	sl, r3
+  2a:	ec08      	tadds	r0, r1, #0
+  2c:	97ff 9ffe 	tjl	0 <getNwkHdrSize>
+			2c: R_TC32_CALL	getNwkHdrSize
+  30:	4668      	tstorerb	r0, [r5, #25]
+  32:	3e09      	tloadr	r6, [sp, #36]	; 0x24
+  34:	ea36      	tsubs	r6, r6, r0
+  36:	ec30      	tadds	r0, r6, #0
+  38:	ec29      	tadds	r1, r5, #0
+  3a:	97ff 9ffe 	tjl	0 <nwkHdrBuilder>
+			3a: R_TC32_CALL	nwkHdrBuilder
+  3e:	ec20      	tadds	r0, r4, #0
+  40:	a100      	tmovs	r1, #0
+  42:	a21b      	tmovs	r2, #27
+  44:	97ff 9ffe 	tjl	0 <memset>
+			44: R_TC32_CALL	memset
+  48:	a302      	tmovs	r3, #2
+  4a:	42a3      	tstorerb	r3, [r4, #10]
+  4c:	44e3      	tstorerb	r3, [r4, #19]
+  4e:	0643      	tmov	r3, r8
+  50:	42e3      	tstorerb	r3, [r4, #11]
+  52:	fe3f      	tshftrs	r7, r7, #24
+  54:	4327      	tstorerb	r7, [r4, #12]
+  56:	0a2e      	tloadr	r2, [pc, #184]	; (110 <nwk_tx+0x110>)
+  58:	4e11      	tloadrb	r1, [r2, #24]
+  5a:	4e53      	tloadrb	r3, [r2, #25]
+  5c:	f21b      	tshftls	r3, r3, #8
+  5e:	030b      	tors	r3, r1
+  60:	4023      	tstorerb	r3, [r4, #0]
+  62:	fa1b      	tshftrs	r3, r3, #8
+  64:	4063      	tstorerb	r3, [r4, #1]
+  66:	4e6b      	tloadrb	r3, [r5, #25]
+  68:	044b      	tadd	r3, r9
+  6a:	4523      	tstorerb	r3, [r4, #20]
+  6c:	45a6      	tstorerb	r6, [r4, #22]
+  6e:	fa33      	tshftrs	r3, r6, #8
+  70:	45e3      	tstorerb	r3, [r4, #23]
+  72:	fc33      	tshftrs	r3, r6, #16
+  74:	4623      	tstorerb	r3, [r4, #24]
+  76:	fe36      	tshftrs	r6, r6, #24
+  78:	4666      	tstorerb	r6, [r4, #25]
+  7a:	0652      	tmov	r2, sl
+  7c:	4562      	tstorerb	r2, [r4, #21]
+  7e:	0b25      	tloadr	r3, [pc, #148]	; (114 <nwk_tx+0x114>)
+  80:	0598      	tcmp	r8, r3
+  82:	c001      	tjeq	88 <nwk_tx+0x88>
+  84:	a301      	tmovs	r3, #1
+  86:	46a3      	tstorerb	r3, [r4, #26]
+  88:	a300      	tmovs	r3, #0
+  8a:	059b      	tcmp	fp, r3
+  8c:	c003      	tjeq	96 <nwk_tx+0x96>
+  8e:	4ea2      	tloadrb	r2, [r4, #26]
+  90:	a304      	tmovs	r3, #4
+  92:	0313      	tors	r3, r2
+  94:	46a3      	tstorerb	r3, [r4, #26]
+  96:	a32d      	tmovs	r3, #45	; 0x2d
+  98:	0a1f      	tloadr	r2, [pc, #124]	; (118 <nwk_tx+0x118>)
+  9a:	1cd3      	tloadrb	r3, [r2, r3]
+  9c:	f75a      	tshftls	r2, r3, #29
+  9e:	c402      	tjmi	a6 <nwk_tx+0xa6>
+  a0:	a3c6      	tmovs	r3, #198	; 0xc6
+  a2:	059a      	tcmp	sl, r3
+  a4:	c12c      	tjne	100 <nwk_tx+0x100>
+  a6:	496b      	tloadrb	r3, [r5, #5]
+  a8:	f79a      	tshftls	r2, r3, #30
+  aa:	c505      	tjpl	b8 <nwk_tx+0xb8>
+  ac:	4e69      	tloadrb	r1, [r5, #25]
+  ae:	ec20      	tadds	r0, r4, #0
+  b0:	97ff 9ffe 	tjl	0 <ss_nwkSecureFrame>
+			b0: R_TC32_CALL	ss_nwkSecureFrame
+  b4:	a800      	tcmp	r0, #0
+  b6:	c113      	tjne	e0 <nwk_tx+0xe0>
+  b8:	0b18      	tloadr	r3, [pc, #96]	; (11c <nwk_tx+0x11c>)
+  ba:	a020      	tmovs	r0, #32
+  bc:	1c1d      	tloadrb	r5, [r3, r0]
+  be:	a221      	tmovs	r2, #33	; 0x21
+  c0:	1c99      	tloadrb	r1, [r3, r2]
+  c2:	f209      	tshftls	r1, r1, #8
+  c4:	0329      	tors	r1, r5
+  c6:	b101      	tadds	r1, #1
+  c8:	1419      	tstorerb	r1, [r3, r0]
+  ca:	fa09      	tshftrs	r1, r1, #8
+  cc:	1499      	tstorerb	r1, [r3, r2]
+  ce:	ec20      	tadds	r0, r4, #0
+  d0:	97ff 9ffe 	tjl	0 <tl_zbMacMcpsDataRequestProc>
+			d0: R_TC32_CALL	tl_zbMacMcpsDataRequestProc
+  d4:	6c3c      	tpop	{r2, r3, r4, r5}
+  d6:	0690      	tmov	r8, r2
+  d8:	0699      	tmov	r9, r3
+  da:	06a2      	tmov	sl, r4
+  dc:	06ab      	tmov	fp, r5
+  de:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  e0:	0b0e      	tloadr	r3, [pc, #56]	; (11c <nwk_tx+0x11c>)
+  e2:	a022      	tmovs	r0, #34	; 0x22
+  e4:	1c1d      	tloadrb	r5, [r3, r0]
+  e6:	a223      	tmovs	r2, #35	; 0x23
+  e8:	1c99      	tloadrb	r1, [r3, r2]
+  ea:	f209      	tshftls	r1, r1, #8
+  ec:	0329      	tors	r1, r5
+  ee:	b101      	tadds	r1, #1
+  f0:	1419      	tstorerb	r1, [r3, r0]
+  f2:	fa09      	tshftrs	r1, r1, #8
+  f4:	1499      	tstorerb	r1, [r3, r2]
+  f6:	ec20      	tadds	r0, r4, #0
+  f8:	a1d4      	tmovs	r1, #212	; 0xd4
+  fa:	97ff 9ffe 	tjl	0 <tl_zbMacMcpsDataRequestSendConfirm>
+			fa: R_TC32_CALL	tl_zbMacMcpsDataRequestSendConfirm
+  fe:	87e9      	tj	d4 <nwk_tx+0xd4>
+ 100:	a2c3      	tmovs	r2, #195	; 0xc3
+ 102:	0592      	tcmp	sl, r2
+ 104:	c0cf      	tjeq	a6 <nwk_tx+0xa6>
+ 106:	ec20      	tadds	r0, r4, #0
+ 108:	a119      	tmovs	r1, #25
+ 10a:	97ff 9ffe 	tjl	0 <tl_zbMacMcpsDataRequestSendConfirm>
+			10a: R_TC32_CALL	tl_zbMacMcpsDataRequestSendConfirm
+ 10e:	87e1      	tj	ffffffc6 <g_zbInfo+0xffffffc6>
+ 110:	00000000 	.word	0x00000000
+			110: R_TC32_ABS32	g_zbInfo
+ 114:	0000ffff 	.word	0x0000ffff
+	...
+			118: R_TC32_ABS32	g_zbNwkCtx
+			11c: R_TC32_ABS32	g_sysDiags
+
+Disassembly of section .text.nwk_fwdPacket:
+
+00000000 <nwk_fwdPacket>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	065f      	tmov	r7, fp
+   4:	0656      	tmov	r6, sl
+   6:	064d      	tmov	r5, r9
+   8:	0644      	tmov	r4, r8
+   a:	64f0      	tpush	{r4, r5, r6, r7}
+   c:	6083      	tsub	sp, #12
+   e:	ec05      	tadds	r5, r0, #0
+  10:	ec0c      	tadds	r4, r1, #0
+  12:	0690      	tmov	r8, r2
+  14:	f61b      	tshftls	r3, r3, #24
+  16:	fe1b      	tshftrs	r3, r3, #24
+  18:	069a      	tmov	sl, r3
+  1a:	a800      	tcmp	r0, #0
+  1c:	c100      	tjne	20 <nwk_fwdPacket+0x20>
+  1e:	8141      	tj	2a4 <nwk_fwdPacket+0x2a4>
+  20:	a3c1      	tmovs	r3, #193	; 0xc1
+  22:	1cc7      	tloadrb	r7, [r0, r3]
+  24:	498b      	tloadrb	r3, [r1, #6]
+  26:	ab00      	tcmp	r3, #0
+  28:	c100      	tjne	2c <nwk_fwdPacket+0x2c>
+  2a:	8097      	tj	15c <nwk_fwdPacket+0x15c>
+  2c:	a3c3      	tmovs	r3, #195	; 0xc3
+  2e:	1cc3      	tloadrb	r3, [r0, r3]
+  30:	f7d8      	tshftls	r0, r3, #31
+  32:	c400      	tjmi	36 <nwk_fwdPacket+0x36>
+  34:	80dc      	tj	1f0 <nwk_fwdPacket+0x1f0>
+  36:	a203      	tmovs	r2, #3
+  38:	490b      	tloadrb	r3, [r1, #4]
+  3a:	ec39      	tadds	r1, r7, #0
+  3c:	b9c0      	tsubs	r1, #192	; 0xc0
+  3e:	ec08      	tadds	r0, r1, #0
+  40:	ee41      	tsubs	r1, r0, #1
+  42:	0188      	tsubcs	r0, r1
+  44:	0683      	tmov	fp, r0
+  46:	0013      	tands	r3, r2
+  48:	c05d      	tjeq	106 <nwk_fwdPacket+0x106>
+  4a:	a600      	tmovs	r6, #0
+  4c:	ab01      	tcmp	r3, #1
+  4e:	c100      	tjne	52 <nwk_fwdPacket+0x52>
+  50:	80d9      	tj	206 <nwk_fwdPacket+0x206>
+  52:	4823      	tloadrb	r3, [r4, #0]
+  54:	4860      	tloadrb	r0, [r4, #1]
+  56:	f200      	tshftls	r0, r0, #8
+  58:	0318      	tors	r0, r3
+  5a:	0bc5      	tloadr	r3, [pc, #788]	; (370 <nwk_fwdPacket+0x370>)
+  5c:	ec02      	tadds	r2, r0, #0
+  5e:	001a      	tands	r2, r3
+  60:	029a      	tcmp	r2, r3
+  62:	c100      	tjne	66 <nwk_fwdPacket+0x66>
+  64:	807f      	tj	166 <nwk_fwdPacket+0x166>
+  66:	4963      	tloadrb	r3, [r4, #5]
+  68:	f75a      	tshftls	r2, r3, #29
+  6a:	c51e      	tjpl	aa <nwk_fwdPacket+0xaa>
+  6c:	ec20      	tadds	r0, r4, #0
+  6e:	97ff 9ffe 	tjl	0 <nwkSrcRouteReplayNextHop>
+			6e: R_TC32_CALL	nwkSrcRouteReplayNextHop
+  72:	0681      	tmov	r9, r0
+  74:	4ee3      	tloadrb	r3, [r4, #27]
+  76:	a000      	tmovs	r0, #0
+  78:	0683      	tmov	fp, r0
+  7a:	ab00      	tcmp	r3, #0
+  7c:	c061      	tjeq	142 <nwk_fwdPacket+0x142>
+  7e:	0bbd      	tloadr	r3, [pc, #756]	; (374 <nwk_fwdPacket+0x374>)
+  80:	0599      	tcmp	r9, r3
+  82:	c000      	tjeq	86 <nwk_fwdPacket+0x86>
+  84:	80c7      	tj	216 <nwk_fwdPacket+0x216>
+  86:	ae00      	tcmp	r6, #0
+  88:	c002      	tjeq	90 <nwk_fwdPacket+0x90>
+  8a:	ec30      	tadds	r0, r6, #0
+  8c:	97ff 9ffe 	tjl	0 <nwkTxDataPendTabEntryClear>
+			8c: R_TC32_CALL	nwkTxDataPendTabEntryClear
+  90:	afbf      	tcmp	r7, #191	; 0xbf
+  92:	c800      	tjhi	96 <nwk_fwdPacket+0x96>
+  94:	80b1      	tj	1fa <nwk_fwdPacket+0x1fa>
+  96:	ec28      	tadds	r0, r5, #0
+  98:	97ff 9ffe 	tjl	0 <zb_buf_free>
+			98: R_TC32_CALL	zb_buf_free
+  9c:	6003      	tadd	sp, #12
+  9e:	6c3c      	tpop	{r2, r3, r4, r5}
+  a0:	0690      	tmov	r8, r2
+  a2:	0699      	tmov	r9, r3
+  a4:	06a2      	tmov	sl, r4
+  a6:	06ab      	tmov	fp, r5
+  a8:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  aa:	97ff 9ffe 	tjl	0 <nwkValidNeighborToFwd>
+			aa: R_TC32_CALL	nwkValidNeighborToFwd
+  ae:	0681      	tmov	r9, r0
+  b0:	a200      	tmovs	r2, #0
+  b2:	0591      	tcmp	r9, r2
+  b4:	c100      	tjne	b8 <nwk_fwdPacket+0xb8>
+  b6:	8121      	tj	2fc <nwk_fwdPacket+0x2fc>
+  b8:	ec20      	tadds	r0, r4, #0
+  ba:	97ff 9ffe 	tjl	0 <nwkRoutingTabGetNextHop>
+			ba: R_TC32_CALL	nwkRoutingTabGetNextHop
+  be:	0683      	tmov	fp, r0
+  c0:	0658      	tmov	r0, fp
+  c2:	ee43      	tsubs	r3, r0, #1
+  c4:	0198      	tsubcs	r0, r3
+  c6:	3002      	tstorer	r0, [sp, #8]
+  c8:	a800      	tcmp	r0, #0
+  ca:	c009      	tjeq	e0 <nwk_fwdPacket+0xe0>
+  cc:	4923      	tloadrb	r3, [r4, #4]
+  ce:	f799      	tshftls	r1, r3, #30
+  d0:	c106      	tjne	e0 <nwk_fwdPacket+0xe0>
+  d2:	065a      	tmov	r2, fp
+  d4:	4953      	tloadrb	r3, [r2, #5]
+  d6:	a206      	tmovs	r2, #6
+  d8:	0013      	tands	r3, r2
+  da:	ab06      	tcmp	r3, #6
+  dc:	c100      	tjne	e0 <nwk_fwdPacket+0xe0>
+  de:	80aa      	tj	236 <nwk_fwdPacket+0x236>
+  e0:	a200      	tmovs	r2, #0
+  e2:	0591      	tcmp	r9, r2
+  e4:	c100      	tjne	e8 <nwk_fwdPacket+0xe8>
+  e6:	8099      	tj	21c <nwk_fwdPacket+0x21c>
+  e8:	a326      	tmovs	r3, #38	; 0x26
+  ea:	0648      	tmov	r0, r9
+  ec:	1cc3      	tloadrb	r3, [r0, r3]
+  ee:	a201      	tmovs	r2, #1
+  f0:	0013      	tands	r3, r2
+  f2:	0053      	txors	r3, r2
+  f4:	f61b      	tshftls	r3, r3, #24
+  f6:	fe1b      	tshftrs	r3, r3, #24
+  f8:	069b      	tmov	fp, r3
+  fa:	4823      	tloadrb	r3, [r4, #0]
+  fc:	4862      	tloadrb	r2, [r4, #1]
+  fe:	f212      	tshftls	r2, r2, #8
+ 100:	031a      	tors	r2, r3
+ 102:	0691      	tmov	r9, r2
+ 104:	87bb      	tj	7e <nwk_fwdPacket+0x7e>
+ 106:	a100      	tmovs	r1, #0
+ 108:	058b      	tcmp	fp, r1
+ 10a:	c09e      	tjeq	4a <nwk_fwdPacket+0x4a>
+ 10c:	3700      	tstorer	r7, [sp, #0]
+ 10e:	ec28      	tadds	r0, r5, #0
+ 110:	ec21      	tadds	r1, r4, #0
+ 112:	0642      	tmov	r2, r8
+ 114:	0653      	tmov	r3, sl
+ 116:	97ff 9ffe 	tjl	0 <nwkTxDataPendTabEntryAdd>
+			116: R_TC32_CALL	nwkTxDataPendTabEntryAdd
+ 11a:	ec06      	tadds	r6, r0, #0
+ 11c:	4802      	tloadrb	r2, [r0, #0]
+ 11e:	4843      	tloadrb	r3, [r0, #1]
+ 120:	f21b      	tshftls	r3, r3, #8
+ 122:	0313      	tors	r3, r2
+ 124:	4882      	tloadrb	r2, [r0, #2]
+ 126:	f412      	tshftls	r2, r2, #16
+ 128:	0313      	tors	r3, r2
+ 12a:	48c2      	tloadrb	r2, [r0, #3]
+ 12c:	f612      	tshftls	r2, r2, #24
+ 12e:	0313      	tors	r3, r2
+ 130:	029d      	tcmp	r5, r3
+ 132:	c000      	tjeq	136 <nwk_fwdPacket+0x136>
+ 134:	878d      	tj	52 <nwk_fwdPacket+0x52>
+ 136:	a0b1      	tmovs	r0, #177	; 0xb1
+ 138:	f080      	tshftls	r0, r0, #2
+ 13a:	a134      	tmovs	r1, #52	; 0x34
+ 13c:	97ff 9ffe 	tjl	0 <sys_exceptionPost>
+			13c: R_TC32_CALL	sys_exceptionPost
+ 140:	8787      	tj	52 <nwk_fwdPacket+0x52>
+ 142:	0648      	tmov	r0, r9
+ 144:	97ff 9ffe 	tjl	0 <nwk_neTblGetByShortAddr>
+			144: R_TC32_CALL	nwk_neTblGetByShortAddr
+ 148:	a800      	tcmp	r0, #0
+ 14a:	c098      	tjeq	7e <nwk_fwdPacket+0x7e>
+ 14c:	a326      	tmovs	r3, #38	; 0x26
+ 14e:	1cc3      	tloadrb	r3, [r0, r3]
+ 150:	a201      	tmovs	r2, #1
+ 152:	0013      	tands	r3, r2
+ 154:	0259      	tnegs	r1, r3
+ 156:	0159      	taddcs	r1, r3
+ 158:	068b      	tmov	fp, r1
+ 15a:	8790      	tj	7e <nwk_fwdPacket+0x7e>
+ 15c:	0886      	tloadr	r0, [pc, #536]	; (378 <nwk_fwdPacket+0x378>)
+ 15e:	a134      	tmovs	r1, #52	; 0x34
+ 160:	97ff 9ffe 	tjl	0 <sys_exceptionPost>
+			160: R_TC32_CALL	sys_exceptionPost
+ 164:	879a      	tj	9c <nwk_fwdPacket+0x9c>
+ 166:	4923      	tloadrb	r3, [r4, #4]
+ 168:	a203      	tmovs	r2, #3
+ 16a:	0013      	tands	r3, r2
+ 16c:	ab01      	tcmp	r3, #1
+ 16e:	c100      	tjne	172 <nwk_fwdPacket+0x172>
+ 170:	8091      	tj	296 <nwk_fwdPacket+0x296>
+ 172:	48a3      	tloadrb	r3, [r4, #2]
+ 174:	48e0      	tloadrb	r0, [r4, #3]
+ 176:	f200      	tshftls	r0, r0, #8
+ 178:	0318      	tors	r0, r3
+ 17a:	0b80      	tloadr	r3, [pc, #512]	; (37c <nwk_fwdPacket+0x37c>)
+ 17c:	a266      	tmovs	r2, #102	; 0x66
+ 17e:	1c9a      	tloadrb	r2, [r3, r2]
+ 180:	a167      	tmovs	r1, #103	; 0x67
+ 182:	1c5b      	tloadrb	r3, [r3, r1]
+ 184:	f21b      	tshftls	r3, r3, #8
+ 186:	0313      	tors	r3, r2
+ 188:	0298      	tcmp	r0, r3
+ 18a:	c103      	tjne	194 <nwk_fwdPacket+0x194>
+ 18c:	49a3      	tloadrb	r3, [r4, #6]
+ 18e:	ab01      	tcmp	r3, #1
+ 190:	c100      	tjne	194 <nwk_fwdPacket+0x194>
+ 192:	80d9      	tj	348 <nwk_fwdPacket+0x348>
+ 194:	49e1      	tloadrb	r1, [r4, #7]
+ 196:	97ff 9ffe 	tjl	0 <nwkBrcTransEntryFind>
+			196: R_TC32_CALL	nwkBrcTransEntryFind
+ 19a:	0681      	tmov	r9, r0
+ 19c:	a300      	tmovs	r3, #0
+ 19e:	0599      	tcmp	r9, r3
+ 1a0:	c100      	tjne	1a4 <nwk_fwdPacket+0x1a4>
+ 1a2:	808f      	tj	2c4 <nwk_fwdPacket+0x2c4>
+ 1a4:	a200      	tmovs	r2, #0
+ 1a6:	0593      	tcmp	fp, r2
+ 1a8:	c100      	tjne	1ac <nwk_fwdPacket+0x1ac>
+ 1aa:	8080      	tj	2ae <nwk_fwdPacket+0x2ae>
+ 1ac:	4106      	tstorerb	r6, [r0, #4]
+ 1ae:	fa33      	tshftrs	r3, r6, #8
+ 1b0:	4143      	tstorerb	r3, [r0, #5]
+ 1b2:	fc33      	tshftrs	r3, r6, #16
+ 1b4:	4183      	tstorerb	r3, [r0, #6]
+ 1b6:	fe33      	tshftrs	r3, r6, #24
+ 1b8:	41c3      	tstorerb	r3, [r0, #7]
+ 1ba:	ae00      	tcmp	r6, #0
+ 1bc:	c00d      	tjeq	1da <nwk_fwdPacket+0x1da>
+ 1be:	064b      	tmov	r3, r9
+ 1c0:	4a1a      	tloadrb	r2, [r3, #8]
+ 1c2:	4a5b      	tloadrb	r3, [r3, #9]
+ 1c4:	f21b      	tshftls	r3, r3, #8
+ 1c6:	0313      	tors	r3, r2
+ 1c8:	0648      	tmov	r0, r9
+ 1ca:	4a82      	tloadrb	r2, [r0, #10]
+ 1cc:	f412      	tshftls	r2, r2, #16
+ 1ce:	0313      	tors	r3, r2
+ 1d0:	4ac2      	tloadrb	r2, [r0, #11]
+ 1d2:	f612      	tshftls	r2, r2, #24
+ 1d4:	031a      	tors	r2, r3
+ 1d6:	c100      	tjne	1da <nwk_fwdPacket+0x1da>
+ 1d8:	80ba      	tj	350 <nwk_fwdPacket+0x350>
+ 1da:	a300      	tmovs	r3, #0
+ 1dc:	0a68      	tloadr	r2, [pc, #416]	; (380 <nwk_fwdPacket+0x380>)
+ 1de:	0640      	tmov	r0, r8
+ 1e0:	3000      	tstorer	r0, [sp, #0]
+ 1e2:	0651      	tmov	r1, sl
+ 1e4:	3101      	tstorer	r1, [sp, #4]
+ 1e6:	ec28      	tadds	r0, r5, #0
+ 1e8:	ec21      	tadds	r1, r4, #0
+ 1ea:	97ff 9ffe 	tjl	0 <nwk_fwdPacket>
+			1ea: R_TC32_CALL	nwk_tx
+ 1ee:	8755      	tj	9c <nwk_fwdPacket+0x9c>
+ 1f0:	0864      	tloadr	r0, [pc, #400]	; (384 <nwk_fwdPacket+0x384>)
+ 1f2:	a113      	tmovs	r1, #19
+ 1f4:	97ff 9ffe 	tjl	0 <sys_exceptionPost>
+			1f4: R_TC32_CALL	sys_exceptionPost
+ 1f8:	8750      	tj	9c <nwk_fwdPacket+0x9c>
+ 1fa:	ec28      	tadds	r0, r5, #0
+ 1fc:	a1d1      	tmovs	r1, #209	; 0xd1
+ 1fe:	ec3a      	tadds	r2, r7, #0
+ 200:	97ff 9ffe 	tjl	0 <nwk_fwdPacket>
+			200: R_TC32_CALL	nwkNldeDataCnf
+ 204:	874a      	tj	9c <nwk_fwdPacket+0x9c>
+ 206:	ec3b      	tadds	r3, r7, #0
+ 208:	b33b      	tadds	r3, #59	; 0x3b
+ 20a:	f61b      	tshftls	r3, r3, #24
+ 20c:	fe1b      	tshftrs	r3, r3, #24
+ 20e:	ab01      	tcmp	r3, #1
+ 210:	c900      	tjls	214 <nwk_fwdPacket+0x214>
+ 212:	871e      	tj	52 <nwk_fwdPacket+0x52>
+ 214:	877a      	tj	10c <nwk_fwdPacket+0x10c>
+ 216:	064a      	tmov	r2, r9
+ 218:	065b      	tmov	r3, fp
+ 21a:	87e0      	tj	1de <nwk_fwdPacket+0x1de>
+ 21c:	3902      	tloadr	r1, [sp, #8]
+ 21e:	a900      	tcmp	r1, #0
+ 220:	c100      	tjne	224 <nwk_fwdPacket+0x224>
+ 222:	8730      	tj	86 <nwk_fwdPacket+0x86>
+ 224:	065a      	tmov	r2, fp
+ 226:	4893      	tloadrb	r3, [r2, #2]
+ 228:	48d2      	tloadrb	r2, [r2, #3]
+ 22a:	f212      	tshftls	r2, r2, #8
+ 22c:	031a      	tors	r2, r3
+ 22e:	0691      	tmov	r9, r2
+ 230:	a300      	tmovs	r3, #0
+ 232:	069b      	tmov	fp, r3
+ 234:	8723      	tj	7e <nwk_fwdPacket+0x7e>
+ 236:	48a3      	tloadrb	r3, [r4, #2]
+ 238:	48e0      	tloadrb	r0, [r4, #3]
+ 23a:	f200      	tshftls	r0, r0, #8
+ 23c:	0318      	tors	r0, r3
+ 23e:	97ff 9ffe 	tjl	0 <nwk_neTblGetByShortAddr>
+			23e: R_TC32_CALL	nwk_neTblGetByShortAddr
+ 242:	48a3      	tloadrb	r3, [r4, #2]
+ 244:	48e2      	tloadrb	r2, [r4, #3]
+ 246:	f212      	tshftls	r2, r2, #8
+ 248:	031a      	tors	r2, r3
+ 24a:	0b4c      	tloadr	r3, [pc, #304]	; (37c <nwk_fwdPacket+0x37c>)
+ 24c:	a166      	tmovs	r1, #102	; 0x66
+ 24e:	1c59      	tloadrb	r1, [r3, r1]
+ 250:	068c      	tmov	ip, r1
+ 252:	a167      	tmovs	r1, #103	; 0x67
+ 254:	1c5b      	tloadrb	r3, [r3, r1]
+ 256:	f21b      	tshftls	r3, r3, #8
+ 258:	0661      	tmov	r1, ip
+ 25a:	030b      	tors	r3, r1
+ 25c:	029a      	tcmp	r2, r3
+ 25e:	c009      	tjeq	274 <nwk_fwdPacket+0x274>
+ 260:	a800      	tcmp	r0, #0
+ 262:	c100      	tjne	266 <nwk_fwdPacket+0x266>
+ 264:	873c      	tj	e0 <nwk_fwdPacket+0xe0>
+ 266:	a326      	tmovs	r3, #38	; 0x26
+ 268:	1cc3      	tloadrb	r3, [r0, r3]
+ 26a:	a17e      	tmovs	r1, #126	; 0x7e
+ 26c:	000b      	tands	r3, r1
+ 26e:	ab14      	tcmp	r3, #20
+ 270:	c000      	tjeq	274 <nwk_fwdPacket+0x274>
+ 272:	8735      	tj	e0 <nwk_fwdPacket+0xe0>
+ 274:	4823      	tloadrb	r3, [r4, #0]
+ 276:	4861      	tloadrb	r1, [r4, #1]
+ 278:	f209      	tshftls	r1, r1, #8
+ 27a:	0319      	tors	r1, r3
+ 27c:	ec10      	tadds	r0, r2, #0
+ 27e:	97ff 9ffe 	tjl	0 <nwkRouteRecordInitiation>
+			27e: R_TC32_CALL	nwkRouteRecordInitiation
+ 282:	065a      	tmov	r2, fp
+ 284:	4953      	tloadrb	r3, [r2, #5]
+ 286:	f7d8      	tshftls	r0, r3, #31
+ 288:	c500      	tjpl	28c <nwk_fwdPacket+0x28c>
+ 28a:	8729      	tj	e0 <nwk_fwdPacket+0xe0>
+ 28c:	a204      	tmovs	r2, #4
+ 28e:	0393      	tbclrs	r3, r2
+ 290:	0659      	tmov	r1, fp
+ 292:	414b      	tstorerb	r3, [r1, #5]
+ 294:	8724      	tj	e0 <nwk_fwdPacket+0xe0>
+ 296:	0642      	tmov	r2, r8
+ 298:	4813      	tloadrb	r3, [r2, #0]
+ 29a:	ab08      	tcmp	r3, #8
+ 29c:	c09d      	tjeq	1da <nwk_fwdPacket+0x1da>
+ 29e:	ab01      	tcmp	r3, #1
+ 2a0:	c09b      	tjeq	1da <nwk_fwdPacket+0x1da>
+ 2a2:	8766      	tj	172 <nwk_fwdPacket+0x172>
+ 2a4:	0838      	tloadr	r0, [pc, #224]	; (388 <nwk_fwdPacket+0x388>)
+ 2a6:	a113      	tmovs	r1, #19
+ 2a8:	97ff 9ffe 	tjl	0 <sys_exceptionPost>
+			2a8: R_TC32_CALL	sys_exceptionPost
+ 2ac:	86f6      	tj	9c <nwk_fwdPacket+0x9c>
+ 2ae:	4903      	tloadrb	r3, [r0, #4]
+ 2b0:	4946      	tloadrb	r6, [r0, #5]
+ 2b2:	f236      	tshftls	r6, r6, #8
+ 2b4:	031e      	tors	r6, r3
+ 2b6:	4983      	tloadrb	r3, [r0, #6]
+ 2b8:	f41b      	tshftls	r3, r3, #16
+ 2ba:	031e      	tors	r6, r3
+ 2bc:	49c3      	tloadrb	r3, [r0, #7]
+ 2be:	f61b      	tshftls	r3, r3, #24
+ 2c0:	031e      	tors	r6, r3
+ 2c2:	877a      	tj	1ba <nwk_fwdPacket+0x1ba>
+ 2c4:	afc0      	tcmp	r7, #192	; 0xc0
+ 2c6:	c100      	tjne	2ca <nwk_fwdPacket+0x2ca>
+ 2c8:	86e5      	tj	96 <nwk_fwdPacket+0x96>
+ 2ca:	48a3      	tloadrb	r3, [r4, #2]
+ 2cc:	48e1      	tloadrb	r1, [r4, #3]
+ 2ce:	f209      	tshftls	r1, r1, #8
+ 2d0:	0319      	tors	r1, r3
+ 2d2:	49e2      	tloadrb	r2, [r4, #7]
+ 2d4:	ec30      	tadds	r0, r6, #0
+ 2d6:	97ff 9ffe 	tjl	0 <nwkBrcTransEntryCreate>
+			2d6: R_TC32_CALL	nwkBrcTransEntryCreate
+ 2da:	0681      	tmov	r9, r0
+ 2dc:	a000      	tmovs	r0, #0
+ 2de:	0581      	tcmp	r9, r0
+ 2e0:	c100      	tjne	2e4 <nwk_fwdPacket+0x2e4>
+ 2e2:	807d      	tj	3e0 <nwk_fwdPacket+0x3e0>
+ 2e4:	0649      	tmov	r1, r9
+ 2e6:	490b      	tloadrb	r3, [r1, #4]
+ 2e8:	494e      	tloadrb	r6, [r1, #5]
+ 2ea:	f236      	tshftls	r6, r6, #8
+ 2ec:	031e      	tors	r6, r3
+ 2ee:	498b      	tloadrb	r3, [r1, #6]
+ 2f0:	f41b      	tshftls	r3, r3, #16
+ 2f2:	031e      	tors	r6, r3
+ 2f4:	49cb      	tloadrb	r3, [r1, #7]
+ 2f6:	f61b      	tshftls	r3, r3, #24
+ 2f8:	031e      	tors	r6, r3
+ 2fa:	875e      	tj	1ba <nwk_fwdPacket+0x1ba>
+ 2fc:	ec20      	tadds	r0, r4, #0
+ 2fe:	97ff 9ffe 	tjl	0 <nwkRoutingTabGetNextHop>
+			2fe: R_TC32_CALL	nwkRoutingTabGetNextHop
+ 302:	0683      	tmov	fp, r0
+ 304:	a300      	tmovs	r3, #0
+ 306:	059b      	tcmp	fp, r3
+ 308:	c000      	tjeq	30c <nwk_fwdPacket+0x30c>
+ 30a:	86d9      	tj	c0 <nwk_fwdPacket+0xc0>
+ 30c:	4923      	tloadrb	r3, [r4, #4]
+ 30e:	a23f      	tmovs	r2, #63	; 0x3f
+ 310:	0393      	tbclrs	r3, r2
+ 312:	c100      	tjne	316 <nwk_fwdPacket+0x316>
+ 314:	86b7      	tj	86 <nwk_fwdPacket+0x86>
+ 316:	ae00      	tcmp	r6, #0
+ 318:	c100      	tjne	31c <nwk_fwdPacket+0x31c>
+ 31a:	86b9      	tj	90 <nwk_fwdPacket+0x90>
+ 31c:	ec20      	tadds	r0, r4, #0
+ 31e:	97ff 9ffe 	tjl	0 <nwkTxDataRouteDiscStart>
+			31e: R_TC32_CALL	nwkTxDataRouteDiscStart
+ 322:	a800      	tcmp	r0, #0
+ 324:	c000      	tjeq	328 <nwk_fwdPacket+0x328>
+ 326:	86ae      	tj	86 <nwk_fwdPacket+0x86>
+ 328:	ec28      	tadds	r0, r5, #0
+ 32a:	97ff 9ffe 	tjl	0 <zb_buf_free>
+			32a: R_TC32_CALL	zb_buf_free
+ 32e:	4823      	tloadrb	r3, [r4, #0]
+ 330:	4860      	tloadrb	r0, [r4, #1]
+ 332:	f200      	tshftls	r0, r0, #8
+ 334:	0318      	tors	r0, r3
+ 336:	97ff 9ffe 	tjl	0 <nwkRouteDiscEntryDstFind>
+			336: R_TC32_CALL	nwkRouteDiscEntryDstFind
+ 33a:	4af2      	tloadrb	r2, [r6, #11]
+ 33c:	a340      	tmovs	r3, #64	; 0x40
+ 33e:	0313      	tors	r3, r2
+ 340:	42f3      	tstorerb	r3, [r6, #11]
+ 342:	4c03      	tloadrb	r3, [r0, #16]
+ 344:	42b3      	tstorerb	r3, [r6, #10]
+ 346:	86a9      	tj	9c <nwk_fwdPacket+0x9c>
+ 348:	ec30      	tadds	r0, r6, #0
+ 34a:	97ff 9ffe 	tjl	0 <nwkTxDataPendTabEntryClear>
+			34a: R_TC32_CALL	nwkTxDataPendTabEntryClear
+ 34e:	8744      	tj	fffffe8c <ev_timer_enough+0xfffffe8c>
+ 350:	97ff 9ffe 	tjl	0 <ev_timer_enough>
+			350: R_TC32_CALL	ev_timer_enough
+ 354:	ee06      	tsubs	r6, r0, #0
+ 356:	c019      	tjeq	38c <nwk_fwdPacket+0x38c>
+ 358:	4823      	tloadrb	r3, [r4, #0]
+ 35a:	4862      	tloadrb	r2, [r4, #1]
+ 35c:	f212      	tshftls	r2, r2, #8
+ 35e:	031a      	tors	r2, r3
+ 360:	0b07      	tloadr	r3, [pc, #28]	; (380 <nwk_fwdPacket+0x380>)
+ 362:	029a      	tcmp	r2, r3
+ 364:	c048      	tjeq	3f8 <nwk_fwdPacket+0x3f8>
+ 366:	0648      	tmov	r0, r9
+ 368:	97ff 9ffe 	tjl	0 <nwkBrcMsgPassiveAckTimeoutStart>
+			368: R_TC32_CALL	nwkBrcMsgPassiveAckTimeoutStart
+ 36c:	8735      	tj	1da <nwk_fwdPacket+0x1da>
+ 36e:	46c0      	tstorerb	r0, [r0, #27]
+ 370:	0000fff8 	.word	0x0000fff8
+ 374:	0000fffe 	.word	0x0000fffe
+ 378:	000002b2 	.word	0x000002b2
+ 37c:	00000000 	.word	0x00000000
+			37c: R_TC32_ABS32	g_zbInfo
+ 380:	0000ffff 	.word	0x0000ffff
+ 384:	000002b7 	.word	0x000002b7
+ 388:	000002a1 	.word	0x000002a1
+ 38c:	064a      	tmov	r2, r9
+ 38e:	4b13      	tloadrb	r3, [r2, #12]
+ 390:	4b52      	tloadrb	r2, [r2, #13]
+ 392:	f212      	tshftls	r2, r2, #8
+ 394:	031a      	tors	r2, r3
+ 396:	0648      	tmov	r0, r9
+ 398:	4b83      	tloadrb	r3, [r0, #14]
+ 39a:	f41b      	tshftls	r3, r3, #16
+ 39c:	0313      	tors	r3, r2
+ 39e:	4bc2      	tloadrb	r2, [r0, #15]
+ 3a0:	f612      	tshftls	r2, r2, #24
+ 3a2:	ec10      	tadds	r0, r2, #0
+ 3a4:	0318      	tors	r0, r3
+ 3a6:	c006      	tjeq	3b6 <nwk_fwdPacket+0x3b6>
+ 3a8:	97ff 9ffe 	tjl	0 <ev_buf_free>
+			3a8: R_TC32_CALL	ev_buf_free
+ 3ac:	0649      	tmov	r1, r9
+ 3ae:	430e      	tstorerb	r6, [r1, #12]
+ 3b0:	434e      	tstorerb	r6, [r1, #13]
+ 3b2:	438e      	tstorerb	r6, [r1, #14]
+ 3b4:	43ce      	tstorerb	r6, [r1, #15]
+ 3b6:	064a      	tmov	r2, r9
+ 3b8:	4913      	tloadrb	r3, [r2, #4]
+ 3ba:	4952      	tloadrb	r2, [r2, #5]
+ 3bc:	f212      	tshftls	r2, r2, #8
+ 3be:	031a      	tors	r2, r3
+ 3c0:	0648      	tmov	r0, r9
+ 3c2:	4983      	tloadrb	r3, [r0, #6]
+ 3c4:	f41b      	tshftls	r3, r3, #16
+ 3c6:	0313      	tors	r3, r2
+ 3c8:	49c0      	tloadrb	r0, [r0, #7]
+ 3ca:	f600      	tshftls	r0, r0, #24
+ 3cc:	0318      	tors	r0, r3
+ 3ce:	97ff 9ffe 	tjl	0 <nwkTxDataPendTabEntryClear>
+			3ce: R_TC32_CALL	nwkTxDataPendTabEntryClear
+ 3d2:	a300      	tmovs	r3, #0
+ 3d4:	0649      	tmov	r1, r9
+ 3d6:	410b      	tstorerb	r3, [r1, #4]
+ 3d8:	414b      	tstorerb	r3, [r1, #5]
+ 3da:	418b      	tstorerb	r3, [r1, #6]
+ 3dc:	41cb      	tstorerb	r3, [r1, #7]
+ 3de:	86fc      	tj	1da <nwk_fwdPacket+0x1da>
+ 3e0:	ec30      	tadds	r0, r6, #0
+ 3e2:	97ff 9ffe 	tjl	0 <nwkTxDataPendTabEntryClear>
+			3e2: R_TC32_CALL	nwkTxDataPendTabEntryClear
+ 3e6:	afbf      	tcmp	r7, #191	; 0xbf
+ 3e8:	c900      	tjls	3ec <nwk_fwdPacket+0x3ec>
+ 3ea:	8654      	tj	96 <nwk_fwdPacket+0x96>
+ 3ec:	ec28      	tadds	r0, r5, #0
+ 3ee:	a1d2      	tmovs	r1, #210	; 0xd2
+ 3f0:	ec3a      	tadds	r2, r7, #0
+ 3f2:	97ff 9ffe 	tjl	0 <nwk_fwdPacket>
+			3f2: R_TC32_CALL	nwkNldeDataCnf
+ 3f6:	8651      	tj	9c <nwk_fwdPacket+0x9c>
+ 3f8:	0649      	tmov	r1, r9
+ 3fa:	4ccb      	tloadrb	r3, [r1, #19]
+ 3fc:	ab00      	tcmp	r3, #0
+ 3fe:	c1b2      	tjne	366 <nwk_fwdPacket+0x366>
+ 400:	0648      	tmov	r0, r9
+ 402:	97ff 9ffe 	tjl	0 <nwkBrcMsgAllEndDevStart>
+			402: R_TC32_CALL	nwkBrcMsgAllEndDevStart
+ 406:	87ae      	tj	366 <nwkBrcMsgAllEndDevStart+0x366>
+
+Disassembly of section .text.tl_zbMacMcpsDataIndicationHandler:
+
+00000000 <tl_zbMacMcpsDataIndicationHandler>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	065f      	tmov	r7, fp
+   4:	0656      	tmov	r6, sl
+   6:	064d      	tmov	r5, r9
+   8:	0644      	tmov	r4, r8
+   a:	64f0      	tpush	{r4, r5, r6, r7}
+   c:	6095      	tsub	sp, #84	; 0x54
+   e:	ec04      	tadds	r4, r0, #0
+  10:	4b03      	tloadrb	r3, [r0, #12]
+  12:	4b42      	tloadrb	r2, [r0, #13]
+  14:	f212      	tshftls	r2, r2, #8
+  16:	031a      	tors	r2, r3
+  18:	0692      	tmov	sl, r2
+  1a:	4d43      	tloadrb	r3, [r0, #21]
+  1c:	4d82      	tloadrb	r2, [r0, #22]
+  1e:	f212      	tshftls	r2, r2, #8
+  20:	031a      	tors	r2, r3
+  22:	0693      	tmov	fp, r2
+  24:	4fc1      	tloadrb	r1, [r0, #31]
+  26:	0689      	tmov	r9, r1
+  28:	a300      	tmovs	r3, #0
+  2a:	3305      	tstorer	r3, [sp, #20]
+  2c:	3306      	tstorer	r3, [sp, #24]
+  2e:	3307      	tstorer	r3, [sp, #28]
+  30:	3308      	tstorer	r3, [sp, #32]
+  32:	3309      	tstorer	r3, [sp, #36]	; 0x24
+  34:	330a      	tstorer	r3, [sp, #40]	; 0x28
+  36:	330b      	tstorer	r3, [sp, #44]	; 0x2c
+  38:	330c      	tstorer	r3, [sp, #48]	; 0x30
+  3a:	330d      	tstorer	r3, [sp, #52]	; 0x34
+  3c:	330e      	tstorer	r3, [sp, #56]	; 0x38
+  3e:	330f      	tstorer	r3, [sp, #60]	; 0x3c
+  40:	3310      	tstorer	r3, [sp, #64]	; 0x40
+  42:	3311      	tstorer	r3, [sp, #68]	; 0x44
+  44:	3312      	tstorer	r3, [sp, #72]	; 0x48
+  46:	7a13      	tadd	r2, sp, #76	; 0x4c
+  48:	2013      	tstorerh	r3, [r2, #0]
+  4a:	b202      	tadds	r2, #2
+  4c:	4013      	tstorerb	r3, [r2, #0]
+  4e:	4a83      	tloadrb	r3, [r0, #10]
+  50:	4ac2      	tloadrb	r2, [r0, #11]
+  52:	f212      	tshftls	r2, r2, #8
+  54:	031a      	tors	r2, r3
+  56:	0bcf      	tloadr	r3, [pc, #828]	; (394 <tl_zbMacMcpsDataIndicationHandler+0x394>)
+  58:	029a      	tcmp	r2, r3
+  5a:	c052      	tjeq	102 <tl_zbMacMcpsDataIndicationHandler+0x102>
+  5c:	0ece      	tloadr	r6, [pc, #824]	; (398 <tl_zbMacMcpsDataIndicationHandler+0x398>)
+  5e:	a72f      	tmovs	r7, #47	; 0x2f
+  60:	a20f      	tmovs	r2, #15
+  62:	0690      	tmov	r8, r2
+  64:	1df3      	tloadrb	r3, [r6, r7]
+  66:	0013      	tands	r3, r2
+  68:	ab02      	tcmp	r3, #2
+  6a:	c032      	tjeq	d2 <tl_zbMacMcpsDataIndicationHandler+0xd2>
+  6c:	7d05      	tadd	r5, sp, #20
+  6e:	4923      	tloadrb	r3, [r4, #4]
+  70:	4961      	tloadrb	r1, [r4, #5]
+  72:	f209      	tshftls	r1, r1, #8
+  74:	0319      	tors	r1, r3
+  76:	49a3      	tloadrb	r3, [r4, #6]
+  78:	f41b      	tshftls	r3, r3, #16
+  7a:	0319      	tors	r1, r3
+  7c:	49e3      	tloadrb	r3, [r4, #7]
+  7e:	f61b      	tshftls	r3, r3, #24
+  80:	0319      	tors	r1, r3
+  82:	ec28      	tadds	r0, r5, #0
+  84:	97ff 9ffe 	tjl	0 <nwkHdrParse>
+			84: R_TC32_CALL	nwkHdrParse
+  88:	4668      	tstorerb	r0, [r5, #25]
+  8a:	4fa3      	tloadrb	r3, [r4, #30]
+  8c:	0283      	tcmp	r3, r0
+  8e:	c920      	tjls	d2 <tl_zbMacMcpsDataIndicationHandler+0xd2>
+  90:	a32d      	tmovs	r3, #45	; 0x2d
+  92:	1cf3      	tloadrb	r3, [r6, r3]
+  94:	f759      	tshftls	r1, r3, #29
+  96:	c526      	tjpl	e6 <tl_zbMacMcpsDataIndicationHandler+0xe6>
+  98:	492b      	tloadrb	r3, [r5, #4]
+  9a:	a103      	tmovs	r1, #3
+  9c:	0019      	tands	r1, r3
+  9e:	a903      	tcmp	r1, #3
+  a0:	c02b      	tjeq	fa <tl_zbMacMcpsDataIndicationHandler+0xfa>
+  a2:	a23c      	tmovs	r2, #60	; 0x3c
+  a4:	0013      	tands	r3, r2
+  a6:	ab08      	tcmp	r3, #8
+  a8:	c042      	tjeq	130 <tl_zbMacMcpsDataIndicationHandler+0x130>
+  aa:	0bbc      	tloadr	r3, [pc, #752]	; (39c <tl_zbMacMcpsDataIndicationHandler+0x39c>)
+  ac:	a050      	tmovs	r0, #80	; 0x50
+  ae:	1c1d      	tloadrb	r5, [r3, r0]
+  b0:	a251      	tmovs	r2, #81	; 0x51
+  b2:	1c99      	tloadrb	r1, [r3, r2]
+  b4:	f209      	tshftls	r1, r1, #8
+  b6:	0329      	tors	r1, r5
+  b8:	b101      	tadds	r1, #1
+  ba:	1419      	tstorerb	r1, [r3, r0]
+  bc:	fa09      	tshftrs	r1, r1, #8
+  be:	1499      	tstorerb	r1, [r3, r2]
+  c0:	ec20      	tadds	r0, r4, #0
+  c2:	97ff 9ffe 	tjl	0 <zb_buf_free>
+			c2: R_TC32_CALL	zb_buf_free
+  c6:	8007      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+  c8:	7b0d      	tadd	r3, sp, #52	; 0x34
+  ca:	481b      	tloadrb	r3, [r3, #0]
+  cc:	ab06      	tcmp	r3, #6
+  ce:	c100      	tjne	d2 <tl_zbMacMcpsDataIndicationHandler+0xd2>
+  d0:	8084      	tj	1dc <tl_zbMacMcpsDataIndicationHandler+0x1dc>
+  d2:	ec20      	tadds	r0, r4, #0
+  d4:	97ff 9ffe 	tjl	0 <zb_buf_free>
+			d4: R_TC32_CALL	zb_buf_free
+  d8:	6015      	tadd	sp, #84	; 0x54
+  da:	6c3c      	tpop	{r2, r3, r4, r5}
+  dc:	0690      	tmov	r8, r2
+  de:	0699      	tmov	r9, r3
+  e0:	06a2      	tmov	sl, r4
+  e2:	06ab      	tmov	fp, r5
+  e4:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  e6:	1df3      	tloadrb	r3, [r6, r7]
+  e8:	0642      	tmov	r2, r8
+  ea:	0013      	tands	r3, r2
+  ec:	ab01      	tcmp	r3, #1
+  ee:	c0d3      	tjeq	98 <tl_zbMacMcpsDataIndicationHandler+0x98>
+  f0:	492b      	tloadrb	r3, [r5, #4]
+  f2:	a203      	tmovs	r2, #3
+  f4:	0013      	tands	r3, r2
+  f6:	ab03      	tcmp	r3, #3
+  f8:	c1eb      	tjne	d2 <tl_zbMacMcpsDataIndicationHandler+0xd2>
+  fa:	ec20      	tadds	r0, r4, #0
+  fc:	97ff 9ffe 	tjl	0 <tl_zbMacMcpsDataIndicationHandler>
+			fc: R_TC32_CALL	tl_zbMacInterPanDataHandle
+ 100:	87ea      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+ 102:	4902      	tloadrb	r2, [r0, #4]
+ 104:	4943      	tloadrb	r3, [r0, #5]
+ 106:	f21b      	tshftls	r3, r3, #8
+ 108:	0313      	tors	r3, r2
+ 10a:	4982      	tloadrb	r2, [r0, #6]
+ 10c:	f412      	tshftls	r2, r2, #16
+ 10e:	0313      	tors	r3, r2
+ 110:	49c2      	tloadrb	r2, [r0, #7]
+ 112:	f612      	tshftls	r2, r2, #24
+ 114:	0313      	tors	r3, r2
+ 116:	481a      	tloadrb	r2, [r3, #0]
+ 118:	f693      	tshftls	r3, r2, #26
+ 11a:	ff1b      	tshftrs	r3, r3, #28
+ 11c:	ab03      	tcmp	r3, #3
+ 11e:	c100      	tjne	122 <tl_zbMacMcpsDataIndicationHandler+0x122>
+ 120:	81aa      	tj	478 <tl_zbMacMcpsDataIndicationHandler+0x478>
+ 122:	ab02      	tcmp	r3, #2
+ 124:	c1d5      	tjne	d2 <tl_zbMacMcpsDataIndicationHandler+0xd2>
+ 126:	a303      	tmovs	r3, #3
+ 128:	001a      	tands	r2, r3
+ 12a:	aa03      	tcmp	r2, #3
+ 12c:	c096      	tjeq	5c <tl_zbMacMcpsDataIndicationHandler+0x5c>
+ 12e:	87d0      	tj	d2 <tl_zbMacMcpsDataIndicationHandler+0xd2>
+ 130:	a902      	tcmp	r1, #2
+ 132:	c0ba      	tjeq	aa <tl_zbMacMcpsDataIndicationHandler+0xaa>
+ 134:	49ab      	tloadrb	r3, [r5, #6]
+ 136:	ab00      	tcmp	r3, #0
+ 138:	c0b7      	tjeq	aa <tl_zbMacMcpsDataIndicationHandler+0xaa>
+ 13a:	2828      	tloadrh	r0, [r5, #0]
+ 13c:	0b98      	tloadr	r3, [pc, #608]	; (3a0 <tl_zbMacMcpsDataIndicationHandler+0x3a0>)
+ 13e:	ec02      	tadds	r2, r0, #0
+ 140:	001a      	tands	r2, r3
+ 142:	029a      	tcmp	r2, r3
+ 144:	c100      	tjne	148 <tl_zbMacMcpsDataIndicationHandler+0x148>
+ 146:	8267      	tj	618 <tl_zbMacMcpsDataIndicationHandler+0x618>
+ 148:	0f96      	tloadr	r7, [pc, #600]	; (3a4 <tl_zbMacMcpsDataIndicationHandler+0x3a4>)
+ 14a:	a366      	tmovs	r3, #102	; 0x66
+ 14c:	1cf9      	tloadrb	r1, [r7, r3]
+ 14e:	a367      	tmovs	r3, #103	; 0x67
+ 150:	1cfb      	tloadrb	r3, [r7, r3]
+ 152:	f21b      	tshftls	r3, r3, #8
+ 154:	286a      	tloadrh	r2, [r5, #2]
+ 156:	030b      	tors	r3, r1
+ 158:	029a      	tcmp	r2, r3
+ 15a:	c0a6      	tjeq	aa <tl_zbMacMcpsDataIndicationHandler+0xaa>
+ 15c:	496b      	tloadrb	r3, [r5, #5]
+ 15e:	f759      	tshftls	r1, r3, #29
+ 160:	c500      	tjpl	164 <tl_zbMacMcpsDataIndicationHandler+0x164>
+ 162:	8238      	tj	5d6 <tl_zbMacMcpsDataIndicationHandler+0x5d6>
+ 164:	a720      	tmovs	r7, #32
+ 166:	021f      	tnand	r7, r3
+ 168:	c000      	tjeq	16c <tl_zbMacMcpsDataIndicationHandler+0x16c>
+ 16a:	823c      	tj	5e6 <tl_zbMacMcpsDataIndicationHandler+0x5e6>
+ 16c:	a702      	tmovs	r7, #2
+ 16e:	021f      	tnand	r7, r3
+ 170:	c000      	tjeq	174 <tl_zbMacMcpsDataIndicationHandler+0x174>
+ 172:	8092      	tj	29a <tl_zbMacMcpsDataIndicationHandler+0x29a>
+ 174:	49ab      	tloadrb	r3, [r5, #6]
+ 176:	bb01      	tsubs	r3, #1
+ 178:	41ab      	tstorerb	r3, [r5, #6]
+ 17a:	4fa3      	tloadrb	r3, [r4, #30]
+ 17c:	a700      	tmovs	r7, #0
+ 17e:	ebdf      	tsubs	r7, r3, r7
+ 180:	f63f      	tshftls	r7, r7, #24
+ 182:	fe3f      	tshftrs	r7, r7, #24
+ 184:	47a7      	tstorerb	r7, [r4, #30]
+ 186:	4e6b      	tloadrb	r3, [r5, #25]
+ 188:	0698      	tmov	r8, r3
+ 18a:	4922      	tloadrb	r2, [r4, #4]
+ 18c:	4963      	tloadrb	r3, [r4, #5]
+ 18e:	f21b      	tshftls	r3, r3, #8
+ 190:	0313      	tors	r3, r2
+ 192:	49a2      	tloadrb	r2, [r4, #6]
+ 194:	f412      	tshftls	r2, r2, #16
+ 196:	0313      	tors	r3, r2
+ 198:	49e2      	tloadrb	r2, [r4, #7]
+ 19a:	f612      	tshftls	r2, r2, #24
+ 19c:	0313      	tors	r3, r2
+ 19e:	0443      	tadd	r3, r8
+ 1a0:	ec19      	tadds	r1, r3, #0
+ 1a2:	3302      	tstorer	r3, [sp, #8]
+ 1a4:	a3c1      	tmovs	r3, #193	; 0xc1
+ 1a6:	14e3      	tstorerb	r3, [r4, r3]
+ 1a8:	492b      	tloadrb	r3, [r5, #4]
+ 1aa:	a203      	tmovs	r2, #3
+ 1ac:	0013      	tands	r3, r2
+ 1ae:	ab01      	tcmp	r3, #1
+ 1b0:	c100      	tjne	1b4 <tl_zbMacMcpsDataIndicationHandler+0x1b4>
+ 1b2:	80ab      	tj	30c <tl_zbMacMcpsDataIndicationHandler+0x30c>
+ 1b4:	a32d      	tmovs	r3, #45	; 0x2d
+ 1b6:	1cf3      	tloadrb	r3, [r6, r3]
+ 1b8:	f75a      	tshftls	r2, r3, #29
+ 1ba:	c50f      	tjpl	1dc <tl_zbMacMcpsDataIndicationHandler+0x1dc>
+ 1bc:	a33e      	tmovs	r3, #62	; 0x3e
+ 1be:	0a7a      	tloadr	r2, [pc, #488]	; (3a8 <tl_zbMacMcpsDataIndicationHandler+0x3a8>)
+ 1c0:	1cd3      	tloadrb	r3, [r2, r3]
+ 1c2:	f759      	tshftls	r1, r3, #29
+ 1c4:	c00a      	tjeq	1dc <tl_zbMacMcpsDataIndicationHandler+0x1dc>
+ 1c6:	496b      	tloadrb	r3, [r5, #5]
+ 1c8:	f79a      	tshftls	r2, r3, #30
+ 1ca:	c407      	tjmi	1dc <tl_zbMacMcpsDataIndicationHandler+0x1dc>
+ 1cc:	a203      	tmovs	r2, #3
+ 1ce:	492b      	tloadrb	r3, [r5, #4]
+ 1d0:	0013      	tands	r3, r2
+ 1d2:	c100      	tjne	1d6 <tl_zbMacMcpsDataIndicationHandler+0x1d6>
+ 1d4:	877d      	tj	d2 <tl_zbMacMcpsDataIndicationHandler+0xd2>
+ 1d6:	ab01      	tcmp	r3, #1
+ 1d8:	c100      	tjne	1dc <tl_zbMacMcpsDataIndicationHandler+0x1dc>
+ 1da:	8775      	tj	c8 <tl_zbMacMcpsDataIndicationHandler+0xc8>
+ 1dc:	0650      	tmov	r0, sl
+ 1de:	97ff 9ffe 	tjl	0 <nwk_neTblGetByShortAddr>
+			1de: R_TC32_CALL	nwk_neTblGetByShortAddr
+ 1e2:	ee06      	tsubs	r6, r0, #0
+ 1e4:	c006      	tjeq	1f4 <tl_zbMacMcpsDataIndicationHandler+0x1f4>
+ 1e6:	a32a      	tmovs	r3, #42	; 0x2a
+ 1e8:	1cf0      	tloadrb	r0, [r6, r3]
+ 1ea:	0649      	tmov	r1, r9
+ 1ec:	97ff 9ffe 	tjl	0 <tl_nwkGetAverageLqi>
+			1ec: R_TC32_CALL	tl_nwkGetAverageLqi
+ 1f0:	a12a      	tmovs	r1, #42	; 0x2a
+ 1f2:	1470      	tstorerb	r0, [r6, r1]
+ 1f4:	282e      	tloadrh	r6, [r5, #0]
+ 1f6:	0b6a      	tloadr	r3, [pc, #424]	; (3a0 <tl_zbMacMcpsDataIndicationHandler+0x3a0>)
+ 1f8:	001e      	tands	r6, r3
+ 1fa:	a200      	tmovs	r2, #0
+ 1fc:	0691      	tmov	r9, r2
+ 1fe:	029e      	tcmp	r6, r3
+ 200:	c100      	tjne	204 <tl_zbMacMcpsDataIndicationHandler+0x204>
+ 202:	813e      	tj	482 <tl_zbMacMcpsDataIndicationHandler+0x482>
+ 204:	0b69      	tloadr	r3, [pc, #420]	; (3ac <tl_zbMacMcpsDataIndicationHandler+0x3ac>)
+ 206:	481b      	tloadrb	r3, [r3, #0]
+ 208:	ab00      	tcmp	r3, #0
+ 20a:	c005      	tjeq	218 <tl_zbMacMcpsDataIndicationHandler+0x218>
+ 20c:	496b      	tloadrb	r3, [r5, #5]
+ 20e:	a212      	tmovs	r2, #18
+ 210:	0013      	tands	r3, r2
+ 212:	ab12      	tcmp	r3, #18
+ 214:	c100      	tjne	218 <tl_zbMacMcpsDataIndicationHandler+0x218>
+ 216:	81ac      	tj	572 <tl_zbMacMcpsDataIndicationHandler+0x572>
+ 218:	a203      	tmovs	r2, #3
+ 21a:	492b      	tloadrb	r3, [r5, #4]
+ 21c:	0013      	tands	r3, r2
+ 21e:	c15b      	tjne	2d8 <tl_zbMacMcpsDataIndicationHandler+0x2d8>
+ 220:	0642      	tmov	r2, r8
+ 222:	eabe      	tsubs	r6, r7, r2
+ 224:	f636      	tshftls	r6, r6, #24
+ 226:	fe36      	tshftrs	r6, r6, #24
+ 228:	2828      	tloadrh	r0, [r5, #0]
+ 22a:	0b5d      	tloadr	r3, [pc, #372]	; (3a0 <tl_zbMacMcpsDataIndicationHandler+0x3a0>)
+ 22c:	ec02      	tadds	r2, r0, #0
+ 22e:	001a      	tands	r2, r3
+ 230:	029a      	tcmp	r2, r3
+ 232:	c100      	tjne	236 <tl_zbMacMcpsDataIndicationHandler+0x236>
+ 234:	8134      	tj	4a0 <tl_zbMacMcpsDataIndicationHandler+0x4a0>
+ 236:	0f5b      	tloadr	r7, [pc, #364]	; (3a4 <tl_zbMacMcpsDataIndicationHandler+0x3a4>)
+ 238:	a366      	tmovs	r3, #102	; 0x66
+ 23a:	1cfa      	tloadrb	r2, [r7, r3]
+ 23c:	a367      	tmovs	r3, #103	; 0x67
+ 23e:	1cfb      	tloadrb	r3, [r7, r3]
+ 240:	f21b      	tshftls	r3, r3, #8
+ 242:	0313      	tors	r3, r2
+ 244:	0298      	tcmp	r0, r3
+ 246:	c100      	tjne	24a <tl_zbMacMcpsDataIndicationHandler+0x24a>
+ 248:	814b      	tj	4e2 <tl_zbMacMcpsDataIndicationHandler+0x4e2>
+ 24a:	49ab      	tloadrb	r3, [r5, #6]
+ 24c:	ab00      	tcmp	r3, #0
+ 24e:	c100      	tjne	252 <tl_zbMacMcpsDataIndicationHandler+0x252>
+ 250:	873f      	tj	d2 <tl_zbMacMcpsDataIndicationHandler+0xd2>
+ 252:	0b52      	tloadr	r3, [pc, #328]	; (39c <tl_zbMacMcpsDataIndicationHandler+0x39c>)
+ 254:	a74c      	tmovs	r7, #76	; 0x4c
+ 256:	1dd9      	tloadrb	r1, [r3, r7]
+ 258:	0688      	tmov	r8, r1
+ 25a:	a24d      	tmovs	r2, #77	; 0x4d
+ 25c:	0691      	tmov	r9, r2
+ 25e:	1c99      	tloadrb	r1, [r3, r2]
+ 260:	f209      	tshftls	r1, r1, #8
+ 262:	0642      	tmov	r2, r8
+ 264:	030a      	tors	r2, r1
+ 266:	0694      	tmov	ip, r2
+ 268:	a201      	tmovs	r2, #1
+ 26a:	ec11      	tadds	r1, r2, #0
+ 26c:	0461      	tadd	r1, ip
+ 26e:	15d9      	tstorerb	r1, [r3, r7]
+ 270:	fa09      	tshftrs	r1, r1, #8
+ 272:	064a      	tmov	r2, r9
+ 274:	1499      	tstorerb	r1, [r3, r2]
+ 276:	97ff 9ffe 	tjl	0 <nwkRoutingTabEntryDstActiveGet>
+			276: R_TC32_CALL	nwkRoutingTabEntryDstActiveGet
+ 27a:	a800      	tcmp	r0, #0
+ 27c:	c006      	tjeq	28c <tl_zbMacMcpsDataIndicationHandler+0x28c>
+ 27e:	4882      	tloadrb	r2, [r0, #2]
+ 280:	48c3      	tloadrb	r3, [r0, #3]
+ 282:	f21b      	tshftls	r3, r3, #8
+ 284:	0313      	tors	r3, r2
+ 286:	0553      	tcmp	r3, sl
+ 288:	c100      	tjne	28c <tl_zbMacMcpsDataIndicationHandler+0x28c>
+ 28a:	819d      	tj	5c8 <tl_zbMacMcpsDataIndicationHandler+0x5c8>
+ 28c:	ec20      	tadds	r0, r4, #0
+ 28e:	ec29      	tadds	r1, r5, #0
+ 290:	3a02      	tloadr	r2, [sp, #8]
+ 292:	ec33      	tadds	r3, r6, #0
+ 294:	97ff 9ffe 	tjl	0 <tl_zbMacMcpsDataIndicationHandler>
+			294: R_TC32_CALL	nwk_fwdPacket
+ 298:	871e      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+ 29a:	4e69      	tloadrb	r1, [r5, #25]
+ 29c:	4fa2      	tloadrb	r2, [r4, #30]
+ 29e:	4920      	tloadrb	r0, [r4, #4]
+ 2a0:	4963      	tloadrb	r3, [r4, #5]
+ 2a2:	f21b      	tshftls	r3, r3, #8
+ 2a4:	0303      	tors	r3, r0
+ 2a6:	49a0      	tloadrb	r0, [r4, #6]
+ 2a8:	f400      	tshftls	r0, r0, #16
+ 2aa:	0303      	tors	r3, r0
+ 2ac:	49e0      	tloadrb	r0, [r4, #7]
+ 2ae:	f600      	tshftls	r0, r0, #24
+ 2b0:	0303      	tors	r3, r0
+ 2b2:	3500      	tstorer	r5, [sp, #0]
+ 2b4:	4fe0      	tloadrb	r0, [r4, #31]
+ 2b6:	3001      	tstorer	r0, [sp, #4]
+ 2b8:	ec20      	tadds	r0, r4, #0
+ 2ba:	97ff 9ffe 	tjl	0 <ss_nwkDecryptFrame>
+			2ba: R_TC32_CALL	ss_nwkDecryptFrame
+ 2be:	a800      	tcmp	r0, #0
+ 2c0:	c000      	tjeq	2c4 <tl_zbMacMcpsDataIndicationHandler+0x2c4>
+ 2c2:	8709      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+ 2c4:	496a      	tloadrb	r2, [r5, #5]
+ 2c6:	49ab      	tloadrb	r3, [r5, #6]
+ 2c8:	bb01      	tsubs	r3, #1
+ 2ca:	41ab      	tstorerb	r3, [r5, #6]
+ 2cc:	4fa3      	tloadrb	r3, [r4, #30]
+ 2ce:	0017      	tands	r7, r2
+ 2d0:	ee7a      	tsubs	r2, r7, #1
+ 2d2:	0197      	tsubcs	r7, r2
+ 2d4:	f0bf      	tshftls	r7, r7, #2
+ 2d6:	8752      	tj	17e <tl_zbMacMcpsDataIndicationHandler+0x17e>
+ 2d8:	ab01      	tcmp	r3, #1
+ 2da:	c000      	tjeq	2de <tl_zbMacMcpsDataIndicationHandler+0x2de>
+ 2dc:	86fc      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+ 2de:	7b0d      	tadd	r3, sp, #52	; 0x34
+ 2e0:	3303      	tstorer	r3, [sp, #12]
+ 2e2:	481b      	tloadrb	r3, [r3, #0]
+ 2e4:	ab01      	tcmp	r3, #1
+ 2e6:	c000      	tjeq	2ea <tl_zbMacMcpsDataIndicationHandler+0x2ea>
+ 2e8:	8100      	tj	4ec <tl_zbMacMcpsDataIndicationHandler+0x4ec>
+ 2ea:	0b2e      	tloadr	r3, [pc, #184]	; (3a4 <tl_zbMacMcpsDataIndicationHandler+0x3a4>)
+ 2ec:	a266      	tmovs	r2, #102	; 0x66
+ 2ee:	1c99      	tloadrb	r1, [r3, r2]
+ 2f0:	a267      	tmovs	r2, #103	; 0x67
+ 2f2:	1c9b      	tloadrb	r3, [r3, r2]
+ 2f4:	f21b      	tshftls	r3, r3, #8
+ 2f6:	286a      	tloadrh	r2, [r5, #2]
+ 2f8:	030b      	tors	r3, r1
+ 2fa:	029a      	tcmp	r2, r3
+ 2fc:	c100      	tjne	300 <tl_zbMacMcpsDataIndicationHandler+0x300>
+ 2fe:	86e8      	tj	d2 <tl_zbMacMcpsDataIndicationHandler+0xd2>
+ 300:	ec20      	tadds	r0, r4, #0
+ 302:	ec29      	tadds	r1, r5, #0
+ 304:	3a03      	tloadr	r2, [sp, #12]
+ 306:	97ff 9ffe 	tjl	0 <nwkRouteReqCmdHandler>
+			306: R_TC32_CALL	nwkRouteReqCmdHandler
+ 30a:	86e5      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+ 30c:	ec0a      	tadds	r2, r1, #0
+ 30e:	480b      	tloadrb	r3, [r1, #0]
+ 310:	790d      	tadd	r1, sp, #52	; 0x34
+ 312:	3103      	tstorer	r1, [sp, #12]
+ 314:	400b      	tstorerb	r3, [r1, #0]
+ 316:	b201      	tadds	r2, #1
+ 318:	3204      	tstorer	r2, [sp, #16]
+ 31a:	ab0b      	tcmp	r3, #11
+ 31c:	c900      	tjls	320 <tl_zbMacMcpsDataIndicationHandler+0x320>
+ 31e:	8749      	tj	1b4 <tl_zbMacMcpsDataIndicationHandler+0x1b4>
+ 320:	f09b      	tshftls	r3, r3, #2
+ 322:	0a23      	tloadr	r2, [pc, #140]	; (3b0 <tl_zbMacMcpsDataIndicationHandler+0x3b0>)
+ 324:	18d3      	tloadr	r3, [r2, r3]
+ 326:	069f      	tmov	pc, r3
+ 328:	3a02      	tloadr	r2, [sp, #8]
+ 32a:	4853      	tloadrb	r3, [r2, #1]
+ 32c:	3903      	tloadr	r1, [sp, #12]
+ 32e:	420b      	tstorerb	r3, [r1, #8]
+ 330:	3b04      	tloadr	r3, [sp, #16]
+ 332:	b301      	tadds	r3, #1
+ 334:	504b      	tstorer	r3, [r1, #4]
+ 336:	873d      	tj	1b4 <tl_zbMacMcpsDataIndicationHandler+0x1b4>
+ 338:	3a02      	tloadr	r2, [sp, #8]
+ 33a:	4853      	tloadrb	r3, [r2, #1]
+ 33c:	3903      	tloadr	r1, [sp, #12]
+ 33e:	410b      	tstorerb	r3, [r1, #4]
+ 340:	8738      	tj	1b4 <tl_zbMacMcpsDataIndicationHandler+0x1b4>
+ 342:	3a02      	tloadr	r2, [sp, #8]
+ 344:	4853      	tloadrb	r3, [r2, #1]
+ 346:	3903      	tloadr	r1, [sp, #12]
+ 348:	438b      	tstorerb	r3, [r1, #14]
+ 34a:	3904      	tloadr	r1, [sp, #16]
+ 34c:	b101      	tadds	r1, #1
+ 34e:	780e      	tadd	r0, sp, #56	; 0x38
+ 350:	a208      	tmovs	r2, #8
+ 352:	97ff 9ffe 	tjl	0 <memcpy>
+			352: R_TC32_CALL	memcpy
+ 356:	3a04      	tloadr	r2, [sp, #16]
+ 358:	4a53      	tloadrb	r3, [r2, #9]
+ 35a:	3903      	tloadr	r1, [sp, #12]
+ 35c:	43cb      	tstorerb	r3, [r1, #15]
+ 35e:	ec13      	tadds	r3, r2, #0
+ 360:	4ad2      	tloadrb	r2, [r2, #11]
+ 362:	f212      	tshftls	r2, r2, #8
+ 364:	4a9b      	tloadrb	r3, [r3, #10]
+ 366:	e8d3      	tadds	r3, r2, r3
+ 368:	218b      	tstorerh	r3, [r1, #12]
+ 36a:	8723      	tj	1b4 <tl_zbMacMcpsDataIndicationHandler+0x1b4>
+ 36c:	3902      	tloadr	r1, [sp, #8]
+ 36e:	484b      	tloadrb	r3, [r1, #1]
+ 370:	3a03      	tloadr	r2, [sp, #12]
+ 372:	4113      	tstorerb	r3, [r2, #4]
+ 374:	3904      	tloadr	r1, [sp, #16]
+ 376:	484b      	tloadrb	r3, [r1, #1]
+ 378:	4153      	tstorerb	r3, [r2, #5]
+ 37a:	871b      	tj	1b4 <tl_zbMacMcpsDataIndicationHandler+0x1b4>
+ 37c:	3b04      	tloadr	r3, [sp, #16]
+ 37e:	485a      	tloadrb	r2, [r3, #1]
+ 380:	f212      	tshftls	r2, r2, #8
+ 382:	3902      	tloadr	r1, [sp, #8]
+ 384:	484b      	tloadrb	r3, [r1, #1]
+ 386:	e8d3      	tadds	r3, r2, r3
+ 388:	3a03      	tloadr	r2, [sp, #12]
+ 38a:	2093      	tstorerh	r3, [r2, #4]
+ 38c:	3904      	tloadr	r1, [sp, #16]
+ 38e:	488b      	tloadrb	r3, [r1, #2]
+ 390:	4193      	tstorerb	r3, [r2, #6]
+ 392:	870f      	tj	1b4 <tl_zbMacMcpsDataIndicationHandler+0x1b4>
+ 394:	0000ffff 	.word	0x0000ffff
+	...
+			398: R_TC32_ABS32	g_zbNwkCtx
+			39c: R_TC32_ABS32	g_sysDiags
+ 3a0:	0000fff8 	.word	0x0000fff8
+	...
+			3a4: R_TC32_ABS32	g_zbInfo
+			3a8: R_TC32_ABS32	ss_ib
+			3ac: R_TC32_ABS32	NWK_HEADER_SRC_IEEE_INCLUDE
+			3b0: R_TC32_ABS32	.rodata.tl_zbMacMcpsDataIndicationHandler
+ 3b4:	3902      	tloadr	r1, [sp, #8]
+ 3b6:	484b      	tloadrb	r3, [r1, #1]
+ 3b8:	3a03      	tloadr	r2, [sp, #12]
+ 3ba:	4193      	tstorerb	r3, [r2, #6]
+ 3bc:	3b04      	tloadr	r3, [sp, #16]
+ 3be:	489a      	tloadrb	r2, [r3, #2]
+ 3c0:	f212      	tshftls	r2, r2, #8
+ 3c2:	485b      	tloadrb	r3, [r3, #1]
+ 3c4:	e8d3      	tadds	r3, r2, r3
+ 3c6:	3903      	tloadr	r1, [sp, #12]
+ 3c8:	208b      	tstorerh	r3, [r1, #4]
+ 3ca:	86f3      	tj	1b4 <tl_zbMacMcpsDataIndicationHandler+0x1b4>
+ 3cc:	3902      	tloadr	r1, [sp, #8]
+ 3ce:	484b      	tloadrb	r3, [r1, #1]
+ 3d0:	3a03      	tloadr	r2, [sp, #12]
+ 3d2:	4613      	tstorerb	r3, [r2, #24]
+ 3d4:	3b04      	tloadr	r3, [sp, #16]
+ 3d6:	b301      	tadds	r3, #1
+ 3d8:	3904      	tloadr	r1, [sp, #16]
+ 3da:	484a      	tloadrb	r2, [r1, #1]
+ 3dc:	3903      	tloadr	r1, [sp, #12]
+ 3de:	464a      	tstorerb	r2, [r1, #25]
+ 3e0:	4899      	tloadrb	r1, [r3, #2]
+ 3e2:	f209      	tshftls	r1, r1, #8
+ 3e4:	485a      	tloadrb	r2, [r3, #1]
+ 3e6:	e88a      	tadds	r2, r1, r2
+ 3e8:	3903      	tloadr	r1, [sp, #12]
+ 3ea:	228a      	tstorerh	r2, [r1, #20]
+ 3ec:	3a04      	tloadr	r2, [sp, #16]
+ 3ee:	4951      	tloadrb	r1, [r2, #5]
+ 3f0:	f209      	tshftls	r1, r1, #8
+ 3f2:	48da      	tloadrb	r2, [r3, #3]
+ 3f4:	e88a      	tadds	r2, r1, r2
+ 3f6:	3903      	tloadr	r1, [sp, #12]
+ 3f8:	22ca      	tstorerh	r2, [r1, #22]
+ 3fa:	495b      	tloadrb	r3, [r3, #5]
+ 3fc:	468b      	tstorerb	r3, [r1, #26]
+ 3fe:	3904      	tloadr	r1, [sp, #16]
+ 400:	b107      	tadds	r1, #7
+ 402:	3a03      	tloadr	r2, [sp, #12]
+ 404:	4e12      	tloadrb	r2, [r2, #24]
+ 406:	3203      	tstorer	r2, [sp, #12]
+ 408:	f6d2      	tshftls	r2, r2, #27
+ 40a:	c500      	tjpl	40e <tl_zbMacMcpsDataIndicationHandler+0x40e>
+ 40c:	810b      	tj	626 <tl_zbMacMcpsDataIndicationHandler+0x626>
+ 40e:	3b03      	tloadr	r3, [sp, #12]
+ 410:	f69b      	tshftls	r3, r3, #26
+ 412:	c400      	tjmi	416 <tl_zbMacMcpsDataIndicationHandler+0x416>
+ 414:	86ce      	tj	1b4 <tl_zbMacMcpsDataIndicationHandler+0x1b4>
+ 416:	7810      	tadd	r0, sp, #64	; 0x40
+ 418:	a208      	tmovs	r2, #8
+ 41a:	97ff 9ffe 	tjl	0 <memcpy>
+			41a: R_TC32_CALL	memcpy
+ 41e:	86c9      	tj	1b4 <tl_zbMacMcpsDataIndicationHandler+0x1b4>
+ 420:	3a02      	tloadr	r2, [sp, #8]
+ 422:	4853      	tloadrb	r3, [r2, #1]
+ 424:	3903      	tloadr	r1, [sp, #12]
+ 426:	430b      	tstorerb	r3, [r1, #12]
+ 428:	3b04      	tloadr	r3, [sp, #16]
+ 42a:	b301      	tadds	r3, #1
+ 42c:	3904      	tloadr	r1, [sp, #16]
+ 42e:	484a      	tloadrb	r2, [r1, #1]
+ 430:	3903      	tloadr	r1, [sp, #12]
+ 432:	434a      	tstorerb	r2, [r1, #13]
+ 434:	4899      	tloadrb	r1, [r3, #2]
+ 436:	f209      	tshftls	r1, r1, #8
+ 438:	485a      	tloadrb	r2, [r3, #1]
+ 43a:	e88a      	tadds	r2, r1, r2
+ 43c:	3903      	tloadr	r1, [sp, #12]
+ 43e:	21ca      	tstorerh	r2, [r1, #14]
+ 440:	48db      	tloadrb	r3, [r3, #3]
+ 442:	440b      	tstorerb	r3, [r1, #16]
+ 444:	4b0b      	tloadrb	r3, [r1, #12]
+ 446:	f69a      	tshftls	r2, r3, #26
+ 448:	c400      	tjmi	44c <tl_zbMacMcpsDataIndicationHandler+0x44c>
+ 44a:	86b3      	tj	1b4 <tl_zbMacMcpsDataIndicationHandler+0x1b4>
+ 44c:	3904      	tloadr	r1, [sp, #16]
+ 44e:	b105      	tadds	r1, #5
+ 450:	780e      	tadd	r0, sp, #56	; 0x38
+ 452:	a208      	tmovs	r2, #8
+ 454:	97ff 9ffe 	tjl	0 <memcpy>
+			454: R_TC32_CALL	memcpy
+ 458:	86ac      	tj	1b4 <tl_zbMacMcpsDataIndicationHandler+0x1b4>
+ 45a:	3a02      	tloadr	r2, [sp, #8]
+ 45c:	4853      	tloadrb	r3, [r2, #1]
+ 45e:	3903      	tloadr	r1, [sp, #12]
+ 460:	440b      	tstorerb	r3, [r1, #16]
+ 462:	3904      	tloadr	r1, [sp, #16]
+ 464:	b101      	tadds	r1, #1
+ 466:	780e      	tadd	r0, sp, #56	; 0x38
+ 468:	a208      	tmovs	r2, #8
+ 46a:	97ff 9ffe 	tjl	0 <memcpy>
+			46a: R_TC32_CALL	memcpy
+ 46e:	3b04      	tloadr	r3, [sp, #16]
+ 470:	b309      	tadds	r3, #9
+ 472:	3a03      	tloadr	r2, [sp, #12]
+ 474:	50d3      	tstorer	r3, [r2, #12]
+ 476:	869d      	tj	1b4 <tl_zbMacMcpsDataIndicationHandler+0x1b4>
+ 478:	086e      	tloadr	r0, [pc, #440]	; (634 <tl_zbMacMcpsDataIndicationHandler+0x634>)
+ 47a:	ec21      	tadds	r1, r4, #0
+ 47c:	97ff 9ffe 	tjl	0 <tl_zbTaskPost>
+			47c: R_TC32_CALL	tl_zbTaskPost
+ 480:	862a      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+ 482:	2868      	tloadrh	r0, [r5, #2]
+ 484:	49e9      	tloadrb	r1, [r5, #7]
+ 486:	97ff 9ffe 	tjl	0 <nwkBrcTransEntryFind>
+			486: R_TC32_CALL	nwkBrcTransEntryFind
+ 48a:	0681      	tmov	r9, r0
+ 48c:	a300      	tmovs	r3, #0
+ 48e:	0599      	tcmp	r9, r3
+ 490:	c076      	tjeq	580 <tl_zbMacMcpsDataIndicationHandler+0x580>
+ 492:	0651      	tmov	r1, sl
+ 494:	97ff 9ffe 	tjl	0 <nwkBrcMsgAddSender>
+			494: R_TC32_CALL	nwkBrcMsgAddSender
+ 498:	ec20      	tadds	r0, r4, #0
+ 49a:	97ff 9ffe 	tjl	0 <zb_buf_free>
+			49a: R_TC32_CALL	zb_buf_free
+ 49e:	861b      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+ 4a0:	49ab      	tloadrb	r3, [r5, #6]
+ 4a2:	ab00      	tcmp	r3, #0
+ 4a4:	c01d      	tjeq	4e2 <tl_zbMacMcpsDataIndicationHandler+0x4e2>
+ 4a6:	0f64      	tloadr	r7, [pc, #400]	; (638 <tl_zbMacMcpsDataIndicationHandler+0x638>)
+ 4a8:	a366      	tmovs	r3, #102	; 0x66
+ 4aa:	1cfa      	tloadrb	r2, [r7, r3]
+ 4ac:	a367      	tmovs	r3, #103	; 0x67
+ 4ae:	1cfb      	tloadrb	r3, [r7, r3]
+ 4b0:	f21b      	tshftls	r3, r3, #8
+ 4b2:	0313      	tors	r3, r2
+ 4b4:	055b      	tcmp	r3, fp
+ 4b6:	c100      	tjne	4ba <tl_zbMacMcpsDataIndicationHandler+0x4ba>
+ 4b8:	8089      	tj	5ce <tl_zbMacMcpsDataIndicationHandler+0x5ce>
+ 4ba:	0b60      	tloadr	r3, [pc, #384]	; (63c <tl_zbMacMcpsDataIndicationHandler+0x63c>)
+ 4bc:	5818      	tloadr	r0, [r3, #0]
+ 4be:	97ff 9ffe 	tjl	0 <nwkBrcTransJitterSet>
+			4be: R_TC32_CALL	nwkBrcTransJitterSet
+ 4c2:	ec20      	tadds	r0, r4, #0
+ 4c4:	ec29      	tadds	r1, r5, #0
+ 4c6:	3a02      	tloadr	r2, [sp, #8]
+ 4c8:	ec33      	tadds	r3, r6, #0
+ 4ca:	97ff 9ffe 	tjl	0 <nwkBrcTimerStart>
+			4ca: R_TC32_CALL	nwkBrcTimerStart
+ 4ce:	a800      	tcmp	r0, #0
+ 4d0:	c000      	tjeq	4d4 <tl_zbMacMcpsDataIndicationHandler+0x4d4>
+ 4d2:	809a      	tj	60a <tl_zbMacMcpsDataIndicationHandler+0x60a>
+ 4d4:	2828      	tloadrh	r0, [r5, #0]
+ 4d6:	0b5a      	tloadr	r3, [pc, #360]	; (640 <tl_zbMacMcpsDataIndicationHandler+0x640>)
+ 4d8:	ec02      	tadds	r2, r0, #0
+ 4da:	001a      	tands	r2, r3
+ 4dc:	029a      	tcmp	r2, r3
+ 4de:	c000      	tjeq	4e2 <tl_zbMacMcpsDataIndicationHandler+0x4e2>
+ 4e0:	86aa      	tj	238 <tl_zbMacMcpsDataIndicationHandler+0x238>
+ 4e2:	ec20      	tadds	r0, r4, #0
+ 4e4:	ec29      	tadds	r1, r5, #0
+ 4e6:	97ff 9ffe 	tjl	0 <tl_zbMacMcpsDataIndicationHandler>
+			4e6: R_TC32_CALL	nwkNldeDataInd
+ 4ea:	85f5      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+ 4ec:	ab0b      	tcmp	r3, #11
+ 4ee:	c900      	tjls	4f2 <tl_zbMacMcpsDataIndicationHandler+0x4f2>
+ 4f0:	85ef      	tj	d2 <tl_zbMacMcpsDataIndicationHandler+0xd2>
+ 4f2:	f09b      	tshftls	r3, r3, #2
+ 4f4:	0a53      	tloadr	r2, [pc, #332]	; (644 <tl_zbMacMcpsDataIndicationHandler+0x644>)
+ 4f6:	18d3      	tloadr	r3, [r2, r3]
+ 4f8:	069f      	tmov	pc, r3
+ 4fa:	ec20      	tadds	r0, r4, #0
+ 4fc:	ec29      	tadds	r1, r5, #0
+ 4fe:	3a03      	tloadr	r2, [sp, #12]
+ 500:	97ff 9ffe 	tjl	0 <nwkEndDevTimeoutReqCmdHandler>
+			500: R_TC32_CALL	nwkEndDevTimeoutReqCmdHandler
+ 504:	85e8      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+ 506:	ec20      	tadds	r0, r4, #0
+ 508:	ec29      	tadds	r1, r5, #0
+ 50a:	3a03      	tloadr	r2, [sp, #12]
+ 50c:	97ff 9ffe 	tjl	0 <tl_zbNwkNetworkUpdateCmdHandler>
+			50c: R_TC32_CALL	tl_zbNwkNetworkUpdateCmdHandler
+ 510:	85e2      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+ 512:	ec20      	tadds	r0, r4, #0
+ 514:	ec29      	tadds	r1, r5, #0
+ 516:	3a03      	tloadr	r2, [sp, #12]
+ 518:	97ff 9ffe 	tjl	0 <tl_zbNwkReportCmdHandler>
+			518: R_TC32_CALL	tl_zbNwkReportCmdHandler
+ 51c:	85dc      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+ 51e:	ec20      	tadds	r0, r4, #0
+ 520:	ec29      	tadds	r1, r5, #0
+ 522:	3a03      	tloadr	r2, [sp, #12]
+ 524:	97ff 9ffe 	tjl	0 <tl_zbNwkLinkStatusCmdHandler>
+			524: R_TC32_CALL	tl_zbNwkLinkStatusCmdHandler
+ 528:	85d6      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+ 52a:	ec20      	tadds	r0, r4, #0
+ 52c:	ec29      	tadds	r1, r5, #0
+ 52e:	3a03      	tloadr	r2, [sp, #12]
+ 530:	97ff 9ffe 	tjl	0 <tl_zbNwkRejoinRespCmdHandler>
+			530: R_TC32_CALL	tl_zbNwkRejoinRespCmdHandler
+ 534:	85d0      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+ 536:	ec20      	tadds	r0, r4, #0
+ 538:	ec29      	tadds	r1, r5, #0
+ 53a:	3a03      	tloadr	r2, [sp, #12]
+ 53c:	97ff 9ffe 	tjl	0 <tl_zbNwkRejoinReqCmdHandler>
+			53c: R_TC32_CALL	tl_zbNwkRejoinReqCmdHandler
+ 540:	85ca      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+ 542:	ec20      	tadds	r0, r4, #0
+ 544:	ec29      	tadds	r1, r5, #0
+ 546:	3a03      	tloadr	r2, [sp, #12]
+ 548:	97ff 9ffe 	tjl	0 <nwkRouteRecordCmdHandler>
+			548: R_TC32_CALL	nwkRouteRecordCmdHandler
+ 54c:	85c4      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+ 54e:	ec20      	tadds	r0, r4, #0
+ 550:	ec29      	tadds	r1, r5, #0
+ 552:	3a03      	tloadr	r2, [sp, #12]
+ 554:	97ff 9ffe 	tjl	0 <tl_zbNwkLeaveReqCmdHandler>
+			554: R_TC32_CALL	tl_zbNwkLeaveReqCmdHandler
+ 558:	85be      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+ 55a:	ec20      	tadds	r0, r4, #0
+ 55c:	ec29      	tadds	r1, r5, #0
+ 55e:	3a03      	tloadr	r2, [sp, #12]
+ 560:	97ff 9ffe 	tjl	0 <tl_zbNwkStatusCmdHandler>
+			560: R_TC32_CALL	tl_zbNwkStatusCmdHandler
+ 564:	85b8      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+ 566:	ec20      	tadds	r0, r4, #0
+ 568:	ec29      	tadds	r1, r5, #0
+ 56a:	3a03      	tloadr	r2, [sp, #12]
+ 56c:	97ff 9ffe 	tjl	0 <nwkRouteReplyCmdHandler>
+			56c: R_TC32_CALL	nwkRouteReplyCmdHandler
+ 570:	85b2      	tj	d8 <tl_zbMacMcpsDataIndicationHandler+0xd8>
+ 572:	2868      	tloadrh	r0, [r5, #2]
+ 574:	7909      	tadd	r1, sp, #36	; 0x24
+ 576:	066a      	tmov	r2, sp
+ 578:	b252      	tadds	r2, #82	; 0x52
+ 57a:	97ff 9ffe 	tjl	0 <tl_zbNwkAddrMapAdd>
+			57a: R_TC32_CALL	tl_zbNwkAddrMapAdd
+ 57e:	864b      	tj	218 <tl_zbMacMcpsDataIndicationHandler+0x218>
+ 580:	282b      	tloadrh	r3, [r5, #0]
+ 582:	0033      	tands	r3, r6
+ 584:	02b3      	tcmp	r3, r6
+ 586:	c000      	tjeq	58a <tl_zbMacMcpsDataIndicationHandler+0x58a>
+ 588:	863c      	tj	204 <tl_zbMacMcpsDataIndicationHandler+0x204>
+ 58a:	49ab      	tloadrb	r3, [r5, #6]
+ 58c:	ab00      	tcmp	r3, #0
+ 58e:	c100      	tjne	592 <tl_zbMacMcpsDataIndicationHandler+0x592>
+ 590:	8638      	tj	204 <tl_zbMacMcpsDataIndicationHandler+0x204>
+ 592:	492b      	tloadrb	r3, [r5, #4]
+ 594:	a203      	tmovs	r2, #3
+ 596:	0013      	tands	r3, r2
+ 598:	ab01      	tcmp	r3, #1
+ 59a:	c107      	tjne	5ac <tl_zbMacMcpsDataIndicationHandler+0x5ac>
+ 59c:	7b0d      	tadd	r3, sp, #52	; 0x34
+ 59e:	481b      	tloadrb	r3, [r3, #0]
+ 5a0:	ab01      	tcmp	r3, #1
+ 5a2:	c100      	tjne	5a6 <tl_zbMacMcpsDataIndicationHandler+0x5a6>
+ 5a4:	862e      	tj	204 <tl_zbMacMcpsDataIndicationHandler+0x204>
+ 5a6:	ab08      	tcmp	r3, #8
+ 5a8:	c100      	tjne	5ac <tl_zbMacMcpsDataIndicationHandler+0x5ac>
+ 5aa:	862b      	tj	204 <tl_zbMacMcpsDataIndicationHandler+0x204>
+ 5ac:	2869      	tloadrh	r1, [r5, #2]
+ 5ae:	49ea      	tloadrb	r2, [r5, #7]
+ 5b0:	a000      	tmovs	r0, #0
+ 5b2:	97ff 9ffe 	tjl	0 <nwkBrcTransEntryCreate>
+			5b2: R_TC32_CALL	nwkBrcTransEntryCreate
+ 5b6:	0681      	tmov	r9, r0
+ 5b8:	a100      	tmovs	r1, #0
+ 5ba:	0589      	tcmp	r9, r1
+ 5bc:	c100      	tjne	5c0 <tl_zbMacMcpsDataIndicationHandler+0x5c0>
+ 5be:	8588      	tj	d2 <tl_zbMacMcpsDataIndicationHandler+0xd2>
+ 5c0:	0651      	tmov	r1, sl
+ 5c2:	97ff 9ffe 	tjl	0 <nwkBrcMsgAddSender>
+			5c2: R_TC32_CALL	nwkBrcMsgAddSender
+ 5c6:	861d      	tj	fffffc3e <nwkRoutingTabEntryClear+0xfffffc3e>
+ 5c8:	97ff 9ffe 	tjl	0 <nwkRoutingTabEntryClear>
+			5c8: R_TC32_CALL	nwkRoutingTabEntryClear
+ 5cc:	865e      	tj	28c <tl_zbMacMcpsDataIndicationHandler+0x28c>
+ 5ce:	a001      	tmovs	r0, #1
+ 5d0:	97ff 9ffe 	tjl	0 <nwkBrcTransJitterSet>
+			5d0: R_TC32_CALL	nwkBrcTransJitterSet
+ 5d4:	8775      	tj	4c2 <tl_zbMacMcpsDataIndicationHandler+0x4c2>
+ 5d6:	ec28      	tadds	r0, r5, #0
+ 5d8:	97ff 9ffe 	tjl	0 <nwkSourceRoutePacketRelayFilter>
+			5d8: R_TC32_CALL	nwkSourceRoutePacketRelayFilter
+ 5dc:	a800      	tcmp	r0, #0
+ 5de:	c000      	tjeq	5e2 <tl_zbMacMcpsDataIndicationHandler+0x5e2>
+ 5e0:	8563      	tj	aa <tl_zbMacMcpsDataIndicationHandler+0xaa>
+ 5e2:	496b      	tloadrb	r3, [r5, #5]
+ 5e4:	85be      	tj	164 <tl_zbMacMcpsDataIndicationHandler+0x164>
+ 5e6:	2868      	tloadrh	r0, [r5, #2]
+ 5e8:	97ff 9ffe 	tjl	0 <nwk_neTblGetByShortAddr>
+			5e8: R_TC32_CALL	nwk_neTblGetByShortAddr
+ 5ec:	a800      	tcmp	r0, #0
+ 5ee:	c100      	tjne	5f2 <tl_zbMacMcpsDataIndicationHandler+0x5f2>
+ 5f0:	855b      	tj	aa <tl_zbMacMcpsDataIndicationHandler+0xaa>
+ 5f2:	a326      	tmovs	r3, #38	; 0x26
+ 5f4:	1cc3      	tloadrb	r3, [r0, r3]
+ 5f6:	a20e      	tmovs	r2, #14
+ 5f8:	0013      	tands	r3, r2
+ 5fa:	ab04      	tcmp	r3, #4
+ 5fc:	c000      	tjeq	600 <tl_zbMacMcpsDataIndicationHandler+0x600>
+ 5fe:	8554      	tj	aa <tl_zbMacMcpsDataIndicationHandler+0xaa>
+ 600:	496b      	tloadrb	r3, [r5, #5]
+ 602:	03bb      	tbclrs	r3, r7
+ 604:	416b      	tstorerb	r3, [r5, #5]
+ 606:	496b      	tloadrb	r3, [r5, #5]
+ 608:	85b0      	tj	16c <tl_zbMacMcpsDataIndicationHandler+0x16c>
+ 60a:	0648      	tmov	r0, r9
+ 60c:	97ff 9ffe 	tjl	0 <nwkBrcTransTabEntryClear>
+			60c: R_TC32_CALL	nwkBrcTransTabEntryClear
+ 610:	ec20      	tadds	r0, r4, #0
+ 612:	97ff 9ffe 	tjl	0 <zb_buf_free>
+			612: R_TC32_CALL	zb_buf_free
+ 616:	855f      	tj	fffffac2 <nwkBrcCheckDevMatch+0xfffffac2>
+ 618:	97ff 9ffe 	tjl	0 <nwkBrcCheckDevMatch>
+			618: R_TC32_CALL	nwkBrcCheckDevMatch
+ 61c:	a800      	tcmp	r0, #0
+ 61e:	c100      	tjne	622 <tl_zbMacMcpsDataIndicationHandler+0x622>
+ 620:	8543      	tj	aa <tl_zbMacMcpsDataIndicationHandler+0xaa>
+ 622:	496b      	tloadrb	r3, [r5, #5]
+ 624:	859e      	tj	164 <tl_zbMacMcpsDataIndicationHandler+0x164>
+ 626:	780e      	tadd	r0, sp, #56	; 0x38
+ 628:	a208      	tmovs	r2, #8
+ 62a:	97ff 9ffe 	tjl	0 <memcpy>
+			62a: R_TC32_CALL	memcpy
+ 62e:	3904      	tloadr	r1, [sp, #16]
+ 630:	b10f      	tadds	r1, #15
+ 632:	86ec      	tj	40e <tl_zbMacMcpsDataIndicationHandler+0x40e>
+	...
+			634: R_TC32_ABS32	cGp_mcpsDataInd
+			638: R_TC32_ABS32	g_zbInfo
+			63c: R_TC32_ABS32	NWK_BRC_JITTER
+ 640:	0000fff8 	.word	0x0000fff8
+ 644:	00000030 	.word	0x00000030
+			644: R_TC32_ABS32	.rodata.tl_zbMacMcpsDataIndicationHandler
+
+Disassembly of section .text.tl_zbNwkNldeDataRequestHandler:
+
+00000000 <tl_zbNwkNldeDataRequestHandler>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	0657      	tmov	r7, sl
+   4:	0646      	tmov	r6, r8
+   6:	64c0      	tpush	{r6, r7}
+   8:	608a      	tsub	sp, #40	; 0x28
+   a:	ec04      	tadds	r4, r0, #0
+   c:	0b76      	tloadr	r3, [pc, #472]	; (1e8 <tl_zbNwkNldeDataRequestHandler+0x1e8>)
+   e:	a22d      	tmovs	r2, #45	; 0x2d
+  10:	1c9a      	tloadrb	r2, [r3, r2]
+  12:	f750      	tshftls	r0, r2, #29
+  14:	c504      	tjpl	20 <tl_zbNwkNldeDataRequestHandler+0x20>
+  16:	a20f      	tmovs	r2, #15
+  18:	a12f      	tmovs	r1, #47	; 0x2f
+  1a:	1c5b      	tloadrb	r3, [r3, r1]
+  1c:	0013      	tands	r3, r2
+  1e:	c00f      	tjeq	40 <tl_zbNwkNldeDataRequestHandler+0x40>
+  20:	4be2      	tloadrb	r2, [r4, #15]
+  22:	aabf      	tcmp	r2, #191	; 0xbf
+  24:	c808      	tjhi	38 <tl_zbNwkNldeDataRequestHandler+0x38>
+  26:	ec20      	tadds	r0, r4, #0
+  28:	a1c2      	tmovs	r1, #194	; 0xc2
+  2a:	97ff 9ffe 	tjl	0 <tl_zbNwkNldeDataRequestHandler>
+			2a: R_TC32_CALL	nwkNldeDataCnf
+  2e:	600a      	tadd	sp, #40	; 0x28
+  30:	6c0c      	tpop	{r2, r3}
+  32:	0690      	tmov	r8, r2
+  34:	069a      	tmov	sl, r3
+  36:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  38:	ec20      	tadds	r0, r4, #0
+  3a:	97ff 9ffe 	tjl	0 <zb_buf_free>
+			3a: R_TC32_CALL	zb_buf_free
+  3e:	87f6      	tj	2e <tl_zbNwkNldeDataRequestHandler+0x2e>
+  40:	7d02      	tadd	r5, sp, #8
+  42:	3302      	tstorer	r3, [sp, #8]
+  44:	3303      	tstorer	r3, [sp, #12]
+  46:	3304      	tstorer	r3, [sp, #16]
+  48:	3305      	tstorer	r3, [sp, #20]
+  4a:	3306      	tstorer	r3, [sp, #24]
+  4c:	3307      	tstorer	r3, [sp, #28]
+  4e:	3308      	tstorer	r3, [sp, #32]
+  50:	3309      	tstorer	r3, [sp, #36]	; 0x24
+  52:	4be3      	tloadrb	r3, [r4, #15]
+  54:	0e65      	tloadr	r6, [pc, #404]	; (1ec <tl_zbNwkNldeDataRequestHandler+0x1ec>)
+  56:	a266      	tmovs	r2, #102	; 0x66
+  58:	1cb2      	tloadrb	r2, [r6, r2]
+  5a:	a167      	tmovs	r1, #103	; 0x67
+  5c:	1c77      	tloadrb	r7, [r6, r1]
+  5e:	f23f      	tshftls	r7, r7, #8
+  60:	0317      	tors	r7, r2
+  62:	4a21      	tloadrb	r1, [r4, #8]
+  64:	4a62      	tloadrb	r2, [r4, #9]
+  66:	f210      	tshftls	r0, r2, #8
+  68:	0308      	tors	r0, r1
+  6a:	02b8      	tcmp	r0, r7
+  6c:	c100      	tjne	70 <tl_zbNwkNldeDataRequestHandler+0x70>
+  6e:	80b0      	tj	1d2 <tl_zbNwkNldeDataRequestHandler+0x1d2>
+  70:	a0c1      	tmovs	r0, #193	; 0xc1
+  72:	1423      	tstorerb	r3, [r4, r0]
+  74:	0b5e      	tloadr	r3, [pc, #376]	; (1f0 <tl_zbNwkNldeDataRequestHandler+0x1f0>)
+  76:	481b      	tloadrb	r3, [r3, #0]
+  78:	ab00      	tcmp	r3, #0
+  7a:	c00b      	tjeq	94 <tl_zbNwkNldeDataRequestHandler+0x94>
+  7c:	496a      	tloadrb	r2, [r5, #5]
+  7e:	a310      	tmovs	r3, #16
+  80:	0313      	tors	r3, r2
+  82:	416b      	tstorerb	r3, [r5, #5]
+  84:	ec31      	tadds	r1, r6, #0
+  86:	b10c      	tadds	r1, #12
+  88:	7806      	tadd	r0, sp, #24
+  8a:	a208      	tmovs	r2, #8
+  8c:	97ff 9ffe 	tjl	0 <memcpy>
+			8c: R_TC32_CALL	memcpy
+  90:	4a21      	tloadrb	r1, [r4, #8]
+  92:	4a62      	tloadrb	r2, [r4, #9]
+  94:	492b      	tloadrb	r3, [r5, #4]
+  96:	a03c      	tmovs	r0, #60	; 0x3c
+  98:	0383      	tbclrs	r3, r0
+  9a:	a008      	tmovs	r0, #8
+  9c:	0303      	tors	r3, r0
+  9e:	412b      	tstorerb	r3, [r5, #4]
+  a0:	4b60      	tloadrb	r0, [r4, #13]
+  a2:	f180      	tshftls	r0, r0, #6
+  a4:	0682      	tmov	sl, r0
+  a6:	492b      	tloadrb	r3, [r5, #4]
+  a8:	a03f      	tmovs	r0, #63	; 0x3f
+  aa:	0003      	tands	r3, r0
+  ac:	0650      	tmov	r0, sl
+  ae:	0303      	tors	r3, r0
+  b0:	412b      	tstorerb	r3, [r5, #4]
+  b2:	4ae0      	tloadrb	r0, [r4, #11]
+  b4:	b801      	tsubs	r0, #1
+  b6:	0243      	tnegs	r3, r0
+  b8:	0143      	taddcs	r3, r0
+  ba:	069a      	tmov	sl, r3
+  bc:	4968      	tloadrb	r0, [r5, #5]
+  be:	a301      	tmovs	r3, #1
+  c0:	0398      	tbclrs	r0, r3
+  c2:	ec03      	tadds	r3, r0, #0
+  c4:	0650      	tmov	r0, sl
+  c6:	0303      	tors	r3, r0
+  c8:	416b      	tstorerb	r3, [r5, #5]
+  ca:	4ba0      	tloadrb	r0, [r4, #14]
+  cc:	a300      	tmovs	r3, #0
+  ce:	a800      	tcmp	r0, #0
+  d0:	c006      	tjeq	e0 <tl_zbNwkNldeDataRequestHandler+0xe0>
+  d2:	a33e      	tmovs	r3, #62	; 0x3e
+  d4:	0847      	tloadr	r0, [pc, #284]	; (1f4 <tl_zbNwkNldeDataRequestHandler+0x1f4>)
+  d6:	1cc3      	tloadrb	r3, [r0, r3]
+  d8:	a007      	tmovs	r0, #7
+  da:	0003      	tands	r3, r0
+  dc:	ee58      	tsubs	r0, r3, #1
+  de:	0183      	tsubcs	r3, r0
+  e0:	f05b      	tshftls	r3, r3, #1
+  e2:	069a      	tmov	sl, r3
+  e4:	496b      	tloadrb	r3, [r5, #5]
+  e6:	a002      	tmovs	r0, #2
+  e8:	0383      	tbclrs	r3, r0
+  ea:	0650      	tmov	r0, sl
+  ec:	0303      	tors	r3, r0
+  ee:	416b      	tstorerb	r3, [r5, #5]
+  f0:	f212      	tshftls	r2, r2, #8
+  f2:	030a      	tors	r2, r1
+  f4:	202a      	tstorerh	r2, [r5, #0]
+  f6:	4d61      	tloadrb	r1, [r4, #21]
+  f8:	a900      	tcmp	r1, #0
+  fa:	c003      	tjeq	104 <tl_zbNwkNldeDataRequestHandler+0x104>
+  fc:	4da3      	tloadrb	r3, [r4, #22]
+  fe:	4de7      	tloadrb	r7, [r4, #23]
+ 100:	f23f      	tshftls	r7, r7, #8
+ 102:	031f      	tors	r7, r3
+ 104:	206f      	tstorerh	r7, [r5, #2]
+ 106:	4aa3      	tloadrb	r3, [r4, #10]
+ 108:	ab00      	tcmp	r3, #0
+ 10a:	c103      	tjne	114 <tl_zbNwkNldeDataRequestHandler+0x114>
+ 10c:	a378      	tmovs	r3, #120	; 0x78
+ 10e:	1cf3      	tloadrb	r3, [r6, r3]
+ 110:	f65b      	tshftls	r3, r3, #25
+ 112:	fe1b      	tshftrs	r3, r3, #24
+ 114:	41ab      	tstorerb	r3, [r5, #6]
+ 116:	a900      	tcmp	r1, #0
+ 118:	c032      	tjeq	180 <tl_zbNwkNldeDataRequestHandler+0x180>
+ 11a:	4e23      	tloadrb	r3, [r4, #24]
+ 11c:	41eb      	tstorerb	r3, [r5, #7]
+ 11e:	496b      	tloadrb	r3, [r5, #5]
+ 120:	f7d9      	tshftls	r1, r3, #31
+ 122:	c432      	tjmi	18a <tl_zbNwkNldeDataRequestHandler+0x18a>
+ 124:	0b34      	tloadr	r3, [pc, #208]	; (1f8 <tl_zbNwkNldeDataRequestHandler+0x1f8>)
+ 126:	ec11      	tadds	r1, r2, #0
+ 128:	0019      	tands	r1, r3
+ 12a:	0299      	tcmp	r1, r3
+ 12c:	c04c      	tjeq	1c8 <tl_zbNwkNldeDataRequestHandler+0x1c8>
+ 12e:	4e63      	tloadrb	r3, [r4, #25]
+ 130:	ab00      	tcmp	r3, #0
+ 132:	c015      	tjeq	160 <tl_zbNwkNldeDataRequestHandler+0x160>
+ 134:	0b30      	tloadr	r3, [pc, #192]	; (1f8 <tl_zbNwkNldeDataRequestHandler+0x1f8>)
+ 136:	0299      	tcmp	r1, r3
+ 138:	c012      	tjeq	160 <tl_zbNwkNldeDataRequestHandler+0x160>
+ 13a:	4c21      	tloadrb	r1, [r4, #16]
+ 13c:	4c63      	tloadrb	r3, [r4, #17]
+ 13e:	f21b      	tshftls	r3, r3, #8
+ 140:	030b      	tors	r3, r1
+ 142:	4ca1      	tloadrb	r1, [r4, #18]
+ 144:	f409      	tshftls	r1, r1, #16
+ 146:	030b      	tors	r3, r1
+ 148:	4ce1      	tloadrb	r1, [r4, #19]
+ 14a:	f609      	tshftls	r1, r1, #24
+ 14c:	030b      	tors	r3, r1
+ 14e:	3300      	tstorer	r3, [sp, #0]
+ 150:	4d23      	tloadrb	r3, [r4, #20]
+ 152:	3301      	tstorer	r3, [sp, #4]
+ 154:	ec20      	tadds	r0, r4, #0
+ 156:	ec29      	tadds	r1, r5, #0
+ 158:	a300      	tmovs	r3, #0
+ 15a:	97ff 9ffe 	tjl	0 <tl_zbNwkNldeDataRequestHandler>
+			15a: R_TC32_CALL	nwk_tx
+ 15e:	8766      	tj	2e <tl_zbNwkNldeDataRequestHandler+0x2e>
+ 160:	4c23      	tloadrb	r3, [r4, #16]
+ 162:	4c62      	tloadrb	r2, [r4, #17]
+ 164:	f212      	tshftls	r2, r2, #8
+ 166:	031a      	tors	r2, r3
+ 168:	4ca3      	tloadrb	r3, [r4, #18]
+ 16a:	f41b      	tshftls	r3, r3, #16
+ 16c:	031a      	tors	r2, r3
+ 16e:	4ce3      	tloadrb	r3, [r4, #19]
+ 170:	f61b      	tshftls	r3, r3, #24
+ 172:	031a      	tors	r2, r3
+ 174:	4d23      	tloadrb	r3, [r4, #20]
+ 176:	ec20      	tadds	r0, r4, #0
+ 178:	ec29      	tadds	r1, r5, #0
+ 17a:	97ff 9ffe 	tjl	0 <tl_zbNwkNldeDataRequestHandler>
+			17a: R_TC32_CALL	nwk_fwdPacket
+ 17e:	8756      	tj	2e <tl_zbNwkNldeDataRequestHandler+0x2e>
+ 180:	a170      	tmovs	r1, #112	; 0x70
+ 182:	1c73      	tloadrb	r3, [r6, r1]
+ 184:	ec58      	tadds	r0, r3, #1
+ 186:	1470      	tstorerb	r0, [r6, r1]
+ 188:	87c8      	tj	11c <tl_zbNwkNldeDataRequestHandler+0x11c>
+ 18a:	4a23      	tloadrb	r3, [r4, #8]
+ 18c:	4a60      	tloadrb	r0, [r4, #9]
+ 18e:	f200      	tshftls	r0, r0, #8
+ 190:	0318      	tors	r0, r3
+ 192:	97ff 9ffe 	tjl	0 <aps_group_search_by_addr>
+			192: R_TC32_CALL	aps_group_search_by_addr
+ 196:	a800      	tcmp	r0, #0
+ 198:	c021      	tjeq	1de <tl_zbNwkNldeDataRequestHandler+0x1de>
+ 19a:	4e2b      	tloadrb	r3, [r5, #24]
+ 19c:	a203      	tmovs	r2, #3
+ 19e:	0393      	tbclrs	r3, r2
+ 1a0:	a201      	tmovs	r2, #1
+ 1a2:	0313      	tors	r3, r2
+ 1a4:	462b      	tstorerb	r3, [r5, #24]
+ 1a6:	4b23      	tloadrb	r3, [r4, #12]
+ 1a8:	a207      	tmovs	r2, #7
+ 1aa:	0013      	tands	r3, r2
+ 1ac:	f159      	tshftls	r1, r3, #5
+ 1ae:	4e2a      	tloadrb	r2, [r5, #24]
+ 1b0:	a01f      	tmovs	r0, #31
+ 1b2:	0002      	tands	r2, r0
+ 1b4:	030a      	tors	r2, r1
+ 1b6:	462a      	tstorerb	r2, [r5, #24]
+ 1b8:	f09a      	tshftls	r2, r3, #2
+ 1ba:	4e2b      	tloadrb	r3, [r5, #24]
+ 1bc:	a11c      	tmovs	r1, #28
+ 1be:	038b      	tbclrs	r3, r1
+ 1c0:	0313      	tors	r3, r2
+ 1c2:	462b      	tstorerb	r3, [r5, #24]
+ 1c4:	282a      	tloadrh	r2, [r5, #0]
+ 1c6:	87ad      	tj	124 <tl_zbNwkNldeDataRequestHandler+0x124>
+ 1c8:	492b      	tloadrb	r3, [r5, #4]
+ 1ca:	a03f      	tmovs	r0, #63	; 0x3f
+ 1cc:	0003      	tands	r3, r0
+ 1ce:	412b      	tstorerb	r3, [r5, #4]
+ 1d0:	87ad      	tj	12e <tl_zbNwkNldeDataRequestHandler+0x12e>
+ 1d2:	ec20      	tadds	r0, r4, #0
+ 1d4:	a1c1      	tmovs	r1, #193	; 0xc1
+ 1d6:	ec1a      	tadds	r2, r3, #0
+ 1d8:	97ff 9ffe 	tjl	0 <tl_zbNwkNldeDataRequestHandler>
+			1d8: R_TC32_CALL	nwkNldeDataCnf
+ 1dc:	8727      	tj	2e <tl_zbNwkNldeDataRequestHandler+0x2e>
+ 1de:	4e2b      	tloadrb	r3, [r5, #24]
+ 1e0:	a203      	tmovs	r2, #3
+ 1e2:	0393      	tbclrs	r3, r2
+ 1e4:	462b      	tstorerb	r3, [r5, #24]
+ 1e6:	87de      	tj	1a6 <tl_zbNwkNldeDataRequestHandler+0x1a6>
+	...
+			1e8: R_TC32_ABS32	g_zbNwkCtx
+			1ec: R_TC32_ABS32	g_zbInfo
+			1f0: R_TC32_ABS32	NWK_HEADER_SRC_IEEE_INCLUDE
+			1f4: R_TC32_ABS32	ss_ib
+ 1f8:	0000fff8 	.word	0x0000fff8

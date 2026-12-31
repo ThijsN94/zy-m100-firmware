@@ -1,0 +1,2370 @@
+
+nwk_neighbor.o:     file format elf32-littletc32
+
+
+Disassembly of section .text.tl_nebListAdd:
+
+00000000 <tl_nebListAdd>:
+   0:	6510      	tpush	{r4, lr}
+   2:	f600      	tshftls	r0, r0, #24
+   4:	a800      	tcmp	r0, #0
+   6:	c10d      	tjne	24 <tl_nebListAdd+0x24>
+   8:	0b0d      	tloadr	r3, [pc, #52]	; (40 <tl_nebListAdd+0x40>)
+   a:	a0ac      	tmovs	r0, #172	; 0xac
+   c:	1c1a      	tloadrb	r2, [r3, r0]
+   e:	410a      	tstorerb	r2, [r1, #4]
+  10:	ec1a      	tadds	r2, r3, #0
+  12:	b2ac      	tadds	r2, #172	; 0xac
+  14:	4854      	tloadrb	r4, [r2, #1]
+  16:	414c      	tstorerb	r4, [r1, #5]
+  18:	4894      	tloadrb	r4, [r2, #2]
+  1a:	418c      	tstorerb	r4, [r1, #6]
+  1c:	48d2      	tloadrb	r2, [r2, #3]
+  1e:	41ca      	tstorerb	r2, [r1, #7]
+  20:	1019      	tstorer	r1, [r3, r0]
+  22:	6d10      	tpop	{r4, pc}
+  24:	0b06      	tloadr	r3, [pc, #24]	; (40 <tl_nebListAdd+0x40>)
+  26:	a0a8      	tmovs	r0, #168	; 0xa8
+  28:	1c1a      	tloadrb	r2, [r3, r0]
+  2a:	400a      	tstorerb	r2, [r1, #0]
+  2c:	ec1a      	tadds	r2, r3, #0
+  2e:	b2a8      	tadds	r2, #168	; 0xa8
+  30:	4854      	tloadrb	r4, [r2, #1]
+  32:	404c      	tstorerb	r4, [r1, #1]
+  34:	4894      	tloadrb	r4, [r2, #2]
+  36:	408c      	tstorerb	r4, [r1, #2]
+  38:	48d2      	tloadrb	r2, [r2, #3]
+  3a:	40ca      	tstorerb	r2, [r1, #3]
+  3c:	1019      	tstorer	r1, [r3, r0]
+  3e:	87f0      	tj	22 <tl_nebListAdd+0x22>
+  40:	00000000 	.word	0x00000000
+			40: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_nebListDelete:
+
+00000000 <tl_nebListDelete>:
+   0:	6510      	tpush	{r4, lr}
+   2:	f600      	tshftls	r0, r0, #24
+   4:	a800      	tcmp	r0, #0
+   6:	c01f      	tjeq	48 <tl_nebListDelete+0x48>
+   8:	0831      	tloadr	r0, [pc, #196]	; (d0 <tl_nebListDelete+0xd0>)
+   a:	a2a8      	tmovs	r2, #168	; 0xa8
+   c:	1883      	tloadr	r3, [r0, r2]
+   e:	028b      	tcmp	r3, r1
+  10:	c10e      	tjne	30 <tl_nebListDelete+0x30>
+  12:	481c      	tloadrb	r4, [r3, #0]
+  14:	4859      	tloadrb	r1, [r3, #1]
+  16:	f209      	tshftls	r1, r1, #8
+  18:	0321      	tors	r1, r4
+  1a:	489c      	tloadrb	r4, [r3, #2]
+  1c:	f424      	tshftls	r4, r4, #16
+  1e:	0321      	tors	r1, r4
+  20:	48db      	tloadrb	r3, [r3, #3]
+  22:	f61b      	tshftls	r3, r3, #24
+  24:	030b      	tors	r3, r1
+  26:	1083      	tstorer	r3, [r0, r2]
+  28:	6d10      	tpop	{r4, pc}
+  2a:	0291      	tcmp	r1, r2
+  2c:	c02c      	tjeq	88 <tl_nebListDelete+0x88>
+  2e:	ec13      	tadds	r3, r2, #0
+  30:	4818      	tloadrb	r0, [r3, #0]
+  32:	485a      	tloadrb	r2, [r3, #1]
+  34:	f212      	tshftls	r2, r2, #8
+  36:	0302      	tors	r2, r0
+  38:	4898      	tloadrb	r0, [r3, #2]
+  3a:	f400      	tshftls	r0, r0, #16
+  3c:	0302      	tors	r2, r0
+  3e:	48d8      	tloadrb	r0, [r3, #3]
+  40:	f600      	tshftls	r0, r0, #24
+  42:	0302      	tors	r2, r0
+  44:	c1f1      	tjne	2a <tl_nebListDelete+0x2a>
+  46:	87ef      	tj	28 <tl_nebListDelete+0x28>
+  48:	0821      	tloadr	r0, [pc, #132]	; (d0 <tl_nebListDelete+0xd0>)
+  4a:	a2ac      	tmovs	r2, #172	; 0xac
+  4c:	1883      	tloadr	r3, [r0, r2]
+  4e:	0299      	tcmp	r1, r3
+  50:	c10e      	tjne	70 <tl_nebListDelete+0x70>
+  52:	490c      	tloadrb	r4, [r1, #4]
+  54:	494b      	tloadrb	r3, [r1, #5]
+  56:	f21b      	tshftls	r3, r3, #8
+  58:	0323      	tors	r3, r4
+  5a:	498c      	tloadrb	r4, [r1, #6]
+  5c:	f424      	tshftls	r4, r4, #16
+  5e:	0323      	tors	r3, r4
+  60:	49c9      	tloadrb	r1, [r1, #7]
+  62:	f609      	tshftls	r1, r1, #24
+  64:	030b      	tors	r3, r1
+  66:	1083      	tstorer	r3, [r0, r2]
+  68:	87de      	tj	28 <tl_nebListDelete+0x28>
+  6a:	0291      	tcmp	r1, r2
+  6c:	c01e      	tjeq	ac <tl_nebListDelete+0xac>
+  6e:	ec13      	tadds	r3, r2, #0
+  70:	4918      	tloadrb	r0, [r3, #4]
+  72:	495a      	tloadrb	r2, [r3, #5]
+  74:	f212      	tshftls	r2, r2, #8
+  76:	0302      	tors	r2, r0
+  78:	4998      	tloadrb	r0, [r3, #6]
+  7a:	f400      	tshftls	r0, r0, #16
+  7c:	0302      	tors	r2, r0
+  7e:	49d8      	tloadrb	r0, [r3, #7]
+  80:	f600      	tshftls	r0, r0, #24
+  82:	0302      	tors	r2, r0
+  84:	c1f1      	tjne	6a <tl_nebListDelete+0x6a>
+  86:	87cf      	tj	28 <tl_nebListDelete+0x28>
+  88:	4808      	tloadrb	r0, [r1, #0]
+  8a:	484a      	tloadrb	r2, [r1, #1]
+  8c:	f212      	tshftls	r2, r2, #8
+  8e:	0302      	tors	r2, r0
+  90:	4888      	tloadrb	r0, [r1, #2]
+  92:	f400      	tshftls	r0, r0, #16
+  94:	0302      	tors	r2, r0
+  96:	48c9      	tloadrb	r1, [r1, #3]
+  98:	f609      	tshftls	r1, r1, #24
+  9a:	030a      	tors	r2, r1
+  9c:	401a      	tstorerb	r2, [r3, #0]
+  9e:	fa11      	tshftrs	r1, r2, #8
+  a0:	4059      	tstorerb	r1, [r3, #1]
+  a2:	fc11      	tshftrs	r1, r2, #16
+  a4:	4099      	tstorerb	r1, [r3, #2]
+  a6:	fe12      	tshftrs	r2, r2, #24
+  a8:	40da      	tstorerb	r2, [r3, #3]
+  aa:	87bd      	tj	28 <tl_nebListDelete+0x28>
+  ac:	4908      	tloadrb	r0, [r1, #4]
+  ae:	494a      	tloadrb	r2, [r1, #5]
+  b0:	f212      	tshftls	r2, r2, #8
+  b2:	0302      	tors	r2, r0
+  b4:	4988      	tloadrb	r0, [r1, #6]
+  b6:	f400      	tshftls	r0, r0, #16
+  b8:	0302      	tors	r2, r0
+  ba:	49c9      	tloadrb	r1, [r1, #7]
+  bc:	f609      	tshftls	r1, r1, #24
+  be:	030a      	tors	r2, r1
+  c0:	411a      	tstorerb	r2, [r3, #4]
+  c2:	fa11      	tshftrs	r1, r2, #8
+  c4:	4159      	tstorerb	r1, [r3, #5]
+  c6:	fc11      	tshftrs	r1, r2, #16
+  c8:	4199      	tstorerb	r1, [r3, #6]
+  ca:	fe12      	tshftrs	r2, r2, #24
+  cc:	41da      	tstorerb	r2, [r3, #7]
+  ce:	87ab      	tj	28 <tl_nebListDelete+0x28>
+  d0:	00000000 	.word	0x00000000
+			d0: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_zbNeighborTableRst:
+
+00000000 <tl_zbNeighborTableRst>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	0657      	tmov	r7, sl
+   4:	0646      	tmov	r6, r8
+   6:	64c0      	tpush	{r6, r7}
+   8:	97ff 9ffe 	tjl	0 <neighborTblSizeGet>
+			8: R_TC32_CALL	neighborTblSizeGet
+   c:	ec02      	tadds	r2, r0, #0
+   e:	0e2e      	tloadr	r6, [pc, #184]	; (c8 <tl_zbNeighborTableRst+0xc8>)
+  10:	ec30      	tadds	r0, r6, #0
+  12:	a100      	tmovs	r1, #0
+  14:	97ff 9ffe 	tjl	0 <memset>
+			14: R_TC32_CALL	memset
+  18:	a200      	tmovs	r2, #0
+  1a:	a3ac      	tmovs	r3, #172	; 0xac
+  1c:	10f2      	tstorer	r2, [r6, r3]
+  1e:	ec33      	tadds	r3, r6, #0
+  20:	b3b4      	tadds	r3, #180	; 0xb4
+  22:	a2a8      	tmovs	r2, #168	; 0xa8
+  24:	10b3      	tstorer	r3, [r6, r2]
+  26:	0f29      	tloadr	r7, [pc, #164]	; (cc <tl_zbNeighborTableRst+0xcc>)
+  28:	4839      	tloadrb	r1, [r7, #0]
+  2a:	ec1a      	tadds	r2, r3, #0
+  2c:	a901      	tcmp	r1, #1
+  2e:	c026      	tjeq	7e <tl_zbNeighborTableRst+0x7e>
+  30:	a400      	tmovs	r4, #0
+  32:	a026      	tmovs	r0, #38	; 0x26
+  34:	a270      	tmovs	r2, #112	; 0x70
+  36:	0692      	tmov	sl, r2
+  38:	a530      	tmovs	r5, #48	; 0x30
+  3a:	06a8      	tmov	r8, r5
+  3c:	a27f      	tmovs	r2, #127	; 0x7f
+  3e:	0694      	tmov	ip, r2
+  40:	a100      	tmovs	r1, #0
+  42:	8000      	tj	46 <tl_zbNeighborTableRst+0x46>
+  44:	ec13      	tadds	r3, r2, #0
+  46:	1c1a      	tloadrb	r2, [r3, r0]
+  48:	0655      	tmov	r5, sl
+  4a:	03aa      	tbclrs	r2, r5
+  4c:	0645      	tmov	r5, r8
+  4e:	032a      	tors	r2, r5
+  50:	141a      	tstorerb	r2, [r3, r0]
+  52:	1c1a      	tloadrb	r2, [r3, r0]
+  54:	0665      	tmov	r5, ip
+  56:	002a      	tands	r2, r5
+  58:	141a      	tstorerb	r2, [r3, r0]
+  5a:	4119      	tstorerb	r1, [r3, #4]
+  5c:	4159      	tstorerb	r1, [r3, #5]
+  5e:	4199      	tstorerb	r1, [r3, #6]
+  60:	41d9      	tstorerb	r1, [r3, #7]
+  62:	ec1a      	tadds	r2, r3, #0
+  64:	b22c      	tadds	r2, #44	; 0x2c
+  66:	401a      	tstorerb	r2, [r3, #0]
+  68:	fa15      	tshftrs	r5, r2, #8
+  6a:	405d      	tstorerb	r5, [r3, #1]
+  6c:	fc15      	tshftrs	r5, r2, #16
+  6e:	409d      	tstorerb	r5, [r3, #2]
+  70:	fe15      	tshftrs	r5, r2, #24
+  72:	40dd      	tstorerb	r5, [r3, #3]
+  74:	b401      	tadds	r4, #1
+  76:	483b      	tloadrb	r3, [r7, #0]
+  78:	bb01      	tsubs	r3, #1
+  7a:	02a3      	tcmp	r3, r4
+  7c:	c8e2      	tjhi	44 <tl_zbNeighborTableRst+0x44>
+  7e:	a300      	tmovs	r3, #0
+  80:	4013      	tstorerb	r3, [r2, #0]
+  82:	4053      	tstorerb	r3, [r2, #1]
+  84:	4093      	tstorerb	r3, [r2, #2]
+  86:	40d3      	tstorerb	r3, [r2, #3]
+  88:	a126      	tmovs	r1, #38	; 0x26
+  8a:	1c50      	tloadrb	r0, [r2, r1]
+  8c:	a47f      	tmovs	r4, #127	; 0x7f
+  8e:	0020      	tands	r0, r4
+  90:	1450      	tstorerb	r0, [r2, r1]
+  92:	4113      	tstorerb	r3, [r2, #4]
+  94:	4153      	tstorerb	r3, [r2, #5]
+  96:	4193      	tstorerb	r3, [r2, #6]
+  98:	41d3      	tstorerb	r3, [r2, #7]
+  9a:	0d0d      	tloadr	r5, [pc, #52]	; (d0 <tl_zbNeighborTableRst+0xd0>)
+  9c:	a400      	tmovs	r4, #0
+  9e:	a701      	tmovs	r7, #1
+  a0:	027f      	tnegs	r7, r7
+  a2:	202f      	tstorerh	r7, [r5, #0]
+  a4:	f0e0      	tshftls	r0, r4, #3
+  a6:	eb00      	tsubs	r0, r0, r4
+  a8:	f080      	tshftls	r0, r0, #2
+  aa:	b008      	tadds	r0, #8
+  ac:	e830      	tadds	r0, r6, r0
+  ae:	a1ff      	tmovs	r1, #255	; 0xff
+  b0:	a208      	tmovs	r2, #8
+  b2:	97ff 9ffe 	tjl	0 <memset>
+			b2: R_TC32_CALL	memset
+  b6:	b401      	tadds	r4, #1
+  b8:	b51c      	tadds	r5, #28
+  ba:	ac06      	tcmp	r4, #6
+  bc:	c1f1      	tjne	a2 <tl_zbNeighborTableRst+0xa2>
+  be:	6c0c      	tpop	{r2, r3}
+  c0:	0690      	tmov	r8, r2
+  c2:	069a      	tmov	sl, r3
+  c4:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  c6:	46c0      	tstorerb	r0, [r0, #27]
+	...
+			c8: R_TC32_ABS32	g_zb_neighborTbl
+			cc: R_TC32_ABS32	TL_ZB_NEIGHBOR_TABLE_SIZE
+  d0:	00000010 	.word	0x00000010
+			d0: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_zbNeighborFreeEntryGet:
+
+00000000 <tl_zbNeighborFreeEntryGet>:
+   0:	6510      	tpush	{r4, lr}
+   2:	a3a8      	tmovs	r3, #168	; 0xa8
+   4:	0a09      	tloadr	r2, [pc, #36]	; (2c <tl_zbNeighborFreeEntryGet+0x2c>)
+   6:	18d0      	tloadr	r0, [r2, r3]
+   8:	a800      	tcmp	r0, #0
+   a:	c100      	tjne	e <tl_zbNeighborFreeEntryGet+0xe>
+   c:	6d10      	tpop	{r4, pc}
+   e:	a326      	tmovs	r3, #38	; 0x26
+  10:	1cc2      	tloadrb	r2, [r0, r3]
+  12:	a17f      	tmovs	r1, #127	; 0x7f
+  14:	ec14      	tadds	r4, r2, #0
+  16:	038c      	tbclrs	r4, r1
+  18:	c105      	tjne	26 <tl_zbNeighborFreeEntryGet+0x26>
+  1a:	a170      	tmovs	r1, #112	; 0x70
+  1c:	038a      	tbclrs	r2, r1
+  1e:	a130      	tmovs	r1, #48	; 0x30
+  20:	030a      	tors	r2, r1
+  22:	14c2      	tstorerb	r2, [r0, r3]
+  24:	87f2      	tj	c <tl_zbNeighborFreeEntryGet+0xc>
+  26:	a000      	tmovs	r0, #0
+  28:	87f0      	tj	c <tl_zbNeighborFreeEntryGet+0xc>
+  2a:	46c0      	tstorerb	r0, [r0, #27]
+  2c:	00000000 	.word	0x00000000
+			2c: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_zbNeighborTableNumGet:
+
+00000000 <tl_zbNeighborTableNumGet>:
+   0:	6570      	tpush	{r4, r5, r6, lr}
+   2:	0e11      	tloadr	r6, [pc, #68]	; (48 <tl_zbNeighborTableNumGet+0x48>)
+   4:	a3ac      	tmovs	r3, #172	; 0xac
+   6:	18f3      	tloadr	r3, [r6, r3]
+   8:	a000      	tmovs	r0, #0
+   a:	ab00      	tcmp	r3, #0
+   c:	c018      	tjeq	40 <tl_zbNeighborTableNumGet+0x40>
+   e:	a226      	tmovs	r2, #38	; 0x26
+  10:	1c9a      	tloadrb	r2, [r3, r2]
+  12:	a17f      	tmovs	r1, #127	; 0x7f
+  14:	038a      	tbclrs	r2, r1
+  16:	c013      	tjeq	40 <tl_zbNeighborTableNumGet+0x40>
+  18:	a526      	tmovs	r5, #38	; 0x26
+  1a:	a47f      	tmovs	r4, #127	; 0x7f
+  1c:	8002      	tj	24 <tl_zbNeighborTableNumGet+0x24>
+  1e:	1d5a      	tloadrb	r2, [r3, r5]
+  20:	03a2      	tbclrs	r2, r4
+  22:	c00d      	tjeq	40 <tl_zbNeighborTableNumGet+0x40>
+  24:	b001      	tadds	r0, #1
+  26:	f600      	tshftls	r0, r0, #24
+  28:	fe00      	tshftrs	r0, r0, #24
+  2a:	4919      	tloadrb	r1, [r3, #4]
+  2c:	495a      	tloadrb	r2, [r3, #5]
+  2e:	f212      	tshftls	r2, r2, #8
+  30:	030a      	tors	r2, r1
+  32:	4999      	tloadrb	r1, [r3, #6]
+  34:	f409      	tshftls	r1, r1, #16
+  36:	030a      	tors	r2, r1
+  38:	49db      	tloadrb	r3, [r3, #7]
+  3a:	f61b      	tshftls	r3, r3, #24
+  3c:	0313      	tors	r3, r2
+  3e:	c1ee      	tjne	1e <tl_zbNeighborTableNumGet+0x1e>
+  40:	a3b1      	tmovs	r3, #177	; 0xb1
+  42:	14f0      	tstorerb	r0, [r6, r3]
+  44:	6d70      	tpop	{r4, r5, r6, pc}
+  46:	46c0      	tstorerb	r0, [r0, #27]
+  48:	00000000 	.word	0x00000000
+			48: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_zbNeighborTableChildEDNumGet:
+
+00000000 <tl_zbNeighborTableChildEDNumGet>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	0919      	tloadr	r1, [pc, #100]	; (68 <tl_zbNeighborTableChildEDNumGet+0x68>)
+   4:	068c      	tmov	ip, r1
+   6:	a3ac      	tmovs	r3, #172	; 0xac
+   8:	18cb      	tloadr	r3, [r1, r3]
+   a:	a000      	tmovs	r0, #0
+   c:	ab00      	tcmp	r3, #0
+   e:	c026      	tjeq	5e <tl_zbNeighborTableChildEDNumGet+0x5e>
+  10:	a226      	tmovs	r2, #38	; 0x26
+  12:	1c9a      	tloadrb	r2, [r3, r2]
+  14:	a17f      	tmovs	r1, #127	; 0x7f
+  16:	ec14      	tadds	r4, r2, #0
+  18:	038c      	tbclrs	r4, r1
+  1a:	c020      	tjeq	5e <tl_zbNeighborTableChildEDNumGet+0x5e>
+  1c:	a40e      	tmovs	r4, #14
+  1e:	a770      	tmovs	r7, #112	; 0x70
+  20:	a626      	tmovs	r6, #38	; 0x26
+  22:	a57f      	tmovs	r5, #127	; 0x7f
+  24:	800e      	tj	44 <tl_zbNeighborTableChildEDNumGet+0x44>
+  26:	4919      	tloadrb	r1, [r3, #4]
+  28:	495a      	tloadrb	r2, [r3, #5]
+  2a:	f212      	tshftls	r2, r2, #8
+  2c:	030a      	tors	r2, r1
+  2e:	4999      	tloadrb	r1, [r3, #6]
+  30:	f409      	tshftls	r1, r1, #16
+  32:	030a      	tors	r2, r1
+  34:	49db      	tloadrb	r3, [r3, #7]
+  36:	f61b      	tshftls	r3, r3, #24
+  38:	0313      	tors	r3, r2
+  3a:	c010      	tjeq	5e <tl_zbNeighborTableChildEDNumGet+0x5e>
+  3c:	1d9a      	tloadrb	r2, [r3, r6]
+  3e:	ec11      	tadds	r1, r2, #0
+  40:	03a9      	tbclrs	r1, r5
+  42:	c00c      	tjeq	5e <tl_zbNeighborTableChildEDNumGet+0x5e>
+  44:	ec21      	tadds	r1, r4, #0
+  46:	0011      	tands	r1, r2
+  48:	a904      	tcmp	r1, #4
+  4a:	c1ec      	tjne	26 <tl_zbNeighborTableChildEDNumGet+0x26>
+  4c:	003a      	tands	r2, r7
+  4e:	aa50      	tcmp	r2, #80	; 0x50
+  50:	c001      	tjeq	56 <tl_zbNeighborTableChildEDNumGet+0x56>
+  52:	aa10      	tcmp	r2, #16
+  54:	c1e7      	tjne	26 <tl_zbNeighborTableChildEDNumGet+0x26>
+  56:	b001      	tadds	r0, #1
+  58:	f600      	tshftls	r0, r0, #24
+  5a:	fe00      	tshftrs	r0, r0, #24
+  5c:	87e3      	tj	26 <tl_zbNeighborTableChildEDNumGet+0x26>
+  5e:	a3b2      	tmovs	r3, #178	; 0xb2
+  60:	0662      	tmov	r2, ip
+  62:	14d0      	tstorerb	r0, [r2, r3]
+  64:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  66:	46c0      	tstorerb	r0, [r0, #27]
+  68:	00000000 	.word	0x00000000
+			68: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_zbNeighborTableRouterValidNumGet:
+
+00000000 <tl_zbNeighborTableRouterValidNumGet>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	a3ac      	tmovs	r3, #172	; 0xac
+   4:	0a14      	tloadr	r2, [pc, #80]	; (58 <tl_zbNeighborTableRouterValidNumGet+0x58>)
+   6:	18d3      	tloadr	r3, [r2, r3]
+   8:	a000      	tmovs	r0, #0
+   a:	ab00      	tcmp	r3, #0
+   c:	c023      	tjeq	56 <tl_zbNeighborTableRouterValidNumGet+0x56>
+   e:	a226      	tmovs	r2, #38	; 0x26
+  10:	1c9a      	tloadrb	r2, [r3, r2]
+  12:	a17f      	tmovs	r1, #127	; 0x7f
+  14:	ec14      	tadds	r4, r2, #0
+  16:	038c      	tbclrs	r4, r1
+  18:	c01d      	tjeq	56 <tl_zbNeighborTableRouterValidNumGet+0x56>
+  1a:	a10e      	tmovs	r1, #14
+  1c:	a72a      	tmovs	r7, #42	; 0x2a
+  1e:	a626      	tmovs	r6, #38	; 0x26
+  20:	a57f      	tmovs	r5, #127	; 0x7f
+  22:	8003      	tj	2c <tl_zbNeighborTableRouterValidNumGet+0x2c>
+  24:	1d9a      	tloadrb	r2, [r3, r6]
+  26:	ec14      	tadds	r4, r2, #0
+  28:	03ac      	tbclrs	r4, r5
+  2a:	c014      	tjeq	56 <tl_zbNeighborTableRouterValidNumGet+0x56>
+  2c:	000a      	tands	r2, r1
+  2e:	c001      	tjeq	34 <tl_zbNeighborTableRouterValidNumGet+0x34>
+  30:	aa02      	tcmp	r2, #2
+  32:	c105      	tjne	40 <tl_zbNeighborTableRouterValidNumGet+0x40>
+  34:	1dda      	tloadrb	r2, [r3, r7]
+  36:	aa00      	tcmp	r2, #0
+  38:	c002      	tjeq	40 <tl_zbNeighborTableRouterValidNumGet+0x40>
+  3a:	b001      	tadds	r0, #1
+  3c:	f600      	tshftls	r0, r0, #24
+  3e:	fe00      	tshftrs	r0, r0, #24
+  40:	491c      	tloadrb	r4, [r3, #4]
+  42:	495a      	tloadrb	r2, [r3, #5]
+  44:	f212      	tshftls	r2, r2, #8
+  46:	0322      	tors	r2, r4
+  48:	499c      	tloadrb	r4, [r3, #6]
+  4a:	f424      	tshftls	r4, r4, #16
+  4c:	0322      	tors	r2, r4
+  4e:	49db      	tloadrb	r3, [r3, #7]
+  50:	f61b      	tshftls	r3, r3, #24
+  52:	0313      	tors	r3, r2
+  54:	c1e6      	tjne	24 <tl_zbNeighborTableRouterValidNumGet+0x24>
+  56:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  58:	00000000 	.word	0x00000000
+			58: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_zbNeighborTableSearchForParent:
+
+00000000 <tl_zbNeighborTableSearchForParent>:
+   0:	6530      	tpush	{r4, r5, lr}
+   2:	a3ac      	tmovs	r3, #172	; 0xac
+   4:	0a12      	tloadr	r2, [pc, #72]	; (50 <tl_zbNeighborTableSearchForParent+0x50>)
+   6:	18d0      	tloadr	r0, [r2, r3]
+   8:	a800      	tcmp	r0, #0
+   a:	c01d      	tjeq	48 <tl_zbNeighborTableSearchForParent+0x48>
+   c:	a326      	tmovs	r3, #38	; 0x26
+   e:	1cc3      	tloadrb	r3, [r0, r3]
+  10:	a27f      	tmovs	r2, #127	; 0x7f
+  12:	ec19      	tadds	r1, r3, #0
+  14:	0391      	tbclrs	r1, r2
+  16:	c018      	tjeq	4a <tl_zbNeighborTableSearchForParent+0x4a>
+  18:	a270      	tmovs	r2, #112	; 0x70
+  1a:	021a      	tnand	r2, r3
+  1c:	c014      	tjeq	48 <tl_zbNeighborTableSearchForParent+0x48>
+  1e:	a426      	tmovs	r4, #38	; 0x26
+  20:	a17f      	tmovs	r1, #127	; 0x7f
+  22:	a570      	tmovs	r5, #112	; 0x70
+  24:	8005      	tj	32 <tl_zbNeighborTableSearchForParent+0x32>
+  26:	1d03      	tloadrb	r3, [r0, r4]
+  28:	ec1a      	tadds	r2, r3, #0
+  2a:	038a      	tbclrs	r2, r1
+  2c:	c00d      	tjeq	4a <tl_zbNeighborTableSearchForParent+0x4a>
+  2e:	021d      	tnand	r5, r3
+  30:	c00a      	tjeq	48 <tl_zbNeighborTableSearchForParent+0x48>
+  32:	4902      	tloadrb	r2, [r0, #4]
+  34:	4943      	tloadrb	r3, [r0, #5]
+  36:	f21b      	tshftls	r3, r3, #8
+  38:	0313      	tors	r3, r2
+  3a:	4982      	tloadrb	r2, [r0, #6]
+  3c:	f412      	tshftls	r2, r2, #16
+  3e:	0313      	tors	r3, r2
+  40:	49c0      	tloadrb	r0, [r0, #7]
+  42:	f600      	tshftls	r0, r0, #24
+  44:	0318      	tors	r0, r3
+  46:	c1ee      	tjne	26 <tl_zbNeighborTableSearchForParent+0x26>
+  48:	6d30      	tpop	{r4, r5, pc}
+  4a:	a000      	tmovs	r0, #0
+  4c:	87fc      	tj	48 <tl_zbNeighborTableSearchForParent+0x48>
+  4e:	46c0      	tstorerb	r0, [r0, #27]
+  50:	00000000 	.word	0x00000000
+			50: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_zbNeighborTabSearchForChildEndDev:
+
+00000000 <tl_zbNeighborTabSearchForChildEndDev>:
+   0:	6570      	tpush	{r4, r5, r6, lr}
+   2:	a800      	tcmp	r0, #0
+   4:	c031      	tjeq	6a <tl_zbNeighborTabSearchForChildEndDev+0x6a>
+   6:	4902      	tloadrb	r2, [r0, #4]
+   8:	4943      	tloadrb	r3, [r0, #5]
+   a:	f21b      	tshftls	r3, r3, #8
+   c:	0313      	tors	r3, r2
+   e:	4982      	tloadrb	r2, [r0, #6]
+  10:	f412      	tshftls	r2, r2, #16
+  12:	0313      	tors	r3, r2
+  14:	49c0      	tloadrb	r0, [r0, #7]
+  16:	f600      	tshftls	r0, r0, #24
+  18:	0318      	tors	r0, r3
+  1a:	a800      	tcmp	r0, #0
+  1c:	c022      	tjeq	64 <tl_zbNeighborTabSearchForChildEndDev+0x64>
+  1e:	a326      	tmovs	r3, #38	; 0x26
+  20:	1cc3      	tloadrb	r3, [r0, r3]
+  22:	a27f      	tmovs	r2, #127	; 0x7f
+  24:	ec19      	tadds	r1, r3, #0
+  26:	0391      	tbclrs	r1, r2
+  28:	c01d      	tjeq	66 <tl_zbNeighborTabSearchForChildEndDev+0x66>
+  2a:	a10e      	tmovs	r1, #14
+  2c:	a670      	tmovs	r6, #112	; 0x70
+  2e:	a526      	tmovs	r5, #38	; 0x26
+  30:	a47f      	tmovs	r4, #127	; 0x7f
+  32:	8003      	tj	3c <tl_zbNeighborTabSearchForChildEndDev+0x3c>
+  34:	1d43      	tloadrb	r3, [r0, r5]
+  36:	ec1a      	tadds	r2, r3, #0
+  38:	03a2      	tbclrs	r2, r4
+  3a:	c014      	tjeq	66 <tl_zbNeighborTabSearchForChildEndDev+0x66>
+  3c:	ec0a      	tadds	r2, r1, #0
+  3e:	001a      	tands	r2, r3
+  40:	aa04      	tcmp	r2, #4
+  42:	c104      	tjne	4e <tl_zbNeighborTabSearchForChildEndDev+0x4e>
+  44:	0033      	tands	r3, r6
+  46:	ab50      	tcmp	r3, #80	; 0x50
+  48:	c00c      	tjeq	64 <tl_zbNeighborTabSearchForChildEndDev+0x64>
+  4a:	ab10      	tcmp	r3, #16
+  4c:	c00a      	tjeq	64 <tl_zbNeighborTabSearchForChildEndDev+0x64>
+  4e:	4902      	tloadrb	r2, [r0, #4]
+  50:	4943      	tloadrb	r3, [r0, #5]
+  52:	f21b      	tshftls	r3, r3, #8
+  54:	0313      	tors	r3, r2
+  56:	4982      	tloadrb	r2, [r0, #6]
+  58:	f412      	tshftls	r2, r2, #16
+  5a:	0313      	tors	r3, r2
+  5c:	49c0      	tloadrb	r0, [r0, #7]
+  5e:	f600      	tshftls	r0, r0, #24
+  60:	0318      	tors	r0, r3
+  62:	c1e7      	tjne	34 <tl_zbNeighborTabSearchForChildEndDev+0x34>
+  64:	6d70      	tpop	{r4, r5, r6, pc}
+  66:	a000      	tmovs	r0, #0
+  68:	87fc      	tj	64 <tl_zbNeighborTabSearchForChildEndDev+0x64>
+  6a:	a3ac      	tmovs	r3, #172	; 0xac
+  6c:	0a01      	tloadr	r2, [pc, #4]	; (74 <tl_zbNeighborTabSearchForChildEndDev+0x74>)
+  6e:	18d0      	tloadr	r0, [r2, r3]
+  70:	87d3      	tj	1a <tl_zbNeighborTabSearchForChildEndDev+0x1a>
+  72:	46c0      	tstorerb	r0, [r0, #27]
+  74:	00000000 	.word	0x00000000
+			74: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_zbNeighborTabSearchForRouter:
+
+00000000 <tl_zbNeighborTabSearchForRouter>:
+   0:	6530      	tpush	{r4, r5, lr}
+   2:	a800      	tcmp	r0, #0
+   4:	c02e      	tjeq	64 <tl_zbNeighborTabSearchForRouter+0x64>
+   6:	4902      	tloadrb	r2, [r0, #4]
+   8:	4943      	tloadrb	r3, [r0, #5]
+   a:	f21b      	tshftls	r3, r3, #8
+   c:	0313      	tors	r3, r2
+   e:	4982      	tloadrb	r2, [r0, #6]
+  10:	f412      	tshftls	r2, r2, #16
+  12:	0313      	tors	r3, r2
+  14:	49c0      	tloadrb	r0, [r0, #7]
+  16:	f600      	tshftls	r0, r0, #24
+  18:	0318      	tors	r0, r3
+  1a:	a800      	tcmp	r0, #0
+  1c:	c01f      	tjeq	5e <tl_zbNeighborTabSearchForRouter+0x5e>
+  1e:	a326      	tmovs	r3, #38	; 0x26
+  20:	1cc3      	tloadrb	r3, [r0, r3]
+  22:	a27f      	tmovs	r2, #127	; 0x7f
+  24:	ec19      	tadds	r1, r3, #0
+  26:	0391      	tbclrs	r1, r2
+  28:	c01a      	tjeq	60 <tl_zbNeighborTabSearchForRouter+0x60>
+  2a:	a20e      	tmovs	r2, #14
+  2c:	0013      	tands	r3, r2
+  2e:	ab02      	tcmp	r3, #2
+  30:	c015      	tjeq	5e <tl_zbNeighborTabSearchForRouter+0x5e>
+  32:	a426      	tmovs	r4, #38	; 0x26
+  34:	a17f      	tmovs	r1, #127	; 0x7f
+  36:	a50e      	tmovs	r5, #14
+  38:	8006      	tj	48 <tl_zbNeighborTabSearchForRouter+0x48>
+  3a:	1d03      	tloadrb	r3, [r0, r4]
+  3c:	ec1a      	tadds	r2, r3, #0
+  3e:	038a      	tbclrs	r2, r1
+  40:	c00e      	tjeq	60 <tl_zbNeighborTabSearchForRouter+0x60>
+  42:	002b      	tands	r3, r5
+  44:	ab02      	tcmp	r3, #2
+  46:	c00a      	tjeq	5e <tl_zbNeighborTabSearchForRouter+0x5e>
+  48:	4902      	tloadrb	r2, [r0, #4]
+  4a:	4943      	tloadrb	r3, [r0, #5]
+  4c:	f21b      	tshftls	r3, r3, #8
+  4e:	0313      	tors	r3, r2
+  50:	4982      	tloadrb	r2, [r0, #6]
+  52:	f412      	tshftls	r2, r2, #16
+  54:	0313      	tors	r3, r2
+  56:	49c0      	tloadrb	r0, [r0, #7]
+  58:	f600      	tshftls	r0, r0, #24
+  5a:	0318      	tors	r0, r3
+  5c:	c1ed      	tjne	3a <tl_zbNeighborTabSearchForRouter+0x3a>
+  5e:	6d30      	tpop	{r4, r5, pc}
+  60:	a000      	tmovs	r0, #0
+  62:	87fc      	tj	5e <tl_zbNeighborTabSearchForRouter+0x5e>
+  64:	a3ac      	tmovs	r3, #172	; 0xac
+  66:	0a01      	tloadr	r2, [pc, #4]	; (6c <tl_zbNeighborTabSearchForRouter+0x6c>)
+  68:	18d0      	tloadr	r0, [r2, r3]
+  6a:	87d6      	tj	1a <tl_zbNeighborTabSearchForRouter+0x1a>
+  6c:	00000000 	.word	0x00000000
+			6c: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_zbNeighborTableSearchFromAddrmapIdx:
+
+00000000 <tl_zbNeighborTableSearchFromAddrmapIdx>:
+   0:	6530      	tpush	{r4, r5, lr}
+   2:	f401      	tshftls	r1, r0, #16
+   4:	fc09      	tshftrs	r1, r1, #16
+   6:	a3ac      	tmovs	r3, #172	; 0xac
+   8:	0a14      	tloadr	r2, [pc, #80]	; (5c <tl_zbNeighborTableSearchFromAddrmapIdx+0x5c>)
+   a:	18d0      	tloadr	r0, [r2, r3]
+   c:	a800      	tcmp	r0, #0
+   e:	c021      	tjeq	54 <tl_zbNeighborTableSearchFromAddrmapIdx+0x54>
+  10:	a326      	tmovs	r3, #38	; 0x26
+  12:	1cc3      	tloadrb	r3, [r0, r3]
+  14:	a27f      	tmovs	r2, #127	; 0x7f
+  16:	0393      	tbclrs	r3, r2
+  18:	c01d      	tjeq	56 <tl_zbNeighborTableSearchFromAddrmapIdx+0x56>
+  1a:	4d82      	tloadrb	r2, [r0, #22]
+  1c:	4dc3      	tloadrb	r3, [r0, #23]
+  1e:	f21b      	tshftls	r3, r3, #8
+  20:	0313      	tors	r3, r2
+  22:	028b      	tcmp	r3, r1
+  24:	c016      	tjeq	54 <tl_zbNeighborTableSearchFromAddrmapIdx+0x54>
+  26:	a526      	tmovs	r5, #38	; 0x26
+  28:	a47f      	tmovs	r4, #127	; 0x7f
+  2a:	8008      	tj	3e <tl_zbNeighborTableSearchFromAddrmapIdx+0x3e>
+  2c:	1d43      	tloadrb	r3, [r0, r5]
+  2e:	03a3      	tbclrs	r3, r4
+  30:	c011      	tjeq	56 <tl_zbNeighborTableSearchFromAddrmapIdx+0x56>
+  32:	4d82      	tloadrb	r2, [r0, #22]
+  34:	4dc3      	tloadrb	r3, [r0, #23]
+  36:	f21b      	tshftls	r3, r3, #8
+  38:	0313      	tors	r3, r2
+  3a:	028b      	tcmp	r3, r1
+  3c:	c00a      	tjeq	54 <tl_zbNeighborTableSearchFromAddrmapIdx+0x54>
+  3e:	4902      	tloadrb	r2, [r0, #4]
+  40:	4943      	tloadrb	r3, [r0, #5]
+  42:	f21b      	tshftls	r3, r3, #8
+  44:	0313      	tors	r3, r2
+  46:	4982      	tloadrb	r2, [r0, #6]
+  48:	f412      	tshftls	r2, r2, #16
+  4a:	0313      	tors	r3, r2
+  4c:	49c0      	tloadrb	r0, [r0, #7]
+  4e:	f600      	tshftls	r0, r0, #24
+  50:	0318      	tors	r0, r3
+  52:	c1eb      	tjne	2c <tl_zbNeighborTableSearchFromAddrmapIdx+0x2c>
+  54:	6d30      	tpop	{r4, r5, pc}
+  56:	a000      	tmovs	r0, #0
+  58:	87fc      	tj	54 <tl_zbNeighborTableSearchFromAddrmapIdx+0x54>
+  5a:	46c0      	tstorerb	r0, [r0, #27]
+  5c:	00000000 	.word	0x00000000
+			5c: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_zbNeighborEntryGetFromIdx:
+
+00000000 <tl_zbNeighborEntryGetFromIdx>:
+   0:	6570      	tpush	{r4, r5, r6, lr}
+   2:	f604      	tshftls	r4, r0, #24
+   4:	fe24      	tshftrs	r4, r4, #24
+   6:	a3ac      	tmovs	r3, #172	; 0xac
+   8:	0a11      	tloadr	r2, [pc, #68]	; (50 <tl_zbNeighborEntryGetFromIdx+0x50>)
+   a:	18d0      	tloadr	r0, [r2, r3]
+   c:	a800      	tcmp	r0, #0
+   e:	c01b      	tjeq	48 <tl_zbNeighborEntryGetFromIdx+0x48>
+  10:	a326      	tmovs	r3, #38	; 0x26
+  12:	1cc3      	tloadrb	r3, [r0, r3]
+  14:	a27f      	tmovs	r2, #127	; 0x7f
+  16:	0393      	tbclrs	r3, r2
+  18:	c017      	tjeq	4a <tl_zbNeighborEntryGetFromIdx+0x4a>
+  1a:	ac00      	tcmp	r4, #0
+  1c:	c014      	tjeq	48 <tl_zbNeighborEntryGetFromIdx+0x48>
+  1e:	a200      	tmovs	r2, #0
+  20:	a626      	tmovs	r6, #38	; 0x26
+  22:	a57f      	tmovs	r5, #127	; 0x7f
+  24:	8005      	tj	32 <tl_zbNeighborEntryGetFromIdx+0x32>
+  26:	1d83      	tloadrb	r3, [r0, r6]
+  28:	03ab      	tbclrs	r3, r5
+  2a:	c00e      	tjeq	4a <tl_zbNeighborEntryGetFromIdx+0x4a>
+  2c:	b201      	tadds	r2, #1
+  2e:	02a2      	tcmp	r2, r4
+  30:	c00a      	tjeq	48 <tl_zbNeighborEntryGetFromIdx+0x48>
+  32:	4901      	tloadrb	r1, [r0, #4]
+  34:	4943      	tloadrb	r3, [r0, #5]
+  36:	f21b      	tshftls	r3, r3, #8
+  38:	030b      	tors	r3, r1
+  3a:	4981      	tloadrb	r1, [r0, #6]
+  3c:	f409      	tshftls	r1, r1, #16
+  3e:	030b      	tors	r3, r1
+  40:	49c0      	tloadrb	r0, [r0, #7]
+  42:	f600      	tshftls	r0, r0, #24
+  44:	0318      	tors	r0, r3
+  46:	c1ee      	tjne	26 <tl_zbNeighborEntryGetFromIdx+0x26>
+  48:	6d70      	tpop	{r4, r5, r6, pc}
+  4a:	a000      	tmovs	r0, #0
+  4c:	87fc      	tj	48 <tl_zbNeighborEntryGetFromIdx+0x48>
+  4e:	46c0      	tstorerb	r0, [r0, #27]
+  50:	00000000 	.word	0x00000000
+			50: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_zbNeighborParentShortAddrGet:
+
+00000000 <tl_zbNeighborParentShortAddrGet>:
+   0:	6500      	tpush	{lr}
+   2:	97ff 9ffe 	tjl	0 <tl_zbNeighborParentShortAddrGet>
+			2: R_TC32_CALL	tl_zbNeighborTableSearchForParent
+   6:	a800      	tcmp	r0, #0
+   8:	c006      	tjeq	18 <tl_zbNeighborParentShortAddrGet+0x18>
+   a:	4d83      	tloadrb	r3, [r0, #22]
+   c:	4dc0      	tloadrb	r0, [r0, #23]
+   e:	f200      	tshftls	r0, r0, #8
+  10:	0318      	tors	r0, r3
+  12:	97ff 9ffe 	tjl	0 <tl_zbshortAddrByIdx>
+			12: R_TC32_CALL	tl_zbshortAddrByIdx
+  16:	6d00      	tpop	{pc}
+  18:	0800      	tloadr	r0, [pc, #0]	; (1c <tl_zbshortAddrByIdx+0x1c>)
+  1a:	87fc      	tj	16 <tl_zbshortAddrByIdx+0x16>
+  1c:	0000fffe 	.word	0x0000fffe
+
+Disassembly of section .text.tl_zbNeighborTableSearchFromExtAddr:
+
+00000000 <tl_zbNeighborTableSearchFromExtAddr>:
+   0:	6530      	tpush	{r4, r5, lr}
+   2:	ec14      	tadds	r4, r2, #0
+   4:	97ff 9ffe 	tjl	0 <tl_zbShortAddrByExtAddr>
+			4: R_TC32_CALL	tl_zbShortAddrByExtAddr
+   8:	ec03      	tadds	r3, r0, #0
+   a:	a000      	tmovs	r0, #0
+   c:	ab00      	tcmp	r3, #0
+   e:	c127      	tjne	60 <tl_zbNeighborTableSearchFromExtAddr+0x60>
+  10:	2821      	tloadrh	r1, [r4, #0]
+  12:	a3ac      	tmovs	r3, #172	; 0xac
+  14:	0a14      	tloadr	r2, [pc, #80]	; (68 <tl_zbNeighborTableSearchFromExtAddr+0x68>)
+  16:	18d0      	tloadr	r0, [r2, r3]
+  18:	a800      	tcmp	r0, #0
+  1a:	c021      	tjeq	60 <tl_zbNeighborTableSearchFromExtAddr+0x60>
+  1c:	a326      	tmovs	r3, #38	; 0x26
+  1e:	1cc3      	tloadrb	r3, [r0, r3]
+  20:	a27f      	tmovs	r2, #127	; 0x7f
+  22:	0393      	tbclrs	r3, r2
+  24:	c01d      	tjeq	62 <tl_zbNeighborTableSearchFromExtAddr+0x62>
+  26:	4d82      	tloadrb	r2, [r0, #22]
+  28:	4dc3      	tloadrb	r3, [r0, #23]
+  2a:	f21b      	tshftls	r3, r3, #8
+  2c:	0313      	tors	r3, r2
+  2e:	0299      	tcmp	r1, r3
+  30:	c016      	tjeq	60 <tl_zbNeighborTableSearchFromExtAddr+0x60>
+  32:	a526      	tmovs	r5, #38	; 0x26
+  34:	a47f      	tmovs	r4, #127	; 0x7f
+  36:	8008      	tj	4a <tl_zbNeighborTableSearchFromExtAddr+0x4a>
+  38:	1d43      	tloadrb	r3, [r0, r5]
+  3a:	03a3      	tbclrs	r3, r4
+  3c:	c011      	tjeq	62 <tl_zbNeighborTableSearchFromExtAddr+0x62>
+  3e:	4d82      	tloadrb	r2, [r0, #22]
+  40:	4dc3      	tloadrb	r3, [r0, #23]
+  42:	f21b      	tshftls	r3, r3, #8
+  44:	0313      	tors	r3, r2
+  46:	0299      	tcmp	r1, r3
+  48:	c00a      	tjeq	60 <tl_zbNeighborTableSearchFromExtAddr+0x60>
+  4a:	4902      	tloadrb	r2, [r0, #4]
+  4c:	4943      	tloadrb	r3, [r0, #5]
+  4e:	f21b      	tshftls	r3, r3, #8
+  50:	0313      	tors	r3, r2
+  52:	4982      	tloadrb	r2, [r0, #6]
+  54:	f412      	tshftls	r2, r2, #16
+  56:	0313      	tors	r3, r2
+  58:	49c0      	tloadrb	r0, [r0, #7]
+  5a:	f600      	tshftls	r0, r0, #24
+  5c:	0318      	tors	r0, r3
+  5e:	c1eb      	tjne	38 <tl_zbNeighborTableSearchFromExtAddr+0x38>
+  60:	6d30      	tpop	{r4, r5, pc}
+  62:	a000      	tmovs	r0, #0
+  64:	87fc      	tj	60 <tl_zbNeighborTableSearchFromExtAddr+0x60>
+  66:	46c0      	tstorerb	r0, [r0, #27]
+  68:	00000000 	.word	0x00000000
+			68: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_zbNeighborTableSearchFromShortAddr:
+
+00000000 <tl_zbNeighborTableSearchFromShortAddr>:
+   0:	6530      	tpush	{r4, r5, lr}
+   2:	ec14      	tadds	r4, r2, #0
+   4:	f400      	tshftls	r0, r0, #16
+   6:	fc00      	tshftrs	r0, r0, #16
+   8:	97ff 9ffe 	tjl	0 <tl_zbExtAddrByShortAddr>
+			8: R_TC32_CALL	tl_zbExtAddrByShortAddr
+   c:	ec03      	tadds	r3, r0, #0
+   e:	a000      	tmovs	r0, #0
+  10:	ab00      	tcmp	r3, #0
+  12:	c127      	tjne	64 <tl_zbNeighborTableSearchFromShortAddr+0x64>
+  14:	2821      	tloadrh	r1, [r4, #0]
+  16:	a3ac      	tmovs	r3, #172	; 0xac
+  18:	0a14      	tloadr	r2, [pc, #80]	; (6c <tl_zbNeighborTableSearchFromShortAddr+0x6c>)
+  1a:	18d0      	tloadr	r0, [r2, r3]
+  1c:	a800      	tcmp	r0, #0
+  1e:	c021      	tjeq	64 <tl_zbNeighborTableSearchFromShortAddr+0x64>
+  20:	a326      	tmovs	r3, #38	; 0x26
+  22:	1cc3      	tloadrb	r3, [r0, r3]
+  24:	a27f      	tmovs	r2, #127	; 0x7f
+  26:	0393      	tbclrs	r3, r2
+  28:	c01d      	tjeq	66 <tl_zbNeighborTableSearchFromShortAddr+0x66>
+  2a:	4d82      	tloadrb	r2, [r0, #22]
+  2c:	4dc3      	tloadrb	r3, [r0, #23]
+  2e:	f21b      	tshftls	r3, r3, #8
+  30:	0313      	tors	r3, r2
+  32:	0299      	tcmp	r1, r3
+  34:	c016      	tjeq	64 <tl_zbNeighborTableSearchFromShortAddr+0x64>
+  36:	a526      	tmovs	r5, #38	; 0x26
+  38:	a47f      	tmovs	r4, #127	; 0x7f
+  3a:	8008      	tj	4e <tl_zbNeighborTableSearchFromShortAddr+0x4e>
+  3c:	1d43      	tloadrb	r3, [r0, r5]
+  3e:	03a3      	tbclrs	r3, r4
+  40:	c011      	tjeq	66 <tl_zbNeighborTableSearchFromShortAddr+0x66>
+  42:	4d82      	tloadrb	r2, [r0, #22]
+  44:	4dc3      	tloadrb	r3, [r0, #23]
+  46:	f21b      	tshftls	r3, r3, #8
+  48:	0313      	tors	r3, r2
+  4a:	0299      	tcmp	r1, r3
+  4c:	c00a      	tjeq	64 <tl_zbNeighborTableSearchFromShortAddr+0x64>
+  4e:	4902      	tloadrb	r2, [r0, #4]
+  50:	4943      	tloadrb	r3, [r0, #5]
+  52:	f21b      	tshftls	r3, r3, #8
+  54:	0313      	tors	r3, r2
+  56:	4982      	tloadrb	r2, [r0, #6]
+  58:	f412      	tshftls	r2, r2, #16
+  5a:	0313      	tors	r3, r2
+  5c:	49c0      	tloadrb	r0, [r0, #7]
+  5e:	f600      	tshftls	r0, r0, #24
+  60:	0318      	tors	r0, r3
+  62:	c1eb      	tjne	3c <tl_zbNeighborTableSearchFromShortAddr+0x3c>
+  64:	6d30      	tpop	{r4, r5, pc}
+  66:	a000      	tmovs	r0, #0
+  68:	87fc      	tj	64 <tl_zbNeighborTableSearchFromShortAddr+0x64>
+  6a:	46c0      	tstorerb	r0, [r0, #27]
+  6c:	00000000 	.word	0x00000000
+			6c: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.nwk_neTblGetByShortAddr:
+
+00000000 <nwk_neTblGetByShortAddr>:
+   0:	6530      	tpush	{r4, r5, lr}
+   2:	6081      	tsub	sp, #4
+   4:	f401      	tshftls	r1, r0, #16
+   6:	fc09      	tshftrs	r1, r1, #16
+   8:	066c      	tmov	r4, sp
+   a:	b402      	tadds	r4, #2
+   c:	a300      	tmovs	r3, #0
+   e:	2023      	tstorerh	r3, [r4, #0]
+  10:	ec20      	tadds	r0, r4, #0
+  12:	97ff 9ffe 	tjl	0 <tl_idxByShortAddr>
+			12: R_TC32_CALL	tl_idxByShortAddr
+  16:	ec03      	tadds	r3, r0, #0
+  18:	a000      	tmovs	r0, #0
+  1a:	ab00      	tcmp	r3, #0
+  1c:	c127      	tjne	6e <nwk_neTblGetByShortAddr+0x6e>
+  1e:	2821      	tloadrh	r1, [r4, #0]
+  20:	a3ac      	tmovs	r3, #172	; 0xac
+  22:	0a15      	tloadr	r2, [pc, #84]	; (78 <nwk_neTblGetByShortAddr+0x78>)
+  24:	18d0      	tloadr	r0, [r2, r3]
+  26:	a800      	tcmp	r0, #0
+  28:	c021      	tjeq	6e <nwk_neTblGetByShortAddr+0x6e>
+  2a:	a326      	tmovs	r3, #38	; 0x26
+  2c:	1cc3      	tloadrb	r3, [r0, r3]
+  2e:	a27f      	tmovs	r2, #127	; 0x7f
+  30:	0393      	tbclrs	r3, r2
+  32:	c01e      	tjeq	72 <nwk_neTblGetByShortAddr+0x72>
+  34:	4d82      	tloadrb	r2, [r0, #22]
+  36:	4dc3      	tloadrb	r3, [r0, #23]
+  38:	f21b      	tshftls	r3, r3, #8
+  3a:	0313      	tors	r3, r2
+  3c:	0299      	tcmp	r1, r3
+  3e:	c016      	tjeq	6e <nwk_neTblGetByShortAddr+0x6e>
+  40:	a526      	tmovs	r5, #38	; 0x26
+  42:	a47f      	tmovs	r4, #127	; 0x7f
+  44:	8008      	tj	58 <nwk_neTblGetByShortAddr+0x58>
+  46:	1d43      	tloadrb	r3, [r0, r5]
+  48:	03a3      	tbclrs	r3, r4
+  4a:	c012      	tjeq	72 <nwk_neTblGetByShortAddr+0x72>
+  4c:	4d82      	tloadrb	r2, [r0, #22]
+  4e:	4dc3      	tloadrb	r3, [r0, #23]
+  50:	f21b      	tshftls	r3, r3, #8
+  52:	0313      	tors	r3, r2
+  54:	0299      	tcmp	r1, r3
+  56:	c00a      	tjeq	6e <nwk_neTblGetByShortAddr+0x6e>
+  58:	4902      	tloadrb	r2, [r0, #4]
+  5a:	4943      	tloadrb	r3, [r0, #5]
+  5c:	f21b      	tshftls	r3, r3, #8
+  5e:	0313      	tors	r3, r2
+  60:	4982      	tloadrb	r2, [r0, #6]
+  62:	f412      	tshftls	r2, r2, #16
+  64:	0313      	tors	r3, r2
+  66:	49c0      	tloadrb	r0, [r0, #7]
+  68:	f600      	tshftls	r0, r0, #24
+  6a:	0318      	tors	r0, r3
+  6c:	c1eb      	tjne	46 <nwk_neTblGetByShortAddr+0x46>
+  6e:	6001      	tadd	sp, #4
+  70:	6d30      	tpop	{r4, r5, pc}
+  72:	a000      	tmovs	r0, #0
+  74:	87fb      	tj	6e <nwk_neTblGetByShortAddr+0x6e>
+  76:	46c0      	tstorerb	r0, [r0, #27]
+  78:	00000000 	.word	0x00000000
+			78: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.nwk_neTblGetByExtAddr:
+
+00000000 <nwk_neTblGetByExtAddr>:
+   0:	6530      	tpush	{r4, r5, lr}
+   2:	6081      	tsub	sp, #4
+   4:	ec01      	tadds	r1, r0, #0
+   6:	066c      	tmov	r4, sp
+   8:	b402      	tadds	r4, #2
+   a:	a300      	tmovs	r3, #0
+   c:	2023      	tstorerh	r3, [r4, #0]
+   e:	ec20      	tadds	r0, r4, #0
+  10:	97ff 9ffe 	tjl	0 <tl_idxByExtAddr>
+			10: R_TC32_CALL	tl_idxByExtAddr
+  14:	ec03      	tadds	r3, r0, #0
+  16:	a000      	tmovs	r0, #0
+  18:	ab00      	tcmp	r3, #0
+  1a:	c127      	tjne	6c <nwk_neTblGetByExtAddr+0x6c>
+  1c:	2821      	tloadrh	r1, [r4, #0]
+  1e:	a3ac      	tmovs	r3, #172	; 0xac
+  20:	0a14      	tloadr	r2, [pc, #80]	; (74 <nwk_neTblGetByExtAddr+0x74>)
+  22:	18d0      	tloadr	r0, [r2, r3]
+  24:	a800      	tcmp	r0, #0
+  26:	c021      	tjeq	6c <nwk_neTblGetByExtAddr+0x6c>
+  28:	a326      	tmovs	r3, #38	; 0x26
+  2a:	1cc3      	tloadrb	r3, [r0, r3]
+  2c:	a27f      	tmovs	r2, #127	; 0x7f
+  2e:	0393      	tbclrs	r3, r2
+  30:	c01e      	tjeq	70 <nwk_neTblGetByExtAddr+0x70>
+  32:	4d82      	tloadrb	r2, [r0, #22]
+  34:	4dc3      	tloadrb	r3, [r0, #23]
+  36:	f21b      	tshftls	r3, r3, #8
+  38:	0313      	tors	r3, r2
+  3a:	0299      	tcmp	r1, r3
+  3c:	c016      	tjeq	6c <nwk_neTblGetByExtAddr+0x6c>
+  3e:	a526      	tmovs	r5, #38	; 0x26
+  40:	a47f      	tmovs	r4, #127	; 0x7f
+  42:	8008      	tj	56 <nwk_neTblGetByExtAddr+0x56>
+  44:	1d43      	tloadrb	r3, [r0, r5]
+  46:	03a3      	tbclrs	r3, r4
+  48:	c012      	tjeq	70 <nwk_neTblGetByExtAddr+0x70>
+  4a:	4d82      	tloadrb	r2, [r0, #22]
+  4c:	4dc3      	tloadrb	r3, [r0, #23]
+  4e:	f21b      	tshftls	r3, r3, #8
+  50:	0313      	tors	r3, r2
+  52:	0299      	tcmp	r1, r3
+  54:	c00a      	tjeq	6c <nwk_neTblGetByExtAddr+0x6c>
+  56:	4902      	tloadrb	r2, [r0, #4]
+  58:	4943      	tloadrb	r3, [r0, #5]
+  5a:	f21b      	tshftls	r3, r3, #8
+  5c:	0313      	tors	r3, r2
+  5e:	4982      	tloadrb	r2, [r0, #6]
+  60:	f412      	tshftls	r2, r2, #16
+  62:	0313      	tors	r3, r2
+  64:	49c0      	tloadrb	r0, [r0, #7]
+  66:	f600      	tshftls	r0, r0, #24
+  68:	0318      	tors	r0, r3
+  6a:	c1eb      	tjne	44 <nwk_neTblGetByExtAddr+0x44>
+  6c:	6001      	tadd	sp, #4
+  6e:	6d30      	tpop	{r4, r5, pc}
+  70:	a000      	tmovs	r0, #0
+  72:	87fb      	tj	6c <nwk_neTblGetByExtAddr+0x6c>
+  74:	00000000 	.word	0x00000000
+			74: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.nwkValidNeighborToFwd:
+
+00000000 <nwkValidNeighborToFwd>:
+   0:	6530      	tpush	{r4, r5, lr}
+   2:	f400      	tshftls	r0, r0, #16
+   4:	fc00      	tshftrs	r0, r0, #16
+   6:	97ff 9ffe 	tjl	0 <nwkValidNeighborToFwd>
+			6: R_TC32_CALL	nwk_neTblGetByShortAddr
+   a:	ee04      	tsubs	r4, r0, #0
+   c:	c005      	tjeq	1a <nwkValidNeighborToFwd+0x1a>
+   e:	a326      	tmovs	r3, #38	; 0x26
+  10:	1ce3      	tloadrb	r3, [r4, r3]
+  12:	a27e      	tmovs	r2, #126	; 0x7e
+  14:	0013      	tands	r3, r2
+  16:	ab14      	tcmp	r3, #20
+  18:	c101      	tjne	1e <nwkValidNeighborToFwd+0x1e>
+  1a:	ec20      	tadds	r0, r4, #0
+  1c:	6d30      	tpop	{r4, r5, pc}
+  1e:	a52b      	tmovs	r5, #43	; 0x2b
+  20:	1d63      	tloadrb	r3, [r4, r5]
+  22:	ab00      	tcmp	r3, #0
+  24:	c101      	tjne	2a <nwkValidNeighborToFwd+0x2a>
+  26:	a400      	tmovs	r4, #0
+  28:	87f7      	tj	1a <nwkValidNeighborToFwd+0x1a>
+  2a:	a32a      	tmovs	r3, #42	; 0x2a
+  2c:	1ce0      	tloadrb	r0, [r4, r3]
+  2e:	97ff 9ffe 	tjl	0 <rf_lqi2cost>
+			2e: R_TC32_CALL	rf_lqi2cost
+  32:	1d62      	tloadrb	r2, [r4, r5]
+  34:	ec03      	tadds	r3, r0, #0
+  36:	0290      	tcmp	r0, r2
+  38:	c200      	tjcs	3c <nwkValidNeighborToFwd+0x3c>
+  3a:	ec13      	tadds	r3, r2, #0
+  3c:	f61b      	tshftls	r3, r3, #24
+  3e:	fe1b      	tshftrs	r3, r3, #24
+  40:	0a02      	tloadr	r2, [pc, #8]	; (4c <nwkValidNeighborToFwd+0x4c>)
+  42:	4812      	tloadrb	r2, [r2, #0]
+  44:	0293      	tcmp	r3, r2
+  46:	019b      	tsubcs	r3, r3
+  48:	001c      	tands	r4, r3
+  4a:	87e6      	tj	1a <nwkValidNeighborToFwd+0x1a>
+  4c:	00000000 	.word	0x00000000
+			4c: R_TC32_ABS32	NWK_NEIGHBOR_SEND_OUTGOING_THRESHOLD
+
+Disassembly of section .text.tl_zbNeighborTableDelete:
+
+00000000 <tl_zbNeighborTableDelete>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	6082      	tsub	sp, #8
+   4:	ec04      	tadds	r4, r0, #0
+   6:	a326      	tmovs	r3, #38	; 0x26
+   8:	1cc3      	tloadrb	r3, [r0, r3]
+   a:	a270      	tmovs	r2, #112	; 0x70
+   c:	0013      	tands	r3, r2
+   e:	ab50      	tcmp	r3, #80	; 0x50
+  10:	c001      	tjeq	16 <tl_zbNeighborTableDelete+0x16>
+  12:	ab10      	tcmp	r3, #16
+  14:	c164      	tjne	e0 <tl_zbNeighborTableDelete+0xe0>
+  16:	0e3c      	tloadr	r6, [pc, #240]	; (108 <tl_zbNeighborTableDelete+0x108>)
+  18:	a13a      	tmovs	r1, #58	; 0x3a
+  1a:	1c70      	tloadrb	r0, [r6, r1]
+  1c:	a33b      	tmovs	r3, #59	; 0x3b
+  1e:	1cf2      	tloadrb	r2, [r6, r3]
+  20:	f212      	tshftls	r2, r2, #8
+  22:	0302      	tors	r2, r0
+  24:	b201      	tadds	r2, #1
+  26:	1472      	tstorerb	r2, [r6, r1]
+  28:	fa12      	tshftrs	r2, r2, #8
+  2a:	14f2      	tstorerb	r2, [r6, r3]
+  2c:	0d37      	tloadr	r5, [pc, #220]	; (10c <tl_zbNeighborTableDelete+0x10c>)
+  2e:	a3b1      	tmovs	r3, #177	; 0xb1
+  30:	1ceb      	tloadrb	r3, [r5, r3]
+  32:	ab00      	tcmp	r3, #0
+  34:	c05a      	tjeq	ec <tl_zbNeighborTableDelete+0xec>
+  36:	a134      	tmovs	r1, #52	; 0x34
+  38:	1c70      	tloadrb	r0, [r6, r1]
+  3a:	a335      	tmovs	r3, #53	; 0x35
+  3c:	1cf2      	tloadrb	r2, [r6, r3]
+  3e:	f212      	tshftls	r2, r2, #8
+  40:	0302      	tors	r2, r0
+  42:	b201      	tadds	r2, #1
+  44:	1472      	tstorerb	r2, [r6, r1]
+  46:	fa12      	tshftrs	r2, r2, #8
+  48:	14f2      	tstorerb	r2, [r6, r3]
+  4a:	4da3      	tloadrb	r3, [r4, #22]
+  4c:	4de0      	tloadrb	r0, [r4, #23]
+  4e:	f200      	tshftls	r0, r0, #8
+  50:	0318      	tors	r0, r3
+  52:	0669      	tmov	r1, sp
+  54:	97ff 9ffe 	tjl	0 <tl_zbExtAddrByIdx>
+			54: R_TC32_CALL	tl_zbExtAddrByIdx
+  58:	0668      	tmov	r0, sp
+  5a:	97ff 9ffe 	tjl	0 <aps_bindingTblExist>
+			5a: R_TC32_CALL	aps_bindingTblExist
+  5e:	a800      	tcmp	r0, #0
+  60:	c04a      	tjeq	f8 <tl_zbNeighborTableDelete+0xf8>
+  62:	a626      	tmovs	r6, #38	; 0x26
+  64:	1da3      	tloadrb	r3, [r4, r6]
+  66:	a270      	tmovs	r2, #112	; 0x70
+  68:	0393      	tbclrs	r3, r2
+  6a:	a230      	tmovs	r2, #48	; 0x30
+  6c:	0313      	tors	r3, r2
+  6e:	15a3      	tstorerb	r3, [r4, r6]
+  70:	1da3      	tloadrb	r3, [r4, r6]
+  72:	a77f      	tmovs	r7, #127	; 0x7f
+  74:	003b      	tands	r3, r7
+  76:	15a3      	tstorerb	r3, [r4, r6]
+  78:	a200      	tmovs	r2, #0
+  7a:	a329      	tmovs	r3, #41	; 0x29
+  7c:	14e2      	tstorerb	r2, [r4, r3]
+  7e:	a000      	tmovs	r0, #0
+  80:	ec21      	tadds	r1, r4, #0
+  82:	97ff 9ffe 	tjl	0 <tl_zbNeighborTableDelete>
+			82: R_TC32_CALL	tl_nebListDelete
+  86:	a2a8      	tmovs	r2, #168	; 0xa8
+  88:	1cab      	tloadrb	r3, [r5, r2]
+  8a:	4023      	tstorerb	r3, [r4, #0]
+  8c:	ec2b      	tadds	r3, r5, #0
+  8e:	b3a8      	tadds	r3, #168	; 0xa8
+  90:	4859      	tloadrb	r1, [r3, #1]
+  92:	4061      	tstorerb	r1, [r4, #1]
+  94:	4899      	tloadrb	r1, [r3, #2]
+  96:	40a1      	tstorerb	r1, [r4, #2]
+  98:	48db      	tloadrb	r3, [r3, #3]
+  9a:	40e3      	tstorerb	r3, [r4, #3]
+  9c:	10ac      	tstorer	r4, [r5, r2]
+  9e:	a3ac      	tmovs	r3, #172	; 0xac
+  a0:	18eb      	tloadr	r3, [r5, r3]
+  a2:	a100      	tmovs	r1, #0
+  a4:	ab00      	tcmp	r3, #0
+  a6:	c015      	tjeq	d4 <tl_zbNeighborTableDelete+0xd4>
+  a8:	1d9a      	tloadrb	r2, [r3, r6]
+  aa:	03ba      	tbclrs	r2, r7
+  ac:	c012      	tjeq	d4 <tl_zbNeighborTableDelete+0xd4>
+  ae:	a47f      	tmovs	r4, #127	; 0x7f
+  b0:	8002      	tj	b8 <tl_zbNeighborTableDelete+0xb8>
+  b2:	1d9a      	tloadrb	r2, [r3, r6]
+  b4:	03a2      	tbclrs	r2, r4
+  b6:	c00d      	tjeq	d4 <tl_zbNeighborTableDelete+0xd4>
+  b8:	b101      	tadds	r1, #1
+  ba:	f609      	tshftls	r1, r1, #24
+  bc:	fe09      	tshftrs	r1, r1, #24
+  be:	4918      	tloadrb	r0, [r3, #4]
+  c0:	495a      	tloadrb	r2, [r3, #5]
+  c2:	f212      	tshftls	r2, r2, #8
+  c4:	0302      	tors	r2, r0
+  c6:	4998      	tloadrb	r0, [r3, #6]
+  c8:	f400      	tshftls	r0, r0, #16
+  ca:	0302      	tors	r2, r0
+  cc:	49db      	tloadrb	r3, [r3, #7]
+  ce:	f61b      	tshftls	r3, r3, #24
+  d0:	0313      	tors	r3, r2
+  d2:	c1ee      	tjne	b2 <tl_zbNeighborTableDelete+0xb2>
+  d4:	a3b1      	tmovs	r3, #177	; 0xb1
+  d6:	14e9      	tstorerb	r1, [r5, r3]
+  d8:	97ff 9ffe 	tjl	0 <tl_zbNeighborTableDelete>
+			d8: R_TC32_CALL	tl_zbNeighborTableChildEDNumGet
+  dc:	6002      	tadd	sp, #8
+  de:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  e0:	0e09      	tloadr	r6, [pc, #36]	; (108 <tl_zbNeighborTableDelete+0x108>)
+  e2:	0d0a      	tloadr	r5, [pc, #40]	; (10c <tl_zbNeighborTableDelete+0x10c>)
+  e4:	a3b1      	tmovs	r3, #177	; 0xb1
+  e6:	1ceb      	tloadrb	r3, [r5, r3]
+  e8:	ab00      	tcmp	r3, #0
+  ea:	c1a4      	tjne	36 <tl_zbNeighborTableDelete+0x36>
+  ec:	a0a5      	tmovs	r0, #165	; 0xa5
+  ee:	f040      	tshftls	r0, r0, #1
+  f0:	a133      	tmovs	r1, #51	; 0x33
+  f2:	97ff 9ffe 	tjl	0 <sys_exceptionPost>
+			f2: R_TC32_CALL	sys_exceptionPost
+  f6:	879e      	tj	36 <tl_zbNeighborTableDelete+0x36>
+  f8:	4da3      	tloadrb	r3, [r4, #22]
+  fa:	4de0      	tloadrb	r0, [r4, #23]
+  fc:	f200      	tshftls	r0, r0, #8
+  fe:	0318      	tors	r0, r3
+ 100:	97ff 9ffe 	tjl	0 <tl_zbNwkAddrMapDelete>
+			100: R_TC32_CALL	tl_zbNwkAddrMapDelete
+ 104:	87ad      	tj	62 <tl_zbNeighborTableDelete+0x62>
+ 106:	46c0      	tstorerb	r0, [r0, #27]
+	...
+			108: R_TC32_ABS32	g_sysDiags
+			10c: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_nwkNeighborDeleteByAddrmapIdx:
+
+00000000 <tl_nwkNeighborDeleteByAddrmapIdx>:
+   0:	6530      	tpush	{r4, r5, lr}
+   2:	f401      	tshftls	r1, r0, #16
+   4:	fc09      	tshftrs	r1, r1, #16
+   6:	a3ac      	tmovs	r3, #172	; 0xac
+   8:	0a15      	tloadr	r2, [pc, #84]	; (60 <tl_nwkNeighborDeleteByAddrmapIdx+0x60>)
+   a:	18d0      	tloadr	r0, [r2, r3]
+   c:	a800      	tcmp	r0, #0
+   e:	c021      	tjeq	54 <tl_nwkNeighborDeleteByAddrmapIdx+0x54>
+  10:	a326      	tmovs	r3, #38	; 0x26
+  12:	1cc3      	tloadrb	r3, [r0, r3]
+  14:	a27f      	tmovs	r2, #127	; 0x7f
+  16:	0393      	tbclrs	r3, r2
+  18:	c01c      	tjeq	54 <tl_nwkNeighborDeleteByAddrmapIdx+0x54>
+  1a:	4d82      	tloadrb	r2, [r0, #22]
+  1c:	4dc3      	tloadrb	r3, [r0, #23]
+  1e:	f21b      	tshftls	r3, r3, #8
+  20:	0313      	tors	r3, r2
+  22:	0299      	tcmp	r1, r3
+  24:	c018      	tjeq	58 <tl_nwkNeighborDeleteByAddrmapIdx+0x58>
+  26:	a526      	tmovs	r5, #38	; 0x26
+  28:	a47f      	tmovs	r4, #127	; 0x7f
+  2a:	8008      	tj	3e <tl_nwkNeighborDeleteByAddrmapIdx+0x3e>
+  2c:	1d43      	tloadrb	r3, [r0, r5]
+  2e:	03a3      	tbclrs	r3, r4
+  30:	c010      	tjeq	54 <tl_nwkNeighborDeleteByAddrmapIdx+0x54>
+  32:	4d82      	tloadrb	r2, [r0, #22]
+  34:	4dc3      	tloadrb	r3, [r0, #23]
+  36:	f21b      	tshftls	r3, r3, #8
+  38:	0313      	tors	r3, r2
+  3a:	0299      	tcmp	r1, r3
+  3c:	c00c      	tjeq	58 <tl_nwkNeighborDeleteByAddrmapIdx+0x58>
+  3e:	4902      	tloadrb	r2, [r0, #4]
+  40:	4943      	tloadrb	r3, [r0, #5]
+  42:	f21b      	tshftls	r3, r3, #8
+  44:	0313      	tors	r3, r2
+  46:	4982      	tloadrb	r2, [r0, #6]
+  48:	f412      	tshftls	r2, r2, #16
+  4a:	0313      	tors	r3, r2
+  4c:	49c0      	tloadrb	r0, [r0, #7]
+  4e:	f600      	tshftls	r0, r0, #24
+  50:	0318      	tors	r0, r3
+  52:	c1eb      	tjne	2c <tl_nwkNeighborDeleteByAddrmapIdx+0x2c>
+  54:	a000      	tmovs	r0, #0
+  56:	6d30      	tpop	{r4, r5, pc}
+  58:	97ff 9ffe 	tjl	0 <tl_nwkNeighborDeleteByAddrmapIdx>
+			58: R_TC32_CALL	tl_zbNeighborTableDelete
+  5c:	87fa      	tj	54 <tl_nwkNeighborDeleteByAddrmapIdx+0x54>
+  5e:	46c0      	tstorerb	r0, [r0, #27]
+  60:	00000000 	.word	0x00000000
+			60: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_zbNeighborTableDeleteAuto:
+
+00000000 <tl_zbNeighborTableDeleteAuto>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	065f      	tmov	r7, fp
+   4:	0656      	tmov	r6, sl
+   6:	064d      	tmov	r5, r9
+   8:	0644      	tmov	r4, r8
+   a:	64f0      	tpush	{r4, r5, r6, r7}
+   c:	6082      	tsub	sp, #8
+   e:	f600      	tshftls	r0, r0, #24
+  10:	fe00      	tshftrs	r0, r0, #24
+  12:	3001      	tstorer	r0, [sp, #4]
+  14:	a3ac      	tmovs	r3, #172	; 0xac
+  16:	0a38      	tloadr	r2, [pc, #224]	; (f8 <tl_zbNeighborTableDeleteAuto+0xf8>)
+  18:	18d4      	tloadr	r4, [r2, r3]
+  1a:	ac00      	tcmp	r4, #0
+  1c:	c05b      	tjeq	d6 <tl_zbNeighborTableDeleteAuto+0xd6>
+  1e:	a326      	tmovs	r3, #38	; 0x26
+  20:	1ce5      	tloadrb	r5, [r4, r3]
+  22:	a37f      	tmovs	r3, #127	; 0x7f
+  24:	ec28      	tadds	r0, r5, #0
+  26:	0398      	tbclrs	r0, r3
+  28:	c063      	tjeq	f2 <tl_zbNeighborTableDeleteAuto+0xf2>
+  2a:	a100      	tmovs	r1, #0
+  2c:	3100      	tstorer	r1, [sp, #0]
+  2e:	0689      	tmov	r9, r1
+  30:	a670      	tmovs	r6, #112	; 0x70
+  32:	a22b      	tmovs	r2, #43	; 0x2b
+  34:	0693      	tmov	fp, r2
+  36:	a32a      	tmovs	r3, #42	; 0x2a
+  38:	069a      	tmov	sl, r3
+  3a:	a726      	tmovs	r7, #38	; 0x26
+  3c:	a07f      	tmovs	r0, #127	; 0x7f
+  3e:	0680      	tmov	r8, r0
+  40:	801d      	tj	7e <tl_zbNeighborTableDeleteAuto+0x7e>
+  42:	ad10      	tcmp	r5, #16
+  44:	c01e      	tjeq	84 <tl_zbNeighborTableDeleteAuto+0x84>
+  46:	ee6b      	tsubs	r3, r5, #1
+  48:	019d      	tsubcs	r5, r3
+  4a:	4da3      	tloadrb	r3, [r4, #22]
+  4c:	4de0      	tloadrb	r0, [r4, #23]
+  4e:	f200      	tshftls	r0, r0, #8
+  50:	0318      	tors	r0, r3
+  52:	97ff 9ffe 	tjl	0 <tl_zbshortAddrByIdx>
+			52: R_TC32_CALL	tl_zbshortAddrByIdx
+  56:	97ff 9ffe 	tjl	0 <nwkRoutingTabEntryFind>
+			56: R_TC32_CALL	nwkRoutingTabEntryFind
+  5a:	a800      	tcmp	r0, #0
+  5c:	c014      	tjeq	88 <tl_zbNeighborTableDeleteAuto+0x88>
+  5e:	4922      	tloadrb	r2, [r4, #4]
+  60:	4963      	tloadrb	r3, [r4, #5]
+  62:	f21b      	tshftls	r3, r3, #8
+  64:	0313      	tors	r3, r2
+  66:	49a2      	tloadrb	r2, [r4, #6]
+  68:	f412      	tshftls	r2, r2, #16
+  6a:	0313      	tors	r3, r2
+  6c:	49e4      	tloadrb	r4, [r4, #7]
+  6e:	f624      	tshftls	r4, r4, #24
+  70:	031c      	tors	r4, r3
+  72:	c02a      	tjeq	ca <tl_zbNeighborTableDeleteAuto+0xca>
+  74:	1de5      	tloadrb	r5, [r4, r7]
+  76:	ec29      	tadds	r1, r5, #0
+  78:	0642      	tmov	r2, r8
+  7a:	0391      	tbclrs	r1, r2
+  7c:	c025      	tjeq	ca <tl_zbNeighborTableDeleteAuto+0xca>
+  7e:	0035      	tands	r5, r6
+  80:	ad50      	tcmp	r5, #80	; 0x50
+  82:	c1de      	tjne	42 <tl_zbNeighborTableDeleteAuto+0x42>
+  84:	a500      	tmovs	r5, #0
+  86:	87e0      	tj	4a <tl_zbNeighborTableDeleteAuto+0x4a>
+  88:	ad00      	tcmp	r5, #0
+  8a:	c0e8      	tjeq	5e <tl_zbNeighborTableDeleteAuto+0x5e>
+  8c:	0659      	tmov	r1, fp
+  8e:	1c63      	tloadrb	r3, [r4, r1]
+  90:	ab00      	tcmp	r3, #0
+  92:	c10d      	tjne	b0 <tl_zbNeighborTableDeleteAuto+0xb0>
+  94:	0652      	tmov	r2, sl
+  96:	1ca3      	tloadrb	r3, [r4, r2]
+  98:	ab00      	tcmp	r3, #0
+  9a:	c019      	tjeq	d0 <tl_zbNeighborTableDeleteAuto+0xd0>
+  9c:	a000      	tmovs	r0, #0
+  9e:	0581      	tcmp	r9, r0
+  a0:	c004      	tjeq	ac <tl_zbNeighborTableDeleteAuto+0xac>
+  a2:	0649      	tmov	r1, r9
+  a4:	0451      	tadd	r1, sl
+  a6:	480a      	tloadrb	r2, [r1, #0]
+  a8:	029a      	tcmp	r2, r3
+  aa:	c9d8      	tjls	5e <tl_zbNeighborTableDeleteAuto+0x5e>
+  ac:	06a1      	tmov	r9, r4
+  ae:	87d6      	tj	5e <tl_zbNeighborTableDeleteAuto+0x5e>
+  b0:	3a01      	tloadr	r2, [sp, #4]
+  b2:	aa00      	tcmp	r2, #0
+  b4:	c0d3      	tjeq	5e <tl_zbNeighborTableDeleteAuto+0x5e>
+  b6:	3b00      	tloadr	r3, [sp, #0]
+  b8:	ab00      	tcmp	r3, #0
+  ba:	c004      	tjeq	c6 <tl_zbNeighborTableDeleteAuto+0xc6>
+  bc:	0650      	tmov	r0, sl
+  be:	1c22      	tloadrb	r2, [r4, r0]
+  c0:	1c1b      	tloadrb	r3, [r3, r0]
+  c2:	029a      	tcmp	r2, r3
+  c4:	c2cb      	tjcs	5e <tl_zbNeighborTableDeleteAuto+0x5e>
+  c6:	3400      	tstorer	r4, [sp, #0]
+  c8:	87c9      	tj	5e <tl_zbNeighborTableDeleteAuto+0x5e>
+  ca:	064c      	tmov	r4, r9
+  cc:	ac00      	tcmp	r4, #0
+  ce:	c00a      	tjeq	e6 <tl_zbNeighborTableDeleteAuto+0xe6>
+  d0:	ec20      	tadds	r0, r4, #0
+  d2:	97ff 9ffe 	tjl	0 <tl_zbNeighborTableDeleteAuto>
+			d2: R_TC32_CALL	tl_zbNeighborTableDelete
+  d6:	ec20      	tadds	r0, r4, #0
+  d8:	6002      	tadd	sp, #8
+  da:	6c3c      	tpop	{r2, r3, r4, r5}
+  dc:	0690      	tmov	r8, r2
+  de:	0699      	tmov	r9, r3
+  e0:	06a2      	tmov	sl, r4
+  e2:	06ab      	tmov	fp, r5
+  e4:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  e6:	a400      	tmovs	r4, #0
+  e8:	3b00      	tloadr	r3, [sp, #0]
+  ea:	ab00      	tcmp	r3, #0
+  ec:	c0f3      	tjeq	d6 <tl_zbNeighborTableDeleteAuto+0xd6>
+  ee:	ec1c      	tadds	r4, r3, #0
+  f0:	87ee      	tj	d0 <tl_zbNeighborTableDeleteAuto+0xd0>
+  f2:	a400      	tmovs	r4, #0
+  f4:	87ef      	tj	d6 <tl_zbNeighborTableDeleteAuto+0xd6>
+  f6:	46c0      	tstorerb	r0, [r0, #27]
+  f8:	00000000 	.word	0x00000000
+			f8: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_zbNeighborTableUpdate:
+
+00000000 <tl_zbNeighborTableUpdate>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	0657      	tmov	r7, sl
+   4:	064e      	tmov	r6, r9
+   6:	0645      	tmov	r5, r8
+   8:	64e0      	tpush	{r5, r6, r7}
+   a:	ec05      	tadds	r5, r0, #0
+   c:	f60f      	tshftls	r7, r1, #24
+   e:	fe3f      	tshftrs	r7, r7, #24
+  10:	a32a      	tmovs	r3, #42	; 0x2a
+  12:	1cc2      	tloadrb	r2, [r0, r3]
+  14:	0b74      	tloadr	r3, [pc, #464]	; (1e8 <tl_zbNeighborTableUpdate+0x1e8>)
+  16:	481b      	tloadrb	r3, [r3, #0]
+  18:	a400      	tmovs	r4, #0
+  1a:	029a      	tcmp	r2, r3
+  1c:	c200      	tjcs	20 <tl_zbNeighborTableUpdate+0x20>
+  1e:	80ba      	tj	196 <tl_zbNeighborTableUpdate+0x196>
+  20:	4d83      	tloadrb	r3, [r0, #22]
+  22:	4dc0      	tloadrb	r0, [r0, #23]
+  24:	f200      	tshftls	r0, r0, #8
+  26:	0318      	tors	r0, r3
+  28:	0e70      	tloadr	r6, [pc, #448]	; (1ec <tl_zbNeighborTableUpdate+0x1ec>)
+  2a:	a3ac      	tmovs	r3, #172	; 0xac
+  2c:	18f3      	tloadr	r3, [r6, r3]
+  2e:	ab00      	tcmp	r3, #0
+  30:	c028      	tjeq	84 <tl_zbNeighborTableUpdate+0x84>
+  32:	a226      	tmovs	r2, #38	; 0x26
+  34:	1c9a      	tloadrb	r2, [r3, r2]
+  36:	a17f      	tmovs	r1, #127	; 0x7f
+  38:	038a      	tbclrs	r2, r1
+  3a:	c023      	tjeq	84 <tl_zbNeighborTableUpdate+0x84>
+  3c:	4d99      	tloadrb	r1, [r3, #22]
+  3e:	4dda      	tloadrb	r2, [r3, #23]
+  40:	f212      	tshftls	r2, r2, #8
+  42:	030a      	tors	r2, r1
+  44:	0290      	tcmp	r0, r2
+  46:	c100      	tjne	4a <tl_zbNeighborTableUpdate+0x4a>
+  48:	80ad      	tj	1a6 <tl_zbNeighborTableUpdate+0x1a6>
+  4a:	ec1c      	tadds	r4, r3, #0
+  4c:	a126      	tmovs	r1, #38	; 0x26
+  4e:	0688      	tmov	r8, r1
+  50:	a27f      	tmovs	r2, #127	; 0x7f
+  52:	0694      	tmov	ip, r2
+  54:	800b      	tj	6e <tl_zbNeighborTableUpdate+0x6e>
+  56:	0641      	tmov	r1, r8
+  58:	1c62      	tloadrb	r2, [r4, r1]
+  5a:	0661      	tmov	r1, ip
+  5c:	038a      	tbclrs	r2, r1
+  5e:	c011      	tjeq	84 <tl_zbNeighborTableUpdate+0x84>
+  60:	4da1      	tloadrb	r1, [r4, #22]
+  62:	4de2      	tloadrb	r2, [r4, #23]
+  64:	f212      	tshftls	r2, r2, #8
+  66:	030a      	tors	r2, r1
+  68:	0290      	tcmp	r0, r2
+  6a:	c100      	tjne	6e <tl_zbNeighborTableUpdate+0x6e>
+  6c:	809c      	tj	1a8 <tl_zbNeighborTableUpdate+0x1a8>
+  6e:	4921      	tloadrb	r1, [r4, #4]
+  70:	4962      	tloadrb	r2, [r4, #5]
+  72:	f212      	tshftls	r2, r2, #8
+  74:	030a      	tors	r2, r1
+  76:	49a1      	tloadrb	r1, [r4, #6]
+  78:	f409      	tshftls	r1, r1, #16
+  7a:	030a      	tors	r2, r1
+  7c:	49e4      	tloadrb	r4, [r4, #7]
+  7e:	f624      	tshftls	r4, r4, #24
+  80:	0314      	tors	r4, r2
+  82:	c1e8      	tjne	56 <tl_zbNeighborTableUpdate+0x56>
+  84:	a226      	tmovs	r2, #38	; 0x26
+  86:	1caa      	tloadrb	r2, [r5, r2]
+  88:	a10e      	tmovs	r1, #14
+  8a:	000a      	tands	r2, r1
+  8c:	aa04      	tcmp	r2, #4
+  8e:	c100      	tjne	92 <tl_zbNeighborTableUpdate+0x92>
+  90:	809f      	tj	1d2 <tl_zbNeighborTableUpdate+0x1d2>
+  92:	a100      	tmovs	r1, #0
+  94:	ab00      	tcmp	r3, #0
+  96:	c01a      	tjeq	ce <tl_zbNeighborTableUpdate+0xce>
+  98:	a226      	tmovs	r2, #38	; 0x26
+  9a:	1c9a      	tloadrb	r2, [r3, r2]
+  9c:	a07f      	tmovs	r0, #127	; 0x7f
+  9e:	0382      	tbclrs	r2, r0
+  a0:	c015      	tjeq	ce <tl_zbNeighborTableUpdate+0xce>
+  a2:	a226      	tmovs	r2, #38	; 0x26
+  a4:	0694      	tmov	ip, r2
+  a6:	a47f      	tmovs	r4, #127	; 0x7f
+  a8:	8003      	tj	b2 <tl_zbNeighborTableUpdate+0xb2>
+  aa:	0660      	tmov	r0, ip
+  ac:	1c1a      	tloadrb	r2, [r3, r0]
+  ae:	03a2      	tbclrs	r2, r4
+  b0:	c00d      	tjeq	ce <tl_zbNeighborTableUpdate+0xce>
+  b2:	b101      	tadds	r1, #1
+  b4:	f609      	tshftls	r1, r1, #24
+  b6:	fe09      	tshftrs	r1, r1, #24
+  b8:	4918      	tloadrb	r0, [r3, #4]
+  ba:	495a      	tloadrb	r2, [r3, #5]
+  bc:	f212      	tshftls	r2, r2, #8
+  be:	0302      	tors	r2, r0
+  c0:	4998      	tloadrb	r0, [r3, #6]
+  c2:	f400      	tshftls	r0, r0, #16
+  c4:	0302      	tors	r2, r0
+  c6:	49db      	tloadrb	r3, [r3, #7]
+  c8:	f61b      	tshftls	r3, r3, #24
+  ca:	0313      	tors	r3, r2
+  cc:	c1ed      	tjne	aa <tl_zbNeighborTableUpdate+0xaa>
+  ce:	a3b1      	tmovs	r3, #177	; 0xb1
+  d0:	14f1      	tstorerb	r1, [r6, r3]
+  d2:	0b47      	tloadr	r3, [pc, #284]	; (1f0 <tl_zbNeighborTableUpdate+0x1f0>)
+  d4:	481b      	tloadrb	r3, [r3, #0]
+  d6:	028b      	tcmp	r3, r1
+  d8:	c800      	tjhi	dc <tl_zbNeighborTableUpdate+0xdc>
+  da:	8073      	tj	1c4 <tl_zbNeighborTableUpdate+0x1c4>
+  dc:	a3a8      	tmovs	r3, #168	; 0xa8
+  de:	18f4      	tloadr	r4, [r6, r3]
+  e0:	ac00      	tcmp	r4, #0
+  e2:	c058      	tjeq	196 <tl_zbNeighborTableUpdate+0x196>
+  e4:	a726      	tmovs	r7, #38	; 0x26
+  e6:	1de3      	tloadrb	r3, [r4, r7]
+  e8:	a17f      	tmovs	r1, #127	; 0x7f
+  ea:	0688      	tmov	r8, r1
+  ec:	ec1a      	tadds	r2, r3, #0
+  ee:	038a      	tbclrs	r2, r1
+  f0:	c157      	tjne	1a2 <tl_zbNeighborTableUpdate+0x1a2>
+  f2:	a270      	tmovs	r2, #112	; 0x70
+  f4:	0393      	tbclrs	r3, r2
+  f6:	a230      	tmovs	r2, #48	; 0x30
+  f8:	0313      	tors	r3, r2
+  fa:	15e3      	tstorerb	r3, [r4, r7]
+  fc:	ec20      	tadds	r0, r4, #0
+  fe:	b008      	tadds	r0, #8
+ 100:	ec29      	tadds	r1, r5, #0
+ 102:	b108      	tadds	r1, #8
+ 104:	a224      	tmovs	r2, #36	; 0x24
+ 106:	97ff 9ffe 	tjl	0 <memcpy>
+			106: R_TC32_CALL	memcpy
+ 10a:	1de2      	tloadrb	r2, [r4, r7]
+ 10c:	a380      	tmovs	r3, #128	; 0x80
+ 10e:	025b      	tnegs	r3, r3
+ 110:	0313      	tors	r3, r2
+ 112:	15e3      	tstorerb	r3, [r4, r7]
+ 114:	a001      	tmovs	r0, #1
+ 116:	ec21      	tadds	r1, r4, #0
+ 118:	97ff 9ffe 	tjl	0 <tl_zbNeighborTableUpdate>
+			118: R_TC32_CALL	tl_nebListDelete
+ 11c:	a5ac      	tmovs	r5, #172	; 0xac
+ 11e:	1d73      	tloadrb	r3, [r6, r5]
+ 120:	4123      	tstorerb	r3, [r4, #4]
+ 122:	ec33      	tadds	r3, r6, #0
+ 124:	b3ac      	tadds	r3, #172	; 0xac
+ 126:	485a      	tloadrb	r2, [r3, #1]
+ 128:	4162      	tstorerb	r2, [r4, #5]
+ 12a:	489a      	tloadrb	r2, [r3, #2]
+ 12c:	41a2      	tstorerb	r2, [r4, #6]
+ 12e:	48db      	tloadrb	r3, [r3, #3]
+ 130:	41e3      	tstorerb	r3, [r4, #7]
+ 132:	1174      	tstorer	r4, [r6, r5]
+ 134:	0b2f      	tloadr	r3, [pc, #188]	; (1f4 <tl_zbNeighborTableUpdate+0x1f4>)
+ 136:	a032      	tmovs	r0, #50	; 0x32
+ 138:	1c19      	tloadrb	r1, [r3, r0]
+ 13a:	068a      	tmov	sl, r1
+ 13c:	a233      	tmovs	r2, #51	; 0x33
+ 13e:	0691      	tmov	r9, r2
+ 140:	1c99      	tloadrb	r1, [r3, r2]
+ 142:	f209      	tshftls	r1, r1, #8
+ 144:	0652      	tmov	r2, sl
+ 146:	030a      	tors	r2, r1
+ 148:	0694      	tmov	ip, r2
+ 14a:	a201      	tmovs	r2, #1
+ 14c:	ec11      	tadds	r1, r2, #0
+ 14e:	0461      	tadd	r1, ip
+ 150:	1419      	tstorerb	r1, [r3, r0]
+ 152:	fa09      	tshftrs	r1, r1, #8
+ 154:	0648      	tmov	r0, r9
+ 156:	1419      	tstorerb	r1, [r3, r0]
+ 158:	97ff 9ffe 	tjl	0 <tl_zbNeighborTableUpdate>
+			158: R_TC32_CALL	tl_zbNeighborTableChildEDNumGet
+ 15c:	1973      	tloadr	r3, [r6, r5]
+ 15e:	a100      	tmovs	r1, #0
+ 160:	ab00      	tcmp	r3, #0
+ 162:	c016      	tjeq	192 <tl_zbNeighborTableUpdate+0x192>
+ 164:	1dda      	tloadrb	r2, [r3, r7]
+ 166:	0640      	tmov	r0, r8
+ 168:	0382      	tbclrs	r2, r0
+ 16a:	c012      	tjeq	192 <tl_zbNeighborTableUpdate+0x192>
+ 16c:	a57f      	tmovs	r5, #127	; 0x7f
+ 16e:	8002      	tj	176 <tl_zbNeighborTableUpdate+0x176>
+ 170:	1dda      	tloadrb	r2, [r3, r7]
+ 172:	03aa      	tbclrs	r2, r5
+ 174:	c00d      	tjeq	192 <tl_zbNeighborTableUpdate+0x192>
+ 176:	b101      	tadds	r1, #1
+ 178:	f609      	tshftls	r1, r1, #24
+ 17a:	fe09      	tshftrs	r1, r1, #24
+ 17c:	4918      	tloadrb	r0, [r3, #4]
+ 17e:	495a      	tloadrb	r2, [r3, #5]
+ 180:	f212      	tshftls	r2, r2, #8
+ 182:	0302      	tors	r2, r0
+ 184:	4998      	tloadrb	r0, [r3, #6]
+ 186:	f400      	tshftls	r0, r0, #16
+ 188:	0302      	tors	r2, r0
+ 18a:	49db      	tloadrb	r3, [r3, #7]
+ 18c:	f61b      	tshftls	r3, r3, #24
+ 18e:	0313      	tors	r3, r2
+ 190:	c1ee      	tjne	170 <tl_zbNeighborTableUpdate+0x170>
+ 192:	a3b1      	tmovs	r3, #177	; 0xb1
+ 194:	14f1      	tstorerb	r1, [r6, r3]
+ 196:	ec20      	tadds	r0, r4, #0
+ 198:	6c1c      	tpop	{r2, r3, r4}
+ 19a:	0690      	tmov	r8, r2
+ 19c:	0699      	tmov	r9, r3
+ 19e:	06a2      	tmov	sl, r4
+ 1a0:	6df0      	tpop	{r4, r5, r6, r7, pc}
+ 1a2:	a400      	tmovs	r4, #0
+ 1a4:	87f7      	tj	196 <tl_zbNeighborTableUpdate+0x196>
+ 1a6:	ec1c      	tadds	r4, r3, #0
+ 1a8:	ec20      	tadds	r0, r4, #0
+ 1aa:	b008      	tadds	r0, #8
+ 1ac:	ec29      	tadds	r1, r5, #0
+ 1ae:	b108      	tadds	r1, #8
+ 1b0:	a224      	tmovs	r2, #36	; 0x24
+ 1b2:	97ff 9ffe 	tjl	0 <memcpy>
+			1b2: R_TC32_CALL	memcpy
+ 1b6:	a226      	tmovs	r2, #38	; 0x26
+ 1b8:	1ca1      	tloadrb	r1, [r4, r2]
+ 1ba:	a380      	tmovs	r3, #128	; 0x80
+ 1bc:	025b      	tnegs	r3, r3
+ 1be:	030b      	tors	r3, r1
+ 1c0:	14a3      	tstorerb	r3, [r4, r2]
+ 1c2:	87e8      	tj	196 <tl_zbNeighborTableUpdate+0x196>
+ 1c4:	ec38      	tadds	r0, r7, #0
+ 1c6:	97ff 9ffe 	tjl	0 <tl_zbNeighborTableUpdate>
+			1c6: R_TC32_CALL	tl_zbNeighborTableDeleteAuto
+ 1ca:	a400      	tmovs	r4, #0
+ 1cc:	a800      	tcmp	r0, #0
+ 1ce:	c0e2      	tjeq	196 <tl_zbNeighborTableUpdate+0x196>
+ 1d0:	8784      	tj	dc <tl_zbNeighborTableUpdate+0xdc>
+ 1d2:	97ff 9ffe 	tjl	0 <tl_zbNeighborTableUpdate>
+			1d2: R_TC32_CALL	tl_zbNeighborTableChildEDNumGet
+ 1d6:	0b08      	tloadr	r3, [pc, #32]	; (1f8 <tl_zbNeighborTableUpdate+0x1f8>)
+ 1d8:	481b      	tloadrb	r3, [r3, #0]
+ 1da:	a400      	tmovs	r4, #0
+ 1dc:	0283      	tcmp	r3, r0
+ 1de:	c9da      	tjls	196 <tl_zbNeighborTableUpdate+0x196>
+ 1e0:	a3ac      	tmovs	r3, #172	; 0xac
+ 1e2:	18f3      	tloadr	r3, [r6, r3]
+ 1e4:	8755      	tj	92 <tl_zbNeighborTableUpdate+0x92>
+ 1e6:	46c0      	tstorerb	r0, [r0, #27]
+	...
+			1e8: R_TC32_ABS32	NWK_NEIGHBORTBL_ADD_LQITHRESHOLD
+			1ec: R_TC32_ABS32	g_zb_neighborTbl
+			1f0: R_TC32_ABS32	TL_ZB_NEIGHBOR_TABLE_SIZE
+			1f4: R_TC32_ABS32	g_sysDiags
+			1f8: R_TC32_ABS32	TL_ZB_CHILD_TABLE_SIZE
+
+Disassembly of section .text.tl_zbAdditionNeighborReset:
+
+00000000 <tl_zbAdditionNeighborReset>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	0d0c      	tloadr	r5, [pc, #48]	; (34 <tl_zbAdditionNeighborReset+0x34>)
+   4:	a400      	tmovs	r4, #0
+   6:	ec2f      	tadds	r7, r5, #0
+   8:	bf10      	tsubs	r7, #16
+   a:	a601      	tmovs	r6, #1
+   c:	0276      	tnegs	r6, r6
+   e:	202e      	tstorerh	r6, [r5, #0]
+  10:	f0e0      	tshftls	r0, r4, #3
+  12:	eb00      	tsubs	r0, r0, r4
+  14:	f080      	tshftls	r0, r0, #2
+  16:	b008      	tadds	r0, #8
+  18:	e838      	tadds	r0, r7, r0
+  1a:	a1ff      	tmovs	r1, #255	; 0xff
+  1c:	a208      	tmovs	r2, #8
+  1e:	97ff 9ffe 	tjl	0 <memset>
+			1e: R_TC32_CALL	memset
+  22:	b401      	tadds	r4, #1
+  24:	b51c      	tadds	r5, #28
+  26:	ac06      	tcmp	r4, #6
+  28:	c1f1      	tjne	e <tl_zbAdditionNeighborReset+0xe>
+  2a:	a200      	tmovs	r2, #0
+  2c:	a3b0      	tmovs	r3, #176	; 0xb0
+  2e:	14fa      	tstorerb	r2, [r7, r3]
+  30:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  32:	46c0      	tstorerb	r0, [r0, #27]
+  34:	00000010 	.word	0x00000010
+			34: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.AdditionNeighborEntryGetFromExtAddr:
+
+00000000 <AdditionNeighborEntryGetFromExtAddr>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	0657      	tmov	r7, sl
+   4:	0646      	tmov	r6, r8
+   6:	64c0      	tpush	{r6, r7}
+   8:	0682      	tmov	sl, r0
+   a:	0d14      	tloadr	r5, [pc, #80]	; (5c <AdditionNeighborEntryGetFromExtAddr+0x5c>)
+   c:	a3b0      	tmovs	r3, #176	; 0xb0
+   e:	1cef      	tloadrb	r7, [r5, r3]
+  10:	a600      	tmovs	r6, #0
+  12:	af00      	tcmp	r7, #0
+  14:	c01c      	tjeq	50 <AdditionNeighborEntryGetFromExtAddr+0x50>
+  16:	a400      	tmovs	r4, #0
+  18:	a308      	tmovs	r3, #8
+  1a:	0698      	tmov	r8, r3
+  1c:	04d0      	tadd	r8, sl
+  1e:	f621      	tshftls	r1, r4, #24
+  20:	fe09      	tshftrs	r1, r1, #24
+  22:	f0cb      	tshftls	r3, r1, #3
+  24:	ea59      	tsubs	r1, r3, r1
+  26:	f089      	tshftls	r1, r1, #2
+  28:	e86e      	tadds	r6, r5, r1
+  2a:	b108      	tadds	r1, #8
+  2c:	e869      	tadds	r1, r5, r1
+  2e:	0640      	tmov	r0, r8
+  30:	a208      	tmovs	r2, #8
+  32:	97ff 9ffe 	tjl	0 <memcmp>
+			32: R_TC32_CALL	memcmp
+  36:	a800      	tcmp	r0, #0
+  38:	c106      	tjne	48 <AdditionNeighborEntryGetFromExtAddr+0x48>
+  3a:	0650      	tmov	r0, sl
+  3c:	ec31      	tadds	r1, r6, #0
+  3e:	a208      	tmovs	r2, #8
+  40:	97ff 9ffe 	tjl	0 <memcmp>
+			40: R_TC32_CALL	memcmp
+  44:	a800      	tcmp	r0, #0
+  46:	c003      	tjeq	50 <AdditionNeighborEntryGetFromExtAddr+0x50>
+  48:	b401      	tadds	r4, #1
+  4a:	02bc      	tcmp	r4, r7
+  4c:	c3e7      	tjcc	1e <AdditionNeighborEntryGetFromExtAddr+0x1e>
+  4e:	a600      	tmovs	r6, #0
+  50:	ec30      	tadds	r0, r6, #0
+  52:	6c0c      	tpop	{r2, r3}
+  54:	0690      	tmov	r8, r2
+  56:	069a      	tmov	sl, r3
+  58:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  5a:	46c0      	tstorerb	r0, [r0, #27]
+  5c:	00000000 	.word	0x00000000
+			5c: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.AdditionNeighborEntryGetFromShortAddr:
+
+00000000 <AdditionNeighborEntryGetFromShortAddr>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	0657      	tmov	r7, sl
+   4:	0646      	tmov	r6, r8
+   6:	64c0      	tpush	{r6, r7}
+   8:	0682      	tmov	sl, r0
+   a:	0e12      	tloadr	r6, [pc, #72]	; (54 <AdditionNeighborEntryGetFromShortAddr+0x54>)
+   c:	a3b0      	tmovs	r3, #176	; 0xb0
+   e:	1cf7      	tloadrb	r7, [r6, r3]
+  10:	a500      	tmovs	r5, #0
+  12:	af00      	tcmp	r7, #0
+  14:	c019      	tjeq	4a <AdditionNeighborEntryGetFromShortAddr+0x4a>
+  16:	4c03      	tloadrb	r3, [r0, #16]
+  18:	4c42      	tloadrb	r2, [r0, #17]
+  1a:	f212      	tshftls	r2, r2, #8
+  1c:	031a      	tors	r2, r3
+  1e:	0690      	tmov	r8, r2
+  20:	a400      	tmovs	r4, #0
+  22:	f625      	tshftls	r5, r4, #24
+  24:	fe2d      	tshftrs	r5, r5, #24
+  26:	f0eb      	tshftls	r3, r5, #3
+  28:	eb5d      	tsubs	r5, r3, r5
+  2a:	f0ad      	tshftls	r5, r5, #2
+  2c:	e975      	tadds	r5, r6, r5
+  2e:	2a2b      	tloadrh	r3, [r5, #16]
+  30:	0543      	tcmp	r3, r8
+  32:	c106      	tjne	42 <AdditionNeighborEntryGetFromShortAddr+0x42>
+  34:	0650      	tmov	r0, sl
+  36:	ec29      	tadds	r1, r5, #0
+  38:	a208      	tmovs	r2, #8
+  3a:	97ff 9ffe 	tjl	0 <memcmp>
+			3a: R_TC32_CALL	memcmp
+  3e:	a800      	tcmp	r0, #0
+  40:	c003      	tjeq	4a <AdditionNeighborEntryGetFromShortAddr+0x4a>
+  42:	b401      	tadds	r4, #1
+  44:	02a7      	tcmp	r7, r4
+  46:	c8ec      	tjhi	22 <AdditionNeighborEntryGetFromShortAddr+0x22>
+  48:	a500      	tmovs	r5, #0
+  4a:	ec28      	tadds	r0, r5, #0
+  4c:	6c0c      	tpop	{r2, r3}
+  4e:	0690      	tmov	r8, r2
+  50:	069a      	tmov	sl, r3
+  52:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  54:	00000000 	.word	0x00000000
+			54: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_zbAdditionNeighborTableUpdate:
+
+00000000 <tl_zbAdditionNeighborTableUpdate>:
+   0:	6530      	tpush	{r4, r5, lr}
+   2:	ec04      	tadds	r4, r0, #0
+   4:	4d03      	tloadrb	r3, [r0, #20]
+   6:	ab02      	tcmp	r3, #2
+   8:	c018      	tjeq	3c <tl_zbAdditionNeighborTableUpdate+0x3c>
+   a:	ab03      	tcmp	r3, #3
+   c:	c020      	tjeq	50 <tl_zbAdditionNeighborTableUpdate+0x50>
+   e:	0915      	tloadr	r1, [pc, #84]	; (64 <tl_zbAdditionNeighborTableUpdate+0x64>)
+  10:	a2b0      	tmovs	r2, #176	; 0xb0
+  12:	1c8b      	tloadrb	r3, [r1, r2]
+  14:	ab05      	tcmp	r3, #5
+  16:	c91e      	tjls	56 <tl_zbAdditionNeighborTableUpdate+0x56>
+  18:	4da5      	tloadrb	r5, [r4, #22]
+  1a:	f72d      	tshftls	r5, r5, #28
+  1c:	ff2d      	tshftrs	r5, r5, #28
+  1e:	a300      	tmovs	r3, #0
+  20:	f0d8      	tshftls	r0, r3, #3
+  22:	eac0      	tsubs	r0, r0, r3
+  24:	f080      	tshftls	r0, r0, #2
+  26:	e808      	tadds	r0, r1, r0
+  28:	4d82      	tloadrb	r2, [r0, #22]
+  2a:	f712      	tshftls	r2, r2, #28
+  2c:	ff12      	tshftrs	r2, r2, #28
+  2e:	02aa      	tcmp	r2, r5
+  30:	cc08      	tjgt	44 <tl_zbAdditionNeighborTableUpdate+0x44>
+  32:	b301      	tadds	r3, #1
+  34:	ab06      	tcmp	r3, #6
+  36:	c1f3      	tjne	20 <tl_zbAdditionNeighborTableUpdate+0x20>
+  38:	a0c7      	tmovs	r0, #199	; 0xc7
+  3a:	6d30      	tpop	{r4, r5, pc}
+  3c:	97ff 9ffe 	tjl	0 <tl_zbAdditionNeighborTableUpdate>
+			3c: R_TC32_CALL	AdditionNeighborEntryGetFromShortAddr
+  40:	a800      	tcmp	r0, #0
+  42:	c0e4      	tjeq	e <tl_zbAdditionNeighborTableUpdate+0xe>
+  44:	ec21      	tadds	r1, r4, #0
+  46:	a21c      	tmovs	r2, #28
+  48:	97ff 9ffe 	tjl	0 <memcpy>
+			48: R_TC32_CALL	memcpy
+  4c:	a000      	tmovs	r0, #0
+  4e:	87f4      	tj	3a <tl_zbAdditionNeighborTableUpdate+0x3a>
+  50:	97ff 9ffe 	tjl	0 <tl_zbAdditionNeighborTableUpdate>
+			50: R_TC32_CALL	AdditionNeighborEntryGetFromExtAddr
+  54:	87f4      	tj	40 <tl_zbAdditionNeighborTableUpdate+0x40>
+  56:	ec58      	tadds	r0, r3, #1
+  58:	1488      	tstorerb	r0, [r1, r2]
+  5a:	f0d8      	tshftls	r0, r3, #3
+  5c:	eac0      	tsubs	r0, r0, r3
+  5e:	f080      	tshftls	r0, r0, #2
+  60:	e840      	tadds	r0, r0, r1
+  62:	87ef      	tj	44 <tl_zbAdditionNeighborTableUpdate+0x44>
+  64:	00000000 	.word	0x00000000
+			64: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_zbAdditionNeighborTableNumGet:
+
+00000000 <tl_zbAdditionNeighborTableNumGet>:
+   0:	a3b0      	tmovs	r3, #176	; 0xb0
+   2:	0a01      	tloadr	r2, [pc, #4]	; (8 <tl_zbAdditionNeighborTableNumGet+0x8>)
+   4:	1cd0      	tloadrb	r0, [r2, r3]
+   6:	0770      	tjex	lr
+   8:	00000000 	.word	0x00000000
+			8: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_zbAdditionNeighborEntryGetFromIdx:
+
+00000000 <tl_zbAdditionNeighborEntryGetFromIdx>:
+   0:	f600      	tshftls	r0, r0, #24
+   2:	fe00      	tshftrs	r0, r0, #24
+   4:	f0c3      	tshftls	r3, r0, #3
+   6:	ea18      	tsubs	r0, r3, r0
+   8:	f080      	tshftls	r0, r0, #2
+   a:	0b01      	tloadr	r3, [pc, #4]	; (10 <tl_zbAdditionNeighborEntryGetFromIdx+0x10>)
+   c:	e8c0      	tadds	r0, r0, r3
+   e:	0770      	tjex	lr
+  10:	00000000 	.word	0x00000000
+			10: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.AdditionNeighborEntryGetFromExtPanId:
+
+00000000 <AdditionNeighborEntryGetFromExtPanId>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	0657      	tmov	r7, sl
+   4:	0646      	tmov	r6, r8
+   6:	64c0      	tpush	{r6, r7}
+   8:	0680      	tmov	r8, r0
+   a:	0e13      	tloadr	r6, [pc, #76]	; (58 <AdditionNeighborEntryGetFromExtPanId+0x58>)
+   c:	a3b0      	tmovs	r3, #176	; 0xb0
+   e:	1cf7      	tloadrb	r7, [r6, r3]
+  10:	a500      	tmovs	r5, #0
+  12:	af00      	tcmp	r7, #0
+  14:	c01b      	tjeq	4e <AdditionNeighborEntryGetFromExtPanId+0x4e>
+  16:	a400      	tmovs	r4, #0
+  18:	a203      	tmovs	r2, #3
+  1a:	0692      	tmov	sl, r2
+  1c:	f625      	tshftls	r5, r4, #24
+  1e:	fe2d      	tshftrs	r5, r5, #24
+  20:	f0eb      	tshftls	r3, r5, #3
+  22:	eb5d      	tsubs	r5, r3, r5
+  24:	f0ad      	tshftls	r5, r5, #2
+  26:	e975      	tadds	r5, r6, r5
+  28:	0640      	tmov	r0, r8
+  2a:	ec29      	tadds	r1, r5, #0
+  2c:	a208      	tmovs	r2, #8
+  2e:	97ff 9ffe 	tjl	0 <memcmp>
+			2e: R_TC32_CALL	memcmp
+  32:	a800      	tcmp	r0, #0
+  34:	c107      	tjne	46 <AdditionNeighborEntryGetFromExtPanId+0x46>
+  36:	4deb      	tloadrb	r3, [r5, #23]
+  38:	0652      	tmov	r2, sl
+  3a:	0013      	tands	r3, r2
+  3c:	ab03      	tcmp	r3, #3
+  3e:	c102      	tjne	46 <AdditionNeighborEntryGetFromExtPanId+0x46>
+  40:	4e6b      	tloadrb	r3, [r5, #25]
+  42:	ab00      	tcmp	r3, #0
+  44:	c103      	tjne	4e <AdditionNeighborEntryGetFromExtPanId+0x4e>
+  46:	b401      	tadds	r4, #1
+  48:	02bc      	tcmp	r4, r7
+  4a:	c3e7      	tjcc	1c <AdditionNeighborEntryGetFromExtPanId+0x1c>
+  4c:	a500      	tmovs	r5, #0
+  4e:	ec28      	tadds	r0, r5, #0
+  50:	6c0c      	tpop	{r2, r3}
+  52:	0690      	tmov	r8, r2
+  54:	069a      	tmov	sl, r3
+  56:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  58:	00000000 	.word	0x00000000
+			58: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_neighborFrameCntReset:
+
+00000000 <tl_neighborFrameCntReset>:
+   0:	0b0a      	tloadr	r3, [pc, #40]	; (2c <tl_neighborFrameCntReset+0x2c>)
+   2:	4819      	tloadrb	r1, [r3, #0]
+   4:	a900      	tcmp	r1, #0
+   6:	c00f      	tjeq	28 <tl_neighborFrameCntReset+0x28>
+   8:	0a09      	tloadr	r2, [pc, #36]	; (30 <tl_neighborFrameCntReset+0x30>)
+   a:	ec13      	tadds	r3, r2, #0
+   c:	b32c      	tadds	r3, #44	; 0x2c
+   e:	b901      	tsubs	r1, #1
+  10:	f609      	tshftls	r1, r1, #24
+  12:	fe09      	tshftrs	r1, r1, #24
+  14:	a02c      	tmovs	r0, #44	; 0x2c
+  16:	0348      	tmuls	r0, r1
+  18:	e818      	tadds	r0, r3, r0
+  1a:	a100      	tmovs	r1, #0
+  1c:	8000      	tj	20 <tl_neighborFrameCntReset+0x20>
+  1e:	b32c      	tadds	r3, #44	; 0x2c
+  20:	5011      	tstorer	r1, [r2, #0]
+  22:	ec1a      	tadds	r2, r3, #0
+  24:	0283      	tcmp	r3, r0
+  26:	c1fa      	tjne	1e <tl_neighborFrameCntReset+0x1e>
+  28:	a000      	tmovs	r0, #0
+  2a:	0770      	tjex	lr
+  2c:	00000000 	.word	0x00000000
+			2c: R_TC32_ABS32	TL_ZB_NEIGHBOR_TABLE_SIZE
+  30:	000000d4 	.word	0x000000d4
+			30: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_zbNeighborTableInit:
+
+00000000 <tl_zbNeighborTableInit>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	065f      	tmov	r7, fp
+   4:	0656      	tmov	r6, sl
+   6:	064d      	tmov	r5, r9
+   8:	0644      	tmov	r4, r8
+   a:	64f0      	tpush	{r4, r5, r6, r7}
+   c:	6095      	tsub	sp, #84	; 0x54
+   e:	97ff 9ffe 	tjl	0 <tl_zbNeighborTableInit>
+			e: R_TC32_CALL	tl_zbNeighborTableRst
+  12:	a300      	tmovs	r3, #0
+  14:	3302      	tstorer	r3, [sp, #8]
+  16:	3303      	tstorer	r3, [sp, #12]
+  18:	3304      	tstorer	r3, [sp, #16]
+  1a:	3305      	tstorer	r3, [sp, #20]
+  1c:	3306      	tstorer	r3, [sp, #24]
+  1e:	3307      	tstorer	r3, [sp, #28]
+  20:	3308      	tstorer	r3, [sp, #32]
+  22:	3309      	tstorer	r3, [sp, #36]	; 0x24
+  24:	330a      	tstorer	r3, [sp, #40]	; 0x28
+  26:	330b      	tstorer	r3, [sp, #44]	; 0x2c
+  28:	330c      	tstorer	r3, [sp, #48]	; 0x30
+  2a:	7c13      	tadd	r4, sp, #76	; 0x4c
+  2c:	2023      	tstorerh	r3, [r4, #0]
+  2e:	40a3      	tstorerb	r3, [r4, #2]
+  30:	3400      	tstorer	r4, [sp, #0]
+  32:	a000      	tmovs	r0, #0
+  34:	a101      	tmovs	r1, #1
+  36:	a2ff      	tmovs	r2, #255	; 0xff
+  38:	a30c      	tmovs	r3, #12
+  3a:	97ff 9ffe 	tjl	0 <nv_flashReadNew>
+			3a: R_TC32_CALL	nv_flashReadNew
+  3e:	a800      	tcmp	r0, #0
+  40:	c168      	tjne	114 <tl_zbNeighborTableInit+0x114>
+  42:	7810      	tadd	r0, sp, #64	; 0x40
+  44:	0682      	tmov	sl, r0
+  46:	a600      	tmovs	r6, #0
+  48:	a10c      	tmovs	r1, #12
+  4a:	0689      	tmov	r9, r1
+  4c:	7d02      	tadd	r5, sp, #8
+  4e:	a226      	tmovs	r2, #38	; 0x26
+  50:	0690      	tmov	r8, r2
+  52:	8003      	tj	5c <tl_zbNeighborTableInit+0x5c>
+  54:	b601      	tadds	r6, #1
+  56:	2823      	tloadrh	r3, [r4, #0]
+  58:	02b3      	tcmp	r3, r6
+  5a:	cb5b      	tjlt	114 <tl_zbNeighborTableInit+0x114>
+  5c:	48a2      	tloadrb	r2, [r4, #2]
+  5e:	f433      	tshftls	r3, r6, #16
+  60:	fc1b      	tshftrs	r3, r3, #16
+  62:	064f      	tmov	r7, r9
+  64:	3700      	tstorer	r7, [sp, #0]
+  66:	0650      	tmov	r0, sl
+  68:	3001      	tstorer	r0, [sp, #4]
+  6a:	a001      	tmovs	r0, #1
+  6c:	a102      	tmovs	r1, #2
+  6e:	97ff 9ffe 	tjl	0 <nv_flashReadByIndex>
+			6e: R_TC32_CALL	nv_flashReadByIndex
+  72:	ee07      	tsubs	r7, r0, #0
+  74:	c1ee      	tjne	54 <tl_zbNeighborTableInit+0x54>
+  76:	0651      	tmov	r1, sl
+  78:	2808      	tloadrh	r0, [r1, #0]
+  7a:	0669      	tmov	r1, sp
+  7c:	b142      	tadds	r1, #66	; 0x42
+  7e:	066a      	tmov	r2, sp
+  80:	b252      	tadds	r2, #82	; 0x52
+  82:	97ff 9ffe 	tjl	0 <tl_zbNwkAddrMapAdd>
+			82: R_TC32_CALL	tl_zbNwkAddrMapAdd
+  86:	a252      	tmovs	r2, #82	; 0x52
+  88:	046a      	tadd	r2, sp
+  8a:	2813      	tloadrh	r3, [r2, #0]
+  8c:	22eb      	tstorerh	r3, [r5, #22]
+  8e:	522f      	tstorer	r7, [r5, #32]
+  90:	0657      	tmov	r7, sl
+  92:	4afb      	tloadrb	r3, [r7, #11]
+  94:	a201      	tmovs	r2, #1
+  96:	ec19      	tadds	r1, r3, #0
+  98:	0011      	tands	r1, r2
+  9a:	0647      	tmov	r7, r8
+  9c:	1de8      	tloadrb	r0, [r5, r7]
+  9e:	0390      	tbclrs	r0, r2
+  a0:	ec02      	tadds	r2, r0, #0
+  a2:	030a      	tors	r2, r1
+  a4:	15ea      	tstorerb	r2, [r5, r7]
+  a6:	f919      	tshftrs	r1, r3, #4
+  a8:	a007      	tmovs	r0, #7
+  aa:	0001      	tands	r1, r0
+  ac:	f109      	tshftls	r1, r1, #4
+  ae:	1dea      	tloadrb	r2, [r5, r7]
+  b0:	a770      	tmovs	r7, #112	; 0x70
+  b2:	03ba      	tbclrs	r2, r7
+  b4:	030a      	tors	r2, r1
+  b6:	0640      	tmov	r0, r8
+  b8:	142a      	tstorerb	r2, [r5, r0]
+  ba:	f85b      	tshftrs	r3, r3, #1
+  bc:	a107      	tmovs	r1, #7
+  be:	000b      	tands	r3, r1
+  c0:	f05a      	tshftls	r2, r3, #1
+  c2:	1c2b      	tloadrb	r3, [r5, r0]
+  c4:	a70e      	tmovs	r7, #14
+  c6:	03bb      	tbclrs	r3, r7
+  c8:	0313      	tors	r3, r2
+  ca:	142b      	tstorerb	r3, [r5, r0]
+  cc:	0650      	tmov	r0, sl
+  ce:	4a82      	tloadrb	r2, [r0, #10]
+  d0:	a328      	tmovs	r3, #40	; 0x28
+  d2:	14ea      	tstorerb	r2, [r5, r3]
+  d4:	0641      	tmov	r1, r8
+  d6:	1c6b      	tloadrb	r3, [r5, r1]
+  d8:	003b      	tands	r3, r7
+  da:	ab04      	tcmp	r3, #4
+  dc:	c05c      	tjeq	198 <tl_zbNeighborTableInit+0x198>
+  de:	0b34      	tloadr	r3, [pc, #208]	; (1b0 <tl_zbNeighborTableInit+0x1b0>)
+  e0:	481b      	tloadrb	r3, [r3, #0]
+  e2:	b301      	tadds	r3, #1
+  e4:	a22a      	tmovs	r2, #42	; 0x2a
+  e6:	0693      	tmov	fp, r2
+  e8:	14ab      	tstorerb	r3, [r5, r2]
+  ea:	a700      	tmovs	r7, #0
+  ec:	a32b      	tmovs	r3, #43	; 0x2b
+  ee:	14ef      	tstorerb	r7, [r5, r3]
+  f0:	0641      	tmov	r1, r8
+  f2:	1c6a      	tloadrb	r2, [r5, r1]
+  f4:	a380      	tmovs	r3, #128	; 0x80
+  f6:	025b      	tnegs	r3, r3
+  f8:	0313      	tors	r3, r2
+  fa:	146b      	tstorerb	r3, [r5, r1]
+  fc:	ec28      	tadds	r0, r5, #0
+  fe:	a100      	tmovs	r1, #0
+ 100:	97ff 9ffe 	tjl	0 <tl_zbNeighborTableInit>
+			100: R_TC32_CALL	tl_zbNeighborTableUpdate
+ 104:	a800      	tcmp	r0, #0
+ 106:	c0a5      	tjeq	54 <tl_zbNeighborTableInit+0x54>
+ 108:	065a      	tmov	r2, fp
+ 10a:	1487      	tstorerb	r7, [r0, r2]
+ 10c:	b601      	tadds	r6, #1
+ 10e:	2823      	tloadrh	r3, [r4, #0]
+ 110:	02b3      	tcmp	r3, r6
+ 112:	caa3      	tjge	5c <tl_zbNeighborTableInit+0x5c>
+ 114:	7e0d      	tadd	r6, sp, #52	; 0x34
+ 116:	a300      	tmovs	r3, #0
+ 118:	330d      	tstorer	r3, [sp, #52]	; 0x34
+ 11a:	330e      	tstorer	r3, [sp, #56]	; 0x38
+ 11c:	330f      	tstorer	r3, [sp, #60]	; 0x3c
+ 11e:	2023      	tstorerh	r3, [r4, #0]
+ 120:	40a3      	tstorerb	r3, [r4, #2]
+ 122:	3400      	tstorer	r4, [sp, #0]
+ 124:	a000      	tmovs	r0, #0
+ 126:	a101      	tmovs	r1, #1
+ 128:	a2ff      	tmovs	r2, #255	; 0xff
+ 12a:	a30c      	tmovs	r3, #12
+ 12c:	97ff 9ffe 	tjl	0 <nv_flashReadNew>
+			12c: R_TC32_CALL	nv_flashReadNew
+ 130:	a800      	tcmp	r0, #0
+ 132:	c12a      	tjne	18a <tl_zbNeighborTableInit+0x18a>
+ 134:	a500      	tmovs	r5, #0
+ 136:	a70c      	tmovs	r7, #12
+ 138:	7b0e      	tadd	r3, sp, #56	; 0x38
+ 13a:	0698      	tmov	r8, r3
+ 13c:	a026      	tmovs	r0, #38	; 0x26
+ 13e:	0682      	tmov	sl, r0
+ 140:	a10e      	tmovs	r1, #14
+ 142:	0689      	tmov	r9, r1
+ 144:	8003      	tj	14e <tl_zbNeighborTableInit+0x14e>
+ 146:	b501      	tadds	r5, #1
+ 148:	2823      	tloadrh	r3, [r4, #0]
+ 14a:	02ab      	tcmp	r3, r5
+ 14c:	cb1d      	tjlt	18a <tl_zbNeighborTableInit+0x18a>
+ 14e:	48a2      	tloadrb	r2, [r4, #2]
+ 150:	f42b      	tshftls	r3, r5, #16
+ 152:	fc1b      	tshftrs	r3, r3, #16
+ 154:	3700      	tstorer	r7, [sp, #0]
+ 156:	3601      	tstorer	r6, [sp, #4]
+ 158:	a001      	tmovs	r0, #1
+ 15a:	a10b      	tmovs	r1, #11
+ 15c:	97ff 9ffe 	tjl	0 <nv_flashReadByIndex>
+			15c: R_TC32_CALL	nv_flashReadByIndex
+ 160:	a800      	tcmp	r0, #0
+ 162:	c1f0      	tjne	146 <tl_zbNeighborTableInit+0x146>
+ 164:	0640      	tmov	r0, r8
+ 166:	97ff 9ffe 	tjl	0 <tl_zbNeighborTableInit>
+			166: R_TC32_CALL	nwk_neTblGetByExtAddr
+ 16a:	a800      	tcmp	r0, #0
+ 16c:	c0eb      	tjeq	146 <tl_zbNeighborTableInit+0x146>
+ 16e:	0652      	tmov	r2, sl
+ 170:	1c83      	tloadrb	r3, [r0, r2]
+ 172:	0648      	tmov	r0, r9
+ 174:	0003      	tands	r3, r0
+ 176:	ab04      	tcmp	r3, #4
+ 178:	c1e5      	tjne	146 <tl_zbNeighborTableInit+0x146>
+ 17a:	5832      	tloadr	r2, [r6, #0]
+ 17c:	7b02      	tadd	r3, sp, #8
+ 17e:	511a      	tstorer	r2, [r3, #16]
+ 180:	50da      	tstorer	r2, [r3, #12]
+ 182:	b501      	tadds	r5, #1
+ 184:	2823      	tloadrh	r3, [r4, #0]
+ 186:	02ab      	tcmp	r3, r5
+ 188:	cae1      	tjge	14e <tl_zbNeighborTableInit+0x14e>
+ 18a:	6015      	tadd	sp, #84	; 0x54
+ 18c:	6c3c      	tpop	{r2, r3, r4, r5}
+ 18e:	0690      	tmov	r8, r2
+ 190:	0699      	tmov	r9, r3
+ 192:	06a2      	tmov	sl, r4
+ 194:	06ab      	tmov	fp, r5
+ 196:	6df0      	tpop	{r4, r5, r6, r7, pc}
+ 198:	a37b      	tmovs	r3, #123	; 0x7b
+ 19a:	0a06      	tloadr	r2, [pc, #24]	; (1b4 <tl_zbNeighborTableInit+0x1b4>)
+ 19c:	1cd2      	tloadrb	r2, [r2, r3]
+ 19e:	a30a      	tmovs	r3, #10
+ 1a0:	aa00      	tcmp	r2, #0
+ 1a2:	c001      	tjeq	1a8 <tl_zbNeighborTableInit+0x1a8>
+ 1a4:	a33c      	tmovs	r3, #60	; 0x3c
+ 1a6:	0093      	tshftls	r3, r2
+ 1a8:	512b      	tstorer	r3, [r5, #16]
+ 1aa:	50eb      	tstorer	r3, [r5, #12]
+ 1ac:	8797      	tj	de <tl_zbNeighborTableInit+0xde>
+ 1ae:	46c0      	tstorerb	r0, [r0, #27]
+	...
+			1b0: R_TC32_ABS32	NWK_NEIGHBORTBL_ADD_LQITHRESHOLD
+			1b4: R_TC32_ABS32	g_zbInfo
+
+Disassembly of section .text.nwkNebManagePeriodic:
+
+00000000 <nwkNebManagePeriodic>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	065f      	tmov	r7, fp
+   4:	0656      	tmov	r6, sl
+   6:	064d      	tmov	r5, r9
+   8:	0644      	tmov	r4, r8
+   a:	64f0      	tpush	{r4, r5, r6, r7}
+   c:	6085      	tsub	sp, #20
+   e:	0e3a      	tloadr	r6, [pc, #232]	; (f8 <nwkNebManagePeriodic+0xf8>)
+  10:	4833      	tloadrb	r3, [r6, #0]
+  12:	ab00      	tcmp	r3, #0
+  14:	c05a      	tjeq	cc <nwkNebManagePeriodic+0xcc>
+  16:	a400      	tmovs	r4, #0
+  18:	0d38      	tloadr	r5, [pc, #224]	; (fc <nwkNebManagePeriodic+0xfc>)
+  1a:	a72c      	tmovs	r7, #44	; 0x2c
+  1c:	a026      	tmovs	r0, #38	; 0x26
+  1e:	0680      	tmov	r8, r0
+  20:	a17f      	tmovs	r1, #127	; 0x7f
+  22:	068a      	tmov	sl, r1
+  24:	a270      	tmovs	r2, #112	; 0x70
+  26:	0691      	tmov	r9, r2
+  28:	7b02      	tadd	r3, sp, #8
+  2a:	069b      	tmov	fp, r3
+  2c:	8009      	tj	42 <nwkNebManagePeriodic+0x42>
+  2e:	a17e      	tmovs	r1, #126	; 0x7e
+  30:	000b      	tands	r3, r1
+  32:	ab14      	tcmp	r3, #20
+  34:	c051      	tjeq	da <nwkNebManagePeriodic+0xda>
+  36:	b401      	tadds	r4, #1
+  38:	f624      	tshftls	r4, r4, #24
+  3a:	fe24      	tshftrs	r4, r4, #24
+  3c:	4833      	tloadrb	r3, [r6, #0]
+  3e:	02a3      	tcmp	r3, r4
+  40:	c944      	tjls	cc <nwkNebManagePeriodic+0xcc>
+  42:	ec3a      	tadds	r2, r7, #0
+  44:	0362      	tmuls	r2, r4
+  46:	e8aa      	tadds	r2, r5, r2
+  48:	ec13      	tadds	r3, r2, #0
+  4a:	b3b4      	tadds	r3, #180	; 0xb4
+  4c:	0640      	tmov	r0, r8
+  4e:	1c1b      	tloadrb	r3, [r3, r0]
+  50:	ec19      	tadds	r1, r3, #0
+  52:	0650      	tmov	r0, sl
+  54:	0381      	tbclrs	r1, r0
+  56:	c0ee      	tjeq	36 <nwkNebManagePeriodic+0x36>
+  58:	0649      	tmov	r1, r9
+  5a:	0019      	tands	r1, r3
+  5c:	a950      	tcmp	r1, #80	; 0x50
+  5e:	c1e6      	tjne	2e <nwkNebManagePeriodic+0x2e>
+  60:	b2bc      	tadds	r2, #188	; 0xbc
+  62:	5813      	tloadr	r3, [r2, #0]
+  64:	ab00      	tcmp	r3, #0
+  66:	c141      	tjne	ec <nwkNebManagePeriodic+0xec>
+  68:	a100      	tmovs	r1, #0
+  6a:	065a      	tmov	r2, fp
+  6c:	5011      	tstorer	r1, [r2, #0]
+  6e:	3103      	tstorer	r1, [sp, #12]
+  70:	3104      	tstorer	r1, [sp, #16]
+  72:	ec3b      	tadds	r3, r7, #0
+  74:	0363      	tmuls	r3, r4
+  76:	3300      	tstorer	r3, [sp, #0]
+  78:	e8eb      	tadds	r3, r5, r3
+  7a:	ec1a      	tadds	r2, r3, #0
+  7c:	b2d8      	tadds	r2, #216	; 0xd8
+  7e:	4891      	tloadrb	r1, [r2, #2]
+  80:	f909      	tshftrs	r1, r1, #4
+  82:	a007      	tmovs	r0, #7
+  84:	0001      	tands	r1, r0
+  86:	f109      	tshftls	r1, r1, #4
+  88:	0658      	tmov	r0, fp
+  8a:	4ac2      	tloadrb	r2, [r0, #11]
+  8c:	0648      	tmov	r0, r9
+  8e:	0382      	tbclrs	r2, r0
+  90:	030a      	tors	r2, r1
+  92:	0659      	tmov	r1, fp
+  94:	42ca      	tstorerb	r2, [r1, #11]
+  96:	b3c8      	tadds	r3, #200	; 0xc8
+  98:	3301      	tstorer	r3, [sp, #4]
+  9a:	2858      	tloadrh	r0, [r3, #2]
+  9c:	97ff 9ffe 	tjl	0 <tl_zbshortAddrByIdx>
+			9c: R_TC32_CALL	tl_zbshortAddrByIdx
+  a0:	065a      	tmov	r2, fp
+  a2:	2010      	tstorerh	r0, [r2, #0]
+  a4:	3b01      	tloadr	r3, [sp, #4]
+  a6:	2858      	tloadrh	r0, [r3, #2]
+  a8:	0669      	tmov	r1, sp
+  aa:	b10a      	tadds	r1, #10
+  ac:	97ff 9ffe 	tjl	0 <tl_zbExtAddrByIdx>
+			ac: R_TC32_CALL	tl_zbExtAddrByIdx
+  b0:	0658      	tmov	r0, fp
+  b2:	97ff 9ffe 	tjl	0 <nwk_nodeAddrInfoDelete>
+			b2: R_TC32_CALL	nwk_nodeAddrInfoDelete
+  b6:	3800      	tloadr	r0, [sp, #0]
+  b8:	b0b4      	tadds	r0, #180	; 0xb4
+  ba:	e828      	tadds	r0, r5, r0
+  bc:	97ff 9ffe 	tjl	0 <nwkNebManagePeriodic>
+			bc: R_TC32_CALL	tl_zbNeighborTableDelete
+  c0:	b401      	tadds	r4, #1
+  c2:	f624      	tshftls	r4, r4, #24
+  c4:	fe24      	tshftrs	r4, r4, #24
+  c6:	4833      	tloadrb	r3, [r6, #0]
+  c8:	02a3      	tcmp	r3, r4
+  ca:	c8ba      	tjhi	42 <nwkNebManagePeriodic+0x42>
+  cc:	6005      	tadd	sp, #20
+  ce:	6c3c      	tpop	{r2, r3, r4, r5}
+  d0:	0690      	tmov	r8, r2
+  d2:	0699      	tmov	r9, r3
+  d4:	06a2      	tmov	sl, r4
+  d6:	06ab      	tmov	fp, r5
+  d8:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  da:	ec13      	tadds	r3, r2, #0
+  dc:	b3c4      	tadds	r3, #196	; 0xc4
+  de:	581b      	tloadr	r3, [r3, #0]
+  e0:	ab00      	tcmp	r3, #0
+  e2:	c0a8      	tjeq	36 <nwkNebManagePeriodic+0x36>
+  e4:	b2c0      	tadds	r2, #192	; 0xc0
+  e6:	5813      	tloadr	r3, [r2, #0]
+  e8:	ab00      	tcmp	r3, #0
+  ea:	c0bd      	tjeq	68 <nwkNebManagePeriodic+0x68>
+  ec:	bb01      	tsubs	r3, #1
+  ee:	5013      	tstorer	r3, [r2, #0]
+  f0:	ab00      	tcmp	r3, #0
+  f2:	c1a0      	tjne	36 <nwkNebManagePeriodic+0x36>
+  f4:	87b8      	tj	68 <nwkNebManagePeriodic+0x68>
+  f6:	46c0      	tstorerb	r0, [r0, #27]
+	...
+			f8: R_TC32_ABS32	TL_ZB_NEIGHBOR_TABLE_SIZE
+			fc: R_TC32_ABS32	g_zb_neighborTbl
+
+Disassembly of section .text.tl_allChildNodesRemove:
+
+00000000 <tl_allChildNodesRemove>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	0657      	tmov	r7, sl
+   4:	0646      	tmov	r6, r8
+   6:	64c0      	tpush	{r6, r7}
+   8:	6083      	tsub	sp, #12
+   a:	a400      	tmovs	r4, #0
+   c:	066d      	tmov	r5, sp
+   e:	066e      	tmov	r6, sp
+  10:	b602      	tadds	r6, #2
+  12:	a726      	tmovs	r7, #38	; 0x26
+  14:	a107      	tmovs	r1, #7
+  16:	0688      	tmov	r8, r1
+  18:	a370      	tmovs	r3, #112	; 0x70
+  1a:	069a      	tmov	sl, r3
+  1c:	801d      	tj	5a <tl_allChildNodesRemove+0x5a>
+  1e:	4da3      	tloadrb	r3, [r4, #22]
+  20:	4de0      	tloadrb	r0, [r4, #23]
+  22:	f200      	tshftls	r0, r0, #8
+  24:	0318      	tors	r0, r3
+  26:	97ff 9ffe 	tjl	0 <tl_zbshortAddrByIdx>
+			26: R_TC32_CALL	tl_zbshortAddrByIdx
+  2a:	2028      	tstorerh	r0, [r5, #0]
+  2c:	4da3      	tloadrb	r3, [r4, #22]
+  2e:	4de0      	tloadrb	r0, [r4, #23]
+  30:	f200      	tshftls	r0, r0, #8
+  32:	0318      	tors	r0, r3
+  34:	ec31      	tadds	r1, r6, #0
+  36:	97ff 9ffe 	tjl	0 <tl_zbExtAddrByIdx>
+			36: R_TC32_CALL	tl_zbExtAddrByIdx
+  3a:	1de2      	tloadrb	r2, [r4, r7]
+  3c:	f912      	tshftrs	r2, r2, #4
+  3e:	0641      	tmov	r1, r8
+  40:	000a      	tands	r2, r1
+  42:	f112      	tshftls	r2, r2, #4
+  44:	4aeb      	tloadrb	r3, [r5, #11]
+  46:	0651      	tmov	r1, sl
+  48:	038b      	tbclrs	r3, r1
+  4a:	0313      	tors	r3, r2
+  4c:	42eb      	tstorerb	r3, [r5, #11]
+  4e:	0668      	tmov	r0, sp
+  50:	97ff 9ffe 	tjl	0 <nwk_nodeAddrInfoDelete>
+			50: R_TC32_CALL	nwk_nodeAddrInfoDelete
+  54:	ec20      	tadds	r0, r4, #0
+  56:	97ff 9ffe 	tjl	0 <tl_allChildNodesRemove>
+			56: R_TC32_CALL	tl_zbNeighborTableDelete
+  5a:	ec20      	tadds	r0, r4, #0
+  5c:	97ff 9ffe 	tjl	0 <tl_allChildNodesRemove>
+			5c: R_TC32_CALL	tl_zbNeighborTabSearchForChildEndDev
+  60:	ee04      	tsubs	r4, r0, #0
+  62:	c1dc      	tjne	1e <tl_allChildNodesRemove+0x1e>
+  64:	6003      	tadd	sp, #12
+  66:	6c0c      	tpop	{r2, r3}
+  68:	0690      	tmov	r8, r2
+  6a:	069a      	tmov	sl, r3
+  6c:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  6e:	46c0      	tstorerb	r0, [r0, #27]
+
+Disassembly of section .text.tl_childNodesListGet:
+
+00000000 <tl_childNodesListGet>:
+   0:	65f0      	tpush	{r4, r5, r6, r7, lr}
+   2:	0647      	tmov	r7, r8
+   4:	6480      	tpush	{r7}
+   6:	ec0e      	tadds	r6, r1, #0
+   8:	f607      	tshftls	r7, r0, #24
+   a:	fe3f      	tshftrs	r7, r7, #24
+   c:	a900      	tcmp	r1, #0
+   e:	c035      	tjeq	7c <tl_childNodesListGet+0x7c>
+  10:	a400      	tmovs	r4, #0
+  12:	400c      	tstorerb	r4, [r1, #0]
+  14:	97ff 9ffe 	tjl	0 <tl_childNodesListGet>
+			14: R_TC32_CALL	tl_zbNeighborTableChildEDNumGet
+  18:	4070      	tstorerb	r0, [r6, #1]
+  1a:	40b7      	tstorerb	r7, [r6, #2]
+  1c:	40f4      	tstorerb	r4, [r6, #3]
+  1e:	a500      	tmovs	r5, #0
+  20:	8002      	tj	28 <tl_childNodesListGet+0x28>
+  22:	b501      	tadds	r5, #1
+  24:	f62d      	tshftls	r5, r5, #24
+  26:	fe2d      	tshftrs	r5, r5, #24
+  28:	ec20      	tadds	r0, r4, #0
+  2a:	97ff 9ffe 	tjl	0 <tl_childNodesListGet>
+			2a: R_TC32_CALL	tl_zbNeighborTabSearchForChildEndDev
+  2e:	ee04      	tsubs	r4, r0, #0
+  30:	c024      	tjeq	7c <tl_childNodesListGet+0x7c>
+  32:	02bd      	tcmp	r5, r7
+  34:	c3f5      	tjcc	22 <tl_childNodesListGet+0x22>
+  36:	4da3      	tloadrb	r3, [r4, #22]
+  38:	4de0      	tloadrb	r0, [r4, #23]
+  3a:	f200      	tshftls	r0, r0, #8
+  3c:	0318      	tors	r0, r3
+  3e:	48f3      	tloadrb	r3, [r6, #3]
+  40:	f099      	tshftls	r1, r3, #2
+  42:	e8c9      	tadds	r1, r1, r3
+  44:	f049      	tshftls	r1, r1, #1
+  46:	b104      	tadds	r1, #4
+  48:	e871      	tadds	r1, r6, r1
+  4a:	97ff 9ffe 	tjl	0 <tl_zbExtAddrByIdx>
+			4a: R_TC32_CALL	tl_zbExtAddrByIdx
+  4e:	48f3      	tloadrb	r3, [r6, #3]
+  50:	0698      	tmov	r8, r3
+  52:	4da3      	tloadrb	r3, [r4, #22]
+  54:	4de0      	tloadrb	r0, [r4, #23]
+  56:	f200      	tshftls	r0, r0, #8
+  58:	0318      	tors	r0, r3
+  5a:	97ff 9ffe 	tjl	0 <tl_zbshortAddrByIdx>
+			5a: R_TC32_CALL	tl_zbshortAddrByIdx
+  5e:	0642      	tmov	r2, r8
+  60:	f093      	tshftls	r3, r2, #2
+  62:	0443      	tadd	r3, r8
+  64:	f05b      	tshftls	r3, r3, #1
+  66:	e8f3      	tadds	r3, r6, r3
+  68:	4318      	tstorerb	r0, [r3, #12]
+  6a:	fa00      	tshftrs	r0, r0, #8
+  6c:	4358      	tstorerb	r0, [r3, #13]
+  6e:	48f3      	tloadrb	r3, [r6, #3]
+  70:	b301      	tadds	r3, #1
+  72:	f61b      	tshftls	r3, r3, #24
+  74:	fe1b      	tshftrs	r3, r3, #24
+  76:	40f3      	tstorerb	r3, [r6, #3]
+  78:	ab04      	tcmp	r3, #4
+  7a:	c9d2      	tjls	22 <tl_zbshortAddrByIdx+0x22>
+  7c:	6c04      	tpop	{r2}
+  7e:	0690      	tmov	r8, r2
+  80:	6df0      	tpop	{r4, r5, r6, r7, pc}
+  82:	46c0      	tstorerb	r0, [r0, #27]

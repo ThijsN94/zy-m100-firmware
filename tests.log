@@ -1,0 +1,47 @@
+make: Entering directory '/home/runner/work/zy-m100-firmware/zy-m100-firmware/firmware/tests'
+mkdir -p build
+cc -std=gnu99 -Wall -Wextra -Werror -O1 -g -fsanitize=address,undefined -I../src -o build/test_core test_core.c ../src/tuya_mcu.c ../src/radar.c
+cc -std=gnu99 -Wall -Wextra -Werror -O1 -g -fsanitize=address,undefined -I../src -Wno-unused-parameter -Istubs -I../src/include -o build/test_glue test_glue.c ../src/app_radar.c ../src/tuya_mcu.c ../src/radar.c
+cc -std=gnu99 -Wall -Wextra -Werror -O1 -g -fsanitize=address,undefined -I../src -Istubs -I../src/include -o build/test_route test_route.c ../src/route_watch.c
+build/test_core
+320 checks, 0 failed
+build/test_route
+route_watch: 1072 checks, 0 failed
+cd build && ./test_glue
+info: distance reports in 10 min at 60 s: 10 (last 90 cm)
+13975 checks, 0 failed
+cc -O2 -DHOST_TEST -Ihandoff -Wall -o build/test_handoff handoff/test_handoff.c ../src/ota_scheme/ensure_ota_scheme.c
+cc -O2 -DHOST_TEST -Ihandoff -w -o build/test_handoff_rom handoff/test_handoff_rom.c ../src/ota_scheme/ensure_ota_scheme.c
+build/test_handoff ../../.deps/dumps/stock_zt3l_aoclfnxz.bin ../out/zy_m100_zrd.bin
+ROM boot candidates: 0x0 0x20000 0x40000
+  single cut, full image, bootloader layout    flash ops    770, runs      770, failures 0, worst boots 3
+ROM boot candidates: 0x0 0x20000 0x40000 0x80000
+  single cut, full image, bootloader layout    flash ops    770, runs      770, failures 0, worst boots 3
+  every pair of cuts, 8 KiB image              flash ops     36, runs      666, failures 0, worst boots 4
+  every pair of cuts, small-OTA layout         flash ops     35, runs      630, failures 0, worst boots 4
+PASS
+build/test_handoff_rom ../../.deps/dumps/stock_zt3l_aoclfnxz.bin ../out/zy_m100_zrd.bin
+ROM/Tuya-BL check byte 0x4B at +8; candidates 0x0 0x20000 0x40000
+  single cut (prefix program), full image      flash ops    770, runs      770, failures 0, worst boots 3
+  single cut (bit-level program), full image   flash ops    770, runs      770, failures 0, worst boots 3
+  single watchdog reset (no garbage), full image flash ops    770, runs      770, failures 0, worst boots 3
+  every pair of cuts, 8 KiB image              flash ops     36, runs      666, failures 0, worst boots 4
+  every pair of cuts, small-OTA layout         flash ops     35, runs      630, failures 0, worst boots 4
+PASS
+mkdir -p build/nv/sdk
+cp ../../.deps/tl_zigbee_sdk/proj/drivers/drv_nv.c ../../.deps/tl_zigbee_sdk/proj/drivers/drv_nv.h build/nv/sdk/
+cp nv/tl_common.h build/nv/
+cc -O1 -g -fsanitize=address,undefined -w -Ibuild/nv -o build/test_nv_leftovers nv/test_nv_leftovers.c build/nv/sdk/drv_nv.c
+build/test_nv_leftovers ../../.deps/dumps/stock_zt3l_aoclfnxz.bin ../out/zy_m100_zrd.bin | tail -3
+forged NV headers, seed 198                  boots   40, failures 0, max erases/sector 2 (0.05 per boot), erased outside NV: 0 sectors, ops 23507
+forged NV headers, seed 199                  boots   40, failures 0, max erases/sector 2 (0.05 per boot), erased outside NV: 0 sectors, ops 25226
+PASS
+../../.venv/bin/python -I ../../tools/check_frames_gd32.py build/tx_frames.bin ../../.deps/dumps/ZY-M100-24GV2_TZE204_7gclukjs.bin | tail -3
+ok   cmd 0x06 00 01 01                                 -> (none)                                           [ignored (ack)]
+ok   cmd 0x28 00 00                                    -> (none)                                           [full dump scheduled]
+PASS
+cc -DRT_STANDALONE -g -O1 -fsanitize=address,undefined -Wno-unused-parameter -Istubs -I../src/include -I../src \
+      -o build/fuzz_uart_loop fuzz/fuzz_uart.c ../src/app_radar.c ../src/tuya_mcu.c ../src/radar.c
+build/fuzz_uart_loop
+fuzz: 20000 inputs OK
+make: Leaving directory '/home/runner/work/zy-m100-firmware/zy-m100-firmware/firmware/tests'

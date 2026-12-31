@@ -1,0 +1,221 @@
+mkdir -p ./out/zigbee/zdo ./out/zigbee/zcl ./out/zigbee/zcl/zll_commissioning ./out/zigbee/zcl/zcl_wwah ./out/zigbee/zcl/smart_energy ./out/zigbee/zcl/security_safety ./out/zigbee/zcl/ota_upgrading ./out/zigbee/zcl/measument_sensing ./out/zigbee/zcl/light_color_control ./out/zigbee/zcl/hvac ./out/zigbee/zcl/general ./out/zigbee/zcl/commissioning ./out/zigbee/zcl/closures ./out/zigbee/wwah ./out/zigbee/ss ./out/zigbee/ota ./out/zigbee/mac ./out/zigbee/gp ./out/zigbee/common ./out/zigbee/bdb ./out/zigbee/aps ./out/zigbee/af ./out/zbhci ./out/zbhci/usbPrint ./out/zbhci/usbHID ./out/zbhci/usbCDC ./out/zbhci/uart ./out/proj/common ./out/proj/drivers ./out/proj/drivers/usb ./out/proj/drivers/usb/app ./out/proj/os ./out/platform/boot ./out/platform/boot/8258 ./out/platform/boot/826x ./out/platform/boot/8278 ./out/platform/tc32 ./out/platform/chip_8258 ./out/platform/chip_8258/flash ./out/platform/services ./out/platform/services/b85m ./out/./src ./out/./src/ota_scheme ./out/./src/common
+ 
+rm -rf   sizedummy  ./out/zy_m100_zrd.lst ./out/zy_m100_zrd.elf
+rm -rf -R ./out/./src/*.o
+ 
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zdo/zdp.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/zcl.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/zcl_reporting.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/zcl_nv.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/zll_commissioning/zcl_toucklink_security.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/zll_commissioning/zcl_zllTouchLinkDiscovery.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/zll_commissioning/zcl_zllTouchLinkJoinOrStart.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/zll_commissioning/zcl_zll_commissioning.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/zcl_wwah/zcl_wwah.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/zcl_wwah/zcl_wwah_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/smart_energy/zcl_metering.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/smart_energy/zcl_metering_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/security_safety/zcl_ias_ace.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/security_safety/zcl_ias_wd.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/security_safety/zcl_ias_wd_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/security_safety/zcl_ias_zone.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/security_safety/zcl_ias_zone_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/ota_upgrading/zcl_ota.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/ota_upgrading/zcl_ota_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/measument_sensing/zcl_electrical_measurement.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/measument_sensing/zcl_electrical_measurement_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/measument_sensing/zcl_illuminance_measurement.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/measument_sensing/zcl_illuminance_measurement_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/measument_sensing/zcl_occupancy_sensing.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/measument_sensing/zcl_occupancy_sensing_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/measument_sensing/zcl_temperature_measurement.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/measument_sensing/zcl_temperature_measurement_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/light_color_control/zcl_light_colorCtrl.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/light_color_control/zcl_light_colorCtrl_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/hvac/zcl_thermostat.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_alarm.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_alarm_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_basic.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_basic_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_binary_input.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_binary_input_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_binary_output.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_binary_output_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_devTemperatureCfg.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_devTemperatureCfg_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_diagnostics.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_diagnostics_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_greenPower.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_greenPower_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_group.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_group_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_identify.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_identify_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_level.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_level_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_multistate_input.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_multistate_input_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_multistate_output.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_multistate_output_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_onoff.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_onoff_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_pollCtrl.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_pollCtrl_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_powerCfg.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_powerCfg_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_scene.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_scene_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_time.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/general/zcl_time_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/commissioning/zcl_commissioning.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/commissioning/zcl_commissioning_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/closures/zcl_door_lock.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/closures/zcl_door_lock_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/closures/zcl_window_covering.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/zcl/closures/zcl_window_covering_attr.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/wwah/wwah.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/wwah/wwahEpCfg.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/ss/ss_nv.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/ota/ota.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/ota/otaEpCfg.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/mac/mac_phy.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/mac/mac_pib.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/gp/gp.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/gp/gpEpCfg.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/gp/gp_proxy.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/gp/gp_proxyTab.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/gp/gp_sink.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/gp/gp_sinkTab.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/gp/gp_trans.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/gp/gp_transCfg.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/common/zb_config.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/common/zb_version.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/bdb/bdb.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/aps/aps_group.c
+Building file: ../.deps/tl_zigbee_sdk/zigbee/af/zb_af.c
+Building file: ../.deps/tl_zigbee_sdk/zbhci/zbhci.c
+Building file: ../.deps/tl_zigbee_sdk/zbhci/zbhciCmdProcess.c
+Building file: ../.deps/tl_zigbee_sdk/zbhci/zbhci_zclHandler.c
+Building file: ../.deps/tl_zigbee_sdk/zbhci/usbPrint/hci_usbPrint.c
+Building file: ../.deps/tl_zigbee_sdk/zbhci/usbHID/zbhci_usb_hid.c
+Building file: ../.deps/tl_zigbee_sdk/zbhci/usbCDC/zbhci_usb_cdc.c
+Building file: ../.deps/tl_zigbee_sdk/zbhci/uart/hci_uart.c
+Building file: ../.deps/tl_zigbee_sdk/proj/common/list.c
+Building file: ../.deps/tl_zigbee_sdk/proj/common/mempool.c
+Building file: ../.deps/tl_zigbee_sdk/proj/common/string.c
+Building file: ../.deps/tl_zigbee_sdk/proj/common/tlPrintf.c
+Building file: ../.deps/tl_zigbee_sdk/proj/common/utility.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/drv_adc.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/drv_calibration.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/drv_flash.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/drv_gpio.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/drv_hw.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/drv_i2c.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/drv_keyboard.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/drv_nv.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/drv_pm.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/drv_putchar.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/drv_pwm.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/drv_security.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/drv_spi.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/drv_timer.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/drv_uart.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/usb/usb.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/usb/usbdesc.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/usb/app/usbcdc.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/usb/app/usbkb.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/usb/app/usbmouse.c
+Building file: ../.deps/tl_zigbee_sdk/proj/drivers/usb/app/usbvendor.c
+Building file: ../.deps/tl_zigbee_sdk/proj/os/ev.c
+Building file: ../.deps/tl_zigbee_sdk/proj/os/ev_buffer.c
+Building file: ../.deps/tl_zigbee_sdk/proj/os/ev_poll.c
+Building file: ../.deps/tl_zigbee_sdk/proj/os/ev_queue.c
+Building file: ../.deps/tl_zigbee_sdk/proj/os/ev_rtc.c
+Building file: ../.deps/tl_zigbee_sdk/proj/os/ev_timer.c
+Building file: ../.deps/tl_zigbee_sdk/platform/boot/link_cfg.S
+Building file: ../.deps/tl_zigbee_sdk/platform/boot/8258/cstartup_8258.S
+Building file: ../.deps/tl_zigbee_sdk/platform/boot/826x/cstartup_826x.S
+Building file: ../.deps/tl_zigbee_sdk/platform/boot/8278/cstartup_8278.S
+Building file: ../.deps/tl_zigbee_sdk/platform/tc32/div_mod.S
+Building file: ../.deps/tl_zigbee_sdk/platform/chip_8258/flash.c
+Building file: ../.deps/tl_zigbee_sdk/platform/chip_8258/adc.c
+Building file: ../.deps/tl_zigbee_sdk/platform/chip_8258/flash/flash_common.c
+Building file: ../.deps/tl_zigbee_sdk/platform/chip_8258/flash/flash_mid011460c8.c
+Building file: ../.deps/tl_zigbee_sdk/platform/chip_8258/flash/flash_mid1060c8.c
+Building file: ../.deps/tl_zigbee_sdk/platform/chip_8258/flash/flash_mid13325e.c
+Building file: ../.deps/tl_zigbee_sdk/platform/chip_8258/flash/flash_mid134051.c
+Building file: ../.deps/tl_zigbee_sdk/platform/chip_8258/flash/flash_mid136085.c
+Building file: ../.deps/tl_zigbee_sdk/platform/chip_8258/flash/flash_mid1360c8.c
+Building file: ../.deps/tl_zigbee_sdk/platform/chip_8258/flash/flash_mid1360eb.c
+Building file: ../.deps/tl_zigbee_sdk/platform/chip_8258/flash/flash_mid14325e.c
+Building file: ../.deps/tl_zigbee_sdk/platform/chip_8258/flash/flash_mid1460c8.c
+Building file: ../.deps/tl_zigbee_sdk/platform/services/b85m/irq_handler.c
+Building file: src/common/main.c
+Building file: src/ota_scheme/ensure_ota_scheme.c
+src/ota_scheme/ensure_ota_scheme.c:34:9: warning: #pragma pack has no effect with -fpack-struct - ignored
+src/ota_scheme/ensure_ota_scheme.c:37:9: warning: #pragma pack has no effect with -fpack-struct - ignored
+Building file: src/ota_scheme/ram_code_flash.c
+src/ota_scheme/ram_code_flash.c:1:9: warning: #pragma pack has no effect with -fpack-struct - ignored
+src/ota_scheme/ram_code_flash.c:4:9: warning: #pragma pack has no effect with -fpack-struct - ignored
+Building file: src/common/flash.c
+Building file: src/common/factory_reset.c
+Building file: src/tuya_mcu.c
+Building file: src/radar.c
+Building file: src/app_uart.c
+Building file: src/app_radar.c
+Building file: src/app_report.c
+Building file: src/route_watch.c
+Building file: src/app_endpoint_cfg.c
+Building file: src/app_main.c
+Building file: src/zb_appCb.c
+Building file: src/zcl_appCb.c
+Building target: out/zy_m100_zrd.elf
+Invoking: TC32 C Linker
+/home/runner/work/zy-m100-firmware/zy-m100-firmware/.deps/tc32/bin/tc32-elf-ld --gc-sections --wrap=zcl_reportAttrs -L ../.deps/tl_zigbee_sdk/zigbee/lib/tc32 -L ../.deps/tl_zigbee_sdk/platform/lib -L ../.deps/tl_zigbee_sdk/platform/tc32 -T ../.deps/tl_zigbee_sdk/platform/boot/8258/boot_8258.link -o "./out/zy_m100_zrd.elf" ./out/zigbee/zdo/zdp.o  ./out/zigbee/zcl/zcl.o ./out/zigbee/zcl/zcl_reporting.o ./out/zigbee/zcl/zcl_nv.o ./out/zigbee/zcl/zll_commissioning/zcl_toucklink_security.o ./out/zigbee/zcl/zll_commissioning/zcl_zllTouchLinkDiscovery.o ./out/zigbee/zcl/zll_commissioning/zcl_zllTouchLinkJoinOrStart.o ./out/zigbee/zcl/zll_commissioning/zcl_zll_commissioning.o ./out/zigbee/zcl/zcl_wwah/zcl_wwah.o ./out/zigbee/zcl/zcl_wwah/zcl_wwah_attr.o ./out/zigbee/zcl/smart_energy/zcl_metering.o ./out/zigbee/zcl/smart_energy/zcl_metering_attr.o ./out/zigbee/zcl/security_safety/zcl_ias_ace.o ./out/zigbee/zcl/security_safety/zcl_ias_wd.o ./out/zigbee/zcl/security_safety/zcl_ias_wd_attr.o ./out/zigbee/zcl/security_safety/zcl_ias_zone.o ./out/zigbee/zcl/security_safety/zcl_ias_zone_attr.o ./out/zigbee/zcl/ota_upgrading/zcl_ota.o ./out/zigbee/zcl/ota_upgrading/zcl_ota_attr.o ./out/zigbee/zcl/measument_sensing/zcl_electrical_measurement.o ./out/zigbee/zcl/measument_sensing/zcl_electrical_measurement_attr.o ./out/zigbee/zcl/measument_sensing/zcl_illuminance_measurement.o ./out/zigbee/zcl/measument_sensing/zcl_illuminance_measurement_attr.o ./out/zigbee/zcl/measument_sensing/zcl_occupancy_sensing.o ./out/zigbee/zcl/measument_sensing/zcl_occupancy_sensing_attr.o ./out/zigbee/zcl/measument_sensing/zcl_temperature_measurement.o ./out/zigbee/zcl/measument_sensing/zcl_temperature_measurement_attr.o ./out/zigbee/zcl/light_color_control/zcl_light_colorCtrl.o ./out/zigbee/zcl/light_color_control/zcl_light_colorCtrl_attr.o ./out/zigbee/zcl/hvac/zcl_thermostat.o ./out/zigbee/zcl/general/zcl_alarm.o ./out/zigbee/zcl/general/zcl_alarm_attr.o ./out/zigbee/zcl/general/zcl_basic.o ./out/zigbee/zcl/general/zcl_basic_attr.o ./out/zigbee/zcl/general/zcl_binary_input.o ./out/zigbee/zcl/general/zcl_binary_input_attr.o ./out/zigbee/zcl/general/zcl_binary_output.o ./out/zigbee/zcl/general/zcl_binary_output_attr.o ./out/zigbee/zcl/general/zcl_devTemperatureCfg.o ./out/zigbee/zcl/general/zcl_devTemperatureCfg_attr.o ./out/zigbee/zcl/general/zcl_diagnostics.o ./out/zigbee/zcl/general/zcl_diagnostics_attr.o ./out/zigbee/zcl/general/zcl_greenPower.o ./out/zigbee/zcl/general/zcl_greenPower_attr.o ./out/zigbee/zcl/general/zcl_group.o ./out/zigbee/zcl/general/zcl_group_attr.o ./out/zigbee/zcl/general/zcl_identify.o ./out/zigbee/zcl/general/zcl_identify_attr.o ./out/zigbee/zcl/general/zcl_level.o ./out/zigbee/zcl/general/zcl_level_attr.o ./out/zigbee/zcl/general/zcl_multistate_input.o ./out/zigbee/zcl/general/zcl_multistate_input_attr.o ./out/zigbee/zcl/general/zcl_multistate_output.o ./out/zigbee/zcl/general/zcl_multistate_output_attr.o ./out/zigbee/zcl/general/zcl_onoff.o ./out/zigbee/zcl/general/zcl_onoff_attr.o ./out/zigbee/zcl/general/zcl_pollCtrl.o ./out/zigbee/zcl/general/zcl_pollCtrl_attr.o ./out/zigbee/zcl/general/zcl_powerCfg.o ./out/zigbee/zcl/general/zcl_powerCfg_attr.o ./out/zigbee/zcl/general/zcl_scene.o ./out/zigbee/zcl/general/zcl_scene_attr.o ./out/zigbee/zcl/general/zcl_time.o ./out/zigbee/zcl/general/zcl_time_attr.o ./out/zigbee/zcl/commissioning/zcl_commissioning.o ./out/zigbee/zcl/commissioning/zcl_commissioning_attr.o ./out/zigbee/zcl/closures/zcl_door_lock.o ./out/zigbee/zcl/closures/zcl_door_lock_attr.o ./out/zigbee/zcl/closures/zcl_window_covering.o ./out/zigbee/zcl/closures/zcl_window_covering_attr.o  ./out/zigbee/wwah/wwah.o ./out/zigbee/wwah/wwahEpCfg.o  ./out/zigbee/ss/ss_nv.o  ./out/zigbee/ota/ota.o ./out/zigbee/ota/otaEpCfg.o  ./out/zigbee/mac/mac_phy.o ./out/zigbee/mac/mac_pib.o  ./out/zigbee/gp/gp.o ./out/zigbee/gp/gpEpCfg.o ./out/zigbee/gp/gp_proxy.o ./out/zigbee/gp/gp_proxyTab.o ./out/zigbee/gp/gp_sink.o ./out/zigbee/gp/gp_sinkTab.o ./out/zigbee/gp/gp_trans.o ./out/zigbee/gp/gp_transCfg.o  ./out/zigbee/common/zb_config.o ./out/zigbee/common/zb_version.o ./out/zigbee/bdb/bdb.o  ./out/zigbee/aps/aps_group.o ./out/zigbee/af/zb_af.o  ./out/zbhci/zbhci.o ./out/zbhci/zbhciCmdProcess.o ./out/zbhci/zbhci_zclHandler.o ./out/zbhci/usbPrint/hci_usbPrint.o ./out/zbhci/usbHID/zbhci_usb_hid.o ./out/zbhci/usbCDC/zbhci_usb_cdc.o ./out/zbhci/uart/hci_uart.o  ./out/proj/common/list.o ./out/proj/common/mempool.o ./out/proj/common/string.o ./out/proj/common/tlPrintf.o ./out/proj/common/utility.o ./out/proj/drivers/drv_adc.o ./out/proj/drivers/drv_calibration.o ./out/proj/drivers/drv_flash.o ./out/proj/drivers/drv_gpio.o ./out/proj/drivers/drv_hw.o ./out/proj/drivers/drv_i2c.o ./out/proj/drivers/drv_keyboard.o ./out/proj/drivers/drv_nv.o ./out/proj/drivers/drv_pm.o ./out/proj/drivers/drv_putchar.o ./out/proj/drivers/drv_pwm.o ./out/proj/drivers/drv_security.o ./out/proj/drivers/drv_spi.o ./out/proj/drivers/drv_timer.o ./out/proj/drivers/drv_uart.o ./out/proj/drivers/usb/usb.o ./out/proj/drivers/usb/usbdesc.o ./out/proj/drivers/usb/app/usbcdc.o ./out/proj/drivers/usb/app/usbkb.o ./out/proj/drivers/usb/app/usbmouse.o ./out/proj/drivers/usb/app/usbvendor.o ./out/proj/os/ev.o ./out/proj/os/ev_buffer.o ./out/proj/os/ev_poll.o ./out/proj/os/ev_queue.o ./out/proj/os/ev_rtc.o ./out/proj/os/ev_timer.o  ./out/platform/boot/link_cfg.o ./out/platform/boot/8258/cstartup_8258.o ./out/platform/boot/826x/cstartup_826x.o ./out/platform/boot/8278/cstartup_8278.o  ./out/platform/tc32/div_mod.o ./out/platform/chip_8258/flash.o ./out/platform/chip_8258/adc.o ./out/platform/chip_8258/flash/flash_common.o ./out/platform/chip_8258/flash/flash_mid011460c8.o ./out/platform/chip_8258/flash/flash_mid1060c8.o ./out/platform/chip_8258/flash/flash_mid13325e.o ./out/platform/chip_8258/flash/flash_mid134051.o ./out/platform/chip_8258/flash/flash_mid136085.o ./out/platform/chip_8258/flash/flash_mid1360c8.o ./out/platform/chip_8258/flash/flash_mid1360eb.o ./out/platform/chip_8258/flash/flash_mid14325e.o ./out/platform/chip_8258/flash/flash_mid1460c8.o ./out/platform/services/b85m/irq_handler.o  ./out/./src/common/main.o ./out/./src/ota_scheme/ensure_ota_scheme.o ./out/./src/ota_scheme/ram_code_flash.o ./out/./src/common/flash.o ./out/./src/common/factory_reset.o ./out/./src/tuya_mcu.o ./out/./src/radar.o ./out/./src/app_uart.o ./out/./src/app_radar.o ./out/./src/app_report.o ./out/./src/route_watch.o ./out/./src/app_endpoint_cfg.o ./out/./src/app_main.o ./out/./src/zb_appCb.o ./out/./src/zcl_appCb.o  -lzb_router -ldrivers_8258 -lsoft-fp 
+Finished building target: out/zy_m100_zrd.elf
+ 
+Create Flash image (binary format)
+copy from `./out/zy_m100_zrd.elf' [elf32-littletc32] to `./out/zy_m100_zrd.bin' [binary]
+Firmware patched!
+Create zigbee OTA files
+./bin/6565-5244-zy_m100_zrd_V1.0.06.zigbee: manuf 0x6565 type 0x5244 version 0x10063014 size 184674
+./bin/1141-d3a3-zy_m100_zrd_V1.0.06-from-tuya.zigbee: manuf 0x1141 type 0xd3a3 version 0x10063014 size 184674
+ok    'KNLT' at +8
+ok    OTA magic 5d02 at +6
+ok    size field 0x2d124 == file size 0x2d124
+ok    CRC32
+ok    fits one A/B slot (184612 <= 262144)
+ok    first-boot copy cannot overlap itself (184612 <= 229376)
+ok    no 'KNLT' at 0x08008 when placed at 0x00000 (slot A)
+ok    no 0x4B byte at 0x08008 when placed at 0x00000 (slot A)
+ok    no 'KNLT' at 0x20008 when placed at 0x00000 (slot A)
+ok    no 0x4B byte at 0x20008 when placed at 0x00000 (slot A)
+ok    no 'KNLT' at 0x20008 when placed at 0x08000 (Tuya bootloader app)
+ok    no 0x4B byte at 0x20008 when placed at 0x08000 (Tuya bootloader app)
+ok    no 'KNLT' at 0x80008 when placed at 0x70000 (stock download leftover)
+ok    no 0x4B byte at 0x80008 when placed at 0x70000 (stock download leftover)
+
+PASS 
+ok    the app calls report_handler (report_handler <- ['app_task'])
+ok    report_handler arms the report timers (reportAttrTimerStart <- ['report_handler', 'zcl_reportCfgInfoEntryRst'])
+ok    the reporting timer sends reports, with an APS ack (__wrap_zcl_reportAttrs <- ['reportingTimerCb'])
+ok    the ack wrapper calls the SDK (zcl_reportAttrs <- ['__wrap_zcl_reportAttrs'])
+ok    a missing ack renews the route (nwkRoutingTabEntryDstDel <- ['retryTimerCb', 'tl_zbNwkStatusAddrConflictInd', 'zdo_deviceAnnounceIndicate', 'zdo_nlmeForgetDev'])
+ok    vectors + .ram_code = 0x1968 <= 0x5000 (Tuya bootloader copy)
+ok    main() is in .ram_code
+ok    main() calls only ['ensure_correct_ota_scheme', 'flash_main']
+ok    handoff call graph stays in .ram_code (15 functions)
+PASS
+ 
+Finished building: out/zy_m100_zrd.bin
+ 
+Invoking: TC32 Create Extended Listing
+/home/runner/work/zy-m100-firmware/zy-m100-firmware/.deps/tc32/bin/tc32-elf-objdump -x -D -l -S ./out/zy_m100_zrd.elf  > ./out/zy_m100_zrd.lst
+Finished building: out/zy_m100_zrd.lst
+ 
+Invoking: Print Size
+   text	   data	    bss	    dec	    hex	filename
+ 184040	    556	  26332	 210928	  337f0	./out/zy_m100_zrd.elf
+ 184040	    556	  26332	 210928	  337f0	(TOTALS)
+Finished building: sizedummy
+ 
