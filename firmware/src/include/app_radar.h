@@ -15,6 +15,8 @@
 #define ATTRID_RADAR_TIMEOUT            0xF008  /* uint16 s                             */
 #define ATTRID_RADAR_DIST_OFFSET        0xF009  /* int16  cm added to every distance     */
 #define ATTRID_RADAR_DIST_SCALE         0xF00A  /* uint16 % applied before the offset    */
+#define ATTRID_RADAR_NO_ACK_COUNT       0xF00D  /* uint16 no APS ack (may have arrived) */
+#define ATTRID_RADAR_ROUTE_REPAIRS      0xF00E  /* uint16 route to coordinator renewed  */
 #define ATTRID_RADAR_SAFE_MODE          0xF00F  /* uint8  1 = started without radar code */
 
 #define RADAR_DEFAULT_DIST_INTERVAL     0       /* the flood source stays off unless asked for */

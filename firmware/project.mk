@@ -14,6 +14,8 @@ $(OUT_PATH)/$(SRC_PATH)/tuya_mcu.o \
 $(OUT_PATH)/$(SRC_PATH)/radar.o \
 $(OUT_PATH)/$(SRC_PATH)/app_uart.o \
 $(OUT_PATH)/$(SRC_PATH)/app_radar.o \
+$(OUT_PATH)/$(SRC_PATH)/app_report.o \
+$(OUT_PATH)/$(SRC_PATH)/route_watch.o \
 $(OUT_PATH)/$(SRC_PATH)/app_endpoint_cfg.o \
 $(OUT_PATH)/$(SRC_PATH)/app_main.o \
 $(OUT_PATH)/$(SRC_PATH)/zb_appCb.o \

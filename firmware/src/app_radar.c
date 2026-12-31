@@ -2,6 +2,7 @@
 #include "zcl_include.h"
 
 #include "app_main.h"
+#include "route_watch.h"
 
 /*
  * Behaviour of the radar MCU this is built around (RE of the 7gclukjs GD32 firmware,
@@ -372,6 +373,9 @@ static void report_distance(void) {
     dst.dstAddr.shortAddr = 0x0000;
     dst.dstEp = APP_ENDPOINT1;
     dst.profileId = HA_PROFILE_ID;
+    if (route_watch_suspect()) {
+        dst.txOptions = APS_TX_OPT_ACK_TX;  /* a success without ack would hide the lost route */
+    }
 
     zcl_sendReportCmd(APP_ENDPOINT1, &dst, TRUE, ZCL_FRAME_SERVER_CLIENT_DIR,
                       ZCL_CLUSTER_MS_OCCUPANCY_SENSING, ATTRID_RADAR_DISTANCE,

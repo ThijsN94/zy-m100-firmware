@@ -22,7 +22,9 @@ $(B):
 unit: | $(B)
 	$(CC) $(CFLAGS) -o $(B)/test_core test_core.c $(CORE)
 	$(CC) $(CFLAGS) -Wno-unused-parameter -Istubs -I../src/include -o $(B)/test_glue test_glue.c $(GLUE)
+	$(CC) $(CFLAGS) -Istubs -I../src/include -o $(B)/test_route test_route.c ../src/route_watch.c
 	$(B)/test_core
+	$(B)/test_route
 	cd $(B) && ./test_glue
 
 # power cuts / watchdog resets during the stock -> custom handoff, on a real stock dump

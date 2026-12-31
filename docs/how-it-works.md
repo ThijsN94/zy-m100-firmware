@@ -15,6 +15,8 @@ module firmware decides what goes on air.
 | `firmware/src/tuya_mcu.c` | Tuya serial protocol: frame parser and builder, DP codec. No SDK dependencies |
 | `firmware/src/radar.c` | DP map of the variant, dedup and the distance policy. No SDK dependencies |
 | `firmware/src/app_radar.c` | Glue: UART link supervision, network-status policy, DP ⇄ ZCL attributes, distance reports, NV |
+| `firmware/src/app_report.c` | Attribute reports ask for an APS ack |
+| `firmware/src/route_watch.c` | Missing acks: send again, renew the route to the coordinator |
 | `firmware/src/app_uart.c` | DMA RX into a ring buffer, TX |
 | `firmware/src/app_endpoint_cfg.c` | Endpoint 1: Basic, Identify, Groups, Occupancy Sensing (+ radar attributes), Illuminance; OTA client |
 | `firmware/src/app_main.c` | Start-up, default reporting, safe mode, main task |
@@ -34,6 +36,8 @@ module firmware decides what goes on air.
 | `target_distance` | 0x0406/0xF001 | **off by default**, see below |
 | settings | 0x0406/0xF004–0xF008 | only when they change (they're echoed back by the GD32 after a write) |
 | `distance_offset`, `distance_scale` | 0x0406/0xF009, 0xF00A | read/write, stored on the module |
+| no-ack counter | 0x0406/0xF00D | read, not in the converters |
+| route renewals | 0x0406/0xF00E | read, not in the converters |
 | `safe_mode` | 0x0406/0xF00F | read |
 
 - Repeated values never go out: an unchanged attribute produces no report.
@@ -48,6 +52,21 @@ module firmware decides what goes on air.
 
 The attribute isn't reportable through ZCL, so a reporting configuration can't bring the flood
 back. Both settings are kept in NV.
+
+**Lost reports.** Reports ask for an APS ack, and the APS layer retries them. The SDK only drops a
+route when the next hop stops answering, so a frame lost further on would keep being sent the same
+way. When an ack is missing:
+1. the occupancy is sent again after 0.5 s, addressed to the coordinator;
+2. if the coordinator doesn't ack that either, the route to it is cleared and the occupancy sent
+   again, so the stack discovers a new route. This repeats after 3, 10, 30 and then every 60 s;
+3. once the coordinator answers, the presence state is sent again as well.
+
+Reports go through the binding table, and the confirm may not tell which entry was meant. Only
+frames addressed to the coordinator therefore decide about its route: a bound light that is off
+costs one extra occupancy report, nothing more.
+
+0xF00D counts missing acks since the start. The report itself may still have arrived, so it is not
+a count of lost reports. 0xF00E counts how often the route was cleared.
 
 **Calibration.** The GD32 computes distance as `(cm + 5) / 10 − 3` decimetres: 10 cm steps with
 30 cm taken off, and −3 for no target. The module applies `cm × distance_scale / 100 +

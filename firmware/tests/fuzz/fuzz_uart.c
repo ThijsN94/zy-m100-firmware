@@ -18,6 +18,8 @@
 #include <assert.h>
 #include "app_main.h"
 
+bool route_watch_suspect(void) { return false; }
+
 zcl_radarAttr_t       g_zcl_radarAttrs;
 zcl_illuminanceAttr_t g_zcl_illuminanceAttrs;
 
