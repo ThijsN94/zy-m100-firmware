@@ -47,7 +47,7 @@
 #endif
 
 #define STACK_RELEASE                       0x30        //stack release 3.0
-#define STACK_BUILD                         0x01        //stack build 01
+#define STACK_BUILD                         0x14        //stack build 14 (test build: feat/report-ack + S_1)
 #define HW_VERSION                          0x01
 
 #ifndef ZCL_BASIC_MFG_NAME
@@ -91,7 +91,7 @@
  *                          "aoclfnxz"
  *                          "edl8pz1k" and others (see the beginning of the file app_tuya_datapoint.c)
  * 0x12 - ECM_DIN1_counter
- * 0x13 - Tuya CO2 Sensor
+ * 0x14        //stack build 14 (test build: feat/report-ack + S_1)
  * 0x14 - Air monitor
  *
  */
